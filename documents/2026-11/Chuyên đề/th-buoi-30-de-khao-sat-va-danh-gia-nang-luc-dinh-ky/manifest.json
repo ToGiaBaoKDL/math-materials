@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "kind": "tinh-hoa",
+  "variants": {
+    "de": {
+      "filename": "de.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "de-cach.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    },
+    "dap-an": {
+      "filename": "dap-an.pdf",
+      "inputs": {
+        "variant": "dap-an"
+      }
+    }
+  },
+  "id": "th-buoi-30-de-khao-sat-va-danh-gia-nang-luc-dinh-ky",
+  "received_date": "2026-11-25",
+  "status": "implemented",
+  "metadata": {
+    "title": "BUỔI 30: ĐỀ KHẢO SÁT VÀ ĐÁNH GIÁ NĂNG LỰC ĐỊNH KỲ",
+    "lesson": 30,
+    "topic": "Khảo sát và đánh giá năng lực định kỳ"
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-11/Chuyên đề/th-buoi-30-de-khao-sat-va-danh-gia-nang-luc-dinh-ky/source.docx",
+      "original_name": "BUỔI 30 ĐỀ KHẢO SÁT VÀ ĐÁNH GIÁ NĂNG LỰC ĐỊNH KỲ.docx",
+      "bytes": 820107,
+      "sha256": "f090d9e1fa3b9040403e926980662b8041b5d48a635dd423760201a06b68fbea"
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true,
+    "questions": 22
+  },
+  "content_mapping": [
+    {
+      "id": "phan-1-cau-1",
+      "role": "question",
+      "source": {
+        "body_block": 2,
+        "end_block_exclusive": 4
+      }
+    },
+    {
+      "id": "phan-1-cau-1-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 4,
+        "end_block_exclusive": 7
+      }
+    },
+    {
+      "id": "phan-1-cau-2",
+      "role": "question",
+      "source": {
+        "body_block": 7,
+        "end_block_exclusive": 11
+      }
+    },
+    {
+      "id": "phan-1-cau-2-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 11,
+        "end_block_exclusive": 15
+      }
+    },
+    {
+      "id": "phan-1-cau-3",
+      "role": "question",
+      "source": {
+        "body_block": 15,
+        "end_block_exclusive": 18
+      }
+    },
+    {
+      "id": "phan-1-cau-3-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 18,
+        "end_block_exclusive": 20
+      }
+    },
+    {
+      "id": "phan-1-cau-4",
+      "role": "question",
+      "source": {
+        "body_block": 20,
+        "end_block_exclusive": 24
+      }
+    },
+    {
+      "id": "phan-1-cau-4-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 24,
+        "end_block_exclusive": 29
+      }
+    },
+    {
+      "id": "phan-1-cau-5",
+      "role": "question",
+      "source": {
+        "body_block": 29,
+        "end_block_exclusive": 31
+      }
+    },
+    {
+      "id": "phan-1-cau-5-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 31,
+        "end_block_exclusive": 37
+      }
+    },
+    {
+      "id": "phan-1-cau-6",
+      "role": "question",
+      "source": {
+        "body_block": 37,
+        "end_block_exclusive": 39
+      }
+    },
+    {
+      "id": "phan-1-cau-6-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 39,
+        "end_block_exclusive": 46
+      }
+    },
+    {
+      "id": "phan-1-cau-7",
+      "role": "question",
+      "source": {
+        "body_block": 46,
+        "end_block_exclusive": 50
+      }
+    },
+    {
+      "id": "phan-1-cau-7-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 50,
+        "end_block_exclusive": 54
+      }
+    },
+    {
+      "id": "phan-1-cau-8",
+      "role": "question",
+      "source": {
+        "body_block": 54,
+        "end_block_exclusive": 57
+      }
+    },
+    {
+      "id": "phan-1-cau-8-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 57,
+        "end_block_exclusive": 59
+      }
+    },
+    {
+      "id": "phan-1-cau-9",
+      "role": "question",
+      "source": {
+        "body_block": 59,
+        "end_block_exclusive": 61
+      }
+    },
+    {
+      "id": "phan-1-cau-9-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 61,
+        "end_block_exclusive": 66
+      }
+    },
+    {
+      "id": "phan-1-cau-10",
+      "role": "question",
+      "source": {
+        "body_block": 66,
+        "end_block_exclusive": 68
+      }
+    },
+    {
+      "id": "phan-1-cau-10-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 68,
+        "end_block_exclusive": 71
+      }
+    },
+    {
+      "id": "phan-1-cau-11",
+      "role": "question",
+      "source": {
+        "body_block": 71,
+        "end_block_exclusive": 73
+      }
+    },
+    {
+      "id": "phan-1-cau-11-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 73,
+        "end_block_exclusive": 79
+      }
+    },
+    {
+      "id": "phan-1-cau-12",
+      "role": "question",
+      "source": {
+        "body_block": 79,
+        "end_block_exclusive": 83
+      }
+    },
+    {
+      "id": "phan-1-cau-12-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 83,
+        "end_block_exclusive": 87
+      }
+    },
+    {
+      "id": "phan-2-cau-1",
+      "role": "question",
+      "source": {
+        "body_block": 88,
+        "end_block_exclusive": 94
+      }
+    },
+    {
+      "id": "phan-2-cau-1-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 94,
+        "end_block_exclusive": 113
+      }
+    },
+    {
+      "id": "phan-2-cau-2",
+      "role": "question",
+      "source": {
+        "body_block": 113,
+        "end_block_exclusive": 118
+      }
+    },
+    {
+      "id": "phan-2-cau-2-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 118,
+        "end_block_exclusive": 146
+      }
+    },
+    {
+      "id": "phan-2-cau-3",
+      "role": "question",
+      "source": {
+        "body_block": 146,
+        "end_block_exclusive": 152
+      }
+    },
+    {
+      "id": "phan-2-cau-3-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 152,
+        "end_block_exclusive": 161
+      }
+    },
+    {
+      "id": "phan-2-cau-4",
+      "role": "question",
+      "source": {
+        "body_block": 161,
+        "end_block_exclusive": 166
+      }
+    },
+    {
+      "id": "phan-2-cau-4-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 166,
+        "end_block_exclusive": 189
+      }
+    },
+    {
+      "id": "phan-3-cau-1",
+      "role": "question",
+      "source": {
+        "body_block": 190,
+        "end_block_exclusive": 192
+      }
+    },
+    {
+      "id": "phan-3-cau-1-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 192,
+        "end_block_exclusive": 207
+      }
+    },
+    {
+      "id": "phan-3-cau-2",
+      "role": "question",
+      "source": {
+        "body_block": 207,
+        "end_block_exclusive": 210
+      }
+    },
+    {
+      "id": "phan-3-cau-2-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 210,
+        "end_block_exclusive": 222
+      }
+    },
+    {
+      "id": "phan-3-cau-3",
+      "role": "question",
+      "source": {
+        "body_block": 222,
+        "end_block_exclusive": 227
+      }
+    },
+    {
+      "id": "phan-3-cau-3-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 227,
+        "end_block_exclusive": 233
+      }
+    },
+    {
+      "id": "phan-3-cau-4",
+      "role": "question",
+      "source": {
+        "body_block": 233,
+        "end_block_exclusive": 234
+      }
+    },
+    {
+      "id": "phan-3-cau-4-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 234,
+        "end_block_exclusive": 243
+      }
+    },
+    {
+      "id": "phan-3-cau-5",
+      "role": "question",
+      "source": {
+        "body_block": 243,
+        "end_block_exclusive": 244
+      }
+    },
+    {
+      "id": "phan-3-cau-5-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 244,
+        "end_block_exclusive": 261
+      }
+    },
+    {
+      "id": "phan-3-cau-6",
+      "role": "question",
+      "source": {
+        "body_block": 261,
+        "end_block_exclusive": 262
+      }
+    },
+    {
+      "id": "phan-3-cau-6-solution",
+      "role": "solution",
+      "source": {
+        "body_block": 262,
+        "end_block_exclusive": 277
+      }
+    }
+  ],
+  "drive": {
+    "folder": "Chuyên đề",
+    "filenames": {
+      "de": "KHÓA TH - BUỔI 30 - ĐỀ KHẢO SÁT VÀ ĐÁNH GIÁ NĂNG LỰC ĐỊNH KỲ - ĐỀ.pdf",
+      "de-cach": "KHÓA TH - BUỔI 30 - ĐỀ KHẢO SÁT VÀ ĐÁNH GIÁ NĂNG LỰC ĐỊNH KỲ - ĐỀ CÁCH.pdf",
+      "dap-an": "KHÓA TH - BUỔI 30 - ĐỀ KHẢO SÁT VÀ ĐÁNH GIÁ NĂNG LỰC ĐỊNH KỲ - ĐÁP ÁN.pdf"
+    }
+  },
+  "provenance": {
+    "preview_pairs_checked": 394,
+    "notes": [
+      "Phần III đánh số 1–6 theo thứ tự xuất hiện.",
+      "Bài tàu lượn: 31,559 m/s làm tròn thành 31,6 m/s."
+    ]
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-11/Chuyên đề/th-buoi-30-de-khao-sat-va-danh-gia-nang-luc-dinh-ky/de.pdf",
+      "pages": 6,
+      "bytes": 1250033,
+      "sha256": "e55595e39c8753f0263be2d3c01b7f41b6d97cfa6e710f2064347bb5f089377e"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-11/Chuyên đề/th-buoi-30-de-khao-sat-va-danh-gia-nang-luc-dinh-ky/de-cach.pdf",
+      "pages": 15,
+      "bytes": 1280839,
+      "sha256": "4860123dfb2f7262ab23fd257619cb3f9d2d1e03f2e17f9f1411af9d4f55c837"
+    },
+    "dap-an": {
+      "pdf": "assets/targets/2026-11/Chuyên đề/th-buoi-30-de-khao-sat-va-danh-gia-nang-luc-dinh-ky/dap-an.pdf",
+      "pages": 17,
+      "bytes": 1430879,
+      "sha256": "02a07e8fac382aa178aa15eb187fc3eeb5b5416fd9bdd9a09706b918125e1f29"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "pending"
+  }
+}

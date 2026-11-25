@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 246 215">
+<polygon points="18,20 108,67 214,20" fill="#FFE7EB"/>
+<polygon points="18,143 18,20 108,67 108,190" fill="#FFC4CF"/>
+<polygon points="108,190 108,67 214,20 214,143" fill="#FFADBB"/>
+<polyline points="18,143 214,143" fill="none" stroke="#B00012" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polyline points="18,143 124,96 214,143" fill="none" stroke="#B00012" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polyline points="44.5,131.25 108,67 74,143 108,190 44.5,131.25" fill="none" stroke="#B00012" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polyline points="108,190 67.995,107.47749999999999" fill="none" stroke="#B00012" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polyline points="108,190 82.5,124.0" fill="none" stroke="#B00012" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polyline points="124,96 108,67" fill="none" stroke="#B00012" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polyline points="18,143 18,20 214,20 214,143 108,190 18,143" fill="none" stroke="#B00012" stroke-width="1.5"/>
+<polyline points="18,20 108,67 214,20" fill="none" stroke="#B00012" stroke-width="1.5"/>
+<polyline points="108,190 108,67" fill="none" stroke="#B00012" stroke-width="1.5"/>
+
+<circle cx="18" cy="143" r="1.6" fill="#34111A"/>
+<text x="9" y="148" text-anchor="middle" font-family="Liberation Serif" font-style="italic" font-size="15">A</text>
+<circle cx="214" cy="143" r="1.6" fill="#34111A"/>
+<text x="224" y="146" text-anchor="middle" font-family="Liberation Serif" font-style="italic" font-size="15">B</text>
+<circle cx="108" cy="190" r="1.6" fill="#34111A"/>
+<text x="108" y="206" text-anchor="middle" font-family="Liberation Serif" font-style="italic" font-size="15">C</text>
+<circle cx="124" cy="96" r="1.6" fill="#34111A"/>
+<text x="132" y="93" text-anchor="middle" font-family="Liberation Serif" font-style="italic" font-size="15">D</text>
+<circle cx="74" cy="143" r="1.6" fill="#34111A"/>
+<text x="68" y="157" text-anchor="middle" font-family="Liberation Serif" font-style="italic" font-size="15">H</text>
+<circle cx="44.5" cy="131.25" r="1.6" fill="#34111A"/>
+<text x="37.5" y="128.25" text-anchor="middle" font-family="Liberation Serif" font-style="italic" font-size="15">E</text>
+<circle cx="67.995" cy="107.47749999999999" r="1.6" fill="#34111A"/>
+<text x="60.995000000000005" y="103.47749999999999" text-anchor="middle" font-family="Liberation Serif" font-style="italic" font-size="15">F</text>
+<circle cx="82.5" cy="124.0" r="1.6" fill="#34111A"/>
+<text x="90.5" y="122.0" text-anchor="middle" font-family="Liberation Serif" font-style="italic" font-size="15">I</text>
+<circle cx="18" cy="20" r="1.6" fill="#34111A"/>
+<text x="18" y="14" text-anchor="middle" font-family="Liberation Serif" font-style="italic" font-size="15">A′</text>
+<circle cx="214" cy="20" r="1.6" fill="#34111A"/>
+<text x="214" y="14" text-anchor="middle" font-family="Liberation Serif" font-style="italic" font-size="15">B′</text>
+<circle cx="108" cy="67" r="1.6" fill="#34111A"/>
+<text x="115" y="61" text-anchor="middle" font-family="Liberation Serif" font-style="italic" font-size="15">C′</text>
+</svg>

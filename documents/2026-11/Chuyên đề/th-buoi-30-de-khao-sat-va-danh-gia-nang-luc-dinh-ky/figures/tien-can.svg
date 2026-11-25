@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 128">
+<rect x="1" y="1" width="388" height="126" fill="white"/><path d="M1 1h388v27H1Z M1 28h48v99H1Z" fill="#F1D8DE"/>
+<path d="M1 1h388v126H1Z M49 1v126 M1 28h388 M1 54h388" fill="none" stroke="#B00012" stroke-width="1.5"/>
+<defs><marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#B00012"/></marker></defs><g stroke="#B00012" fill="none"><path d="M165 28v99 M169 28v99"/><g marker-end="url(#arr)"><path d="M83 108l50 -32"/><path d="M202 108l49 -31"/><path d="M277 77l74 32"/></g></g>
+<text x="24" y="20" text-anchor="middle" font-family="Liberation Serif" font-size="16">x</text>
+<text x="24" y="46" text-anchor="middle" font-family="Liberation Serif" font-size="16">y′</text>
+<text x="24" y="96" text-anchor="middle" font-family="Liberation Serif" font-size="16">y</text>
+<text x="72" y="20" text-anchor="middle" font-family="Liberation Serif" font-size="16">−∞</text>
+<text x="168" y="20" text-anchor="middle" font-family="Liberation Serif" font-size="16">1</text>
+<text x="263" y="20" text-anchor="middle" font-family="Liberation Serif" font-size="16">3</text>
+<text x="366" y="20" text-anchor="middle" font-family="Liberation Serif" font-size="16">+∞</text>
+<text x="109" y="47" text-anchor="middle" font-family="Liberation Serif" font-size="16">+</text>
+<text x="215" y="47" text-anchor="middle" font-family="Liberation Serif" font-size="16">+</text>
+<text x="263" y="47" text-anchor="middle" font-family="Liberation Serif" font-size="16">0</text>
+<text x="319" y="47" text-anchor="middle" font-family="Liberation Serif" font-size="16">−</text>
+<text x="69" y="117" text-anchor="middle" font-family="Liberation Serif" font-size="16">−1</text>
+<text x="147" y="75" text-anchor="middle" font-family="Liberation Serif" font-size="16">+∞</text>
+<text x="190" y="117" text-anchor="middle" font-family="Liberation Serif" font-size="16">−∞</text>
+<text x="263" y="75" text-anchor="middle" font-family="Liberation Serif" font-size="16">2</text>
+<text x="366" y="117" text-anchor="middle" font-family="Liberation Serif" font-size="16">−∞</text>
+</svg>

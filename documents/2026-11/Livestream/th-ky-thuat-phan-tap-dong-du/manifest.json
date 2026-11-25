@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "th-ky-thuat-phan-tap-dong-du",
+  "kind": "livestream",
+  "received_date": "2026-11-25",
+  "status": "implemented",
+  "metadata": {
+    "title": "KỸ THUẬT PHÂN TẬP ĐỒNG DƯ",
+    "topic": "GIẢI TỔ HỢP - XÁC SUẤT",
+    "branch": "Kỹ thuật phân tập đồng dư"
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-11/Livestream/th-ky-thuat-phan-tap-dong-du/source.docx",
+      "original_name": "LIVE KỸ THUẬT PHÂN TẬP ĐỒNG DƯ.docx",
+      "bytes": 46826,
+      "sha256": "e555bb0c50130547548bdfdfb50a9ba643f597aaa0b5315c0b30b3e9708a2214"
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": false,
+    "questions": 6
+  },
+  "variants": {
+    "de": {
+      "filename": "de.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "de-cach.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "cau-1",
+      "role": "question",
+      "source": {
+        "body_block": 1,
+        "end_block_exclusive": 2
+      }
+    },
+    {
+      "id": "cau-2",
+      "role": "question",
+      "source": {
+        "body_block": 2,
+        "end_block_exclusive": 3
+      }
+    },
+    {
+      "id": "cau-3",
+      "role": "question",
+      "source": {
+        "body_block": 3,
+        "end_block_exclusive": 5
+      }
+    },
+    {
+      "id": "cau-4",
+      "role": "question",
+      "source": {
+        "body_block": 5,
+        "end_block_exclusive": 6
+      }
+    },
+    {
+      "id": "cau-5",
+      "role": "question",
+      "source": {
+        "body_block": 6,
+        "end_block_exclusive": 8
+      }
+    },
+    {
+      "id": "cau-6",
+      "role": "question",
+      "source": {
+        "body_block": 8,
+        "end_block_exclusive": 10
+      }
+    }
+  ],
+  "drive": {
+    "folder": "Livestream",
+    "filenames": {
+      "de": "KỸ THUẬT PHÂN TẬP ĐỒNG DƯ - ĐỀ.pdf",
+      "de-cach": "KỸ THUẬT PHÂN TẬP ĐỒNG DƯ - ĐỀ CÁCH.pdf"
+    }
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-11/Livestream/th-ky-thuat-phan-tap-dong-du/de.pdf",
+      "pages": 2,
+      "bytes": 1128207,
+      "sha256": "da7e2e6cacf3b283958db1699d6c9c6d1dab3a4db1f0258815f7d18eb938a6db"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-11/Livestream/th-ky-thuat-phan-tap-dong-du/de-cach.pdf",
+      "pages": 4,
+      "bytes": 1142830,
+      "sha256": "19246c28c96e2da948d615e5e26110ae7cb88e6c4ebdb47b935e4a13678671ba"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "pending"
+  }
+}
