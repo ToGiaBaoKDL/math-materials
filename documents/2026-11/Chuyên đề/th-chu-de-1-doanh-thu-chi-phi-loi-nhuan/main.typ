@@ -1,5 +1,6 @@
 #import "/templates/lesson.typ": lesson, lesson-heading
 #import "/templates/components.typ": end-mark
+#import "/templates/theme.typ": palette
 #import "content/questions.typ": questions
 #import "content/theory.typ": theory
 
@@ -10,6 +11,10 @@
   heading-content: lesson-heading(
     text(font: "Noto Sans", weight: "semibold", top-edge: "bounds", bottom-edge: "bounds")[TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ],
     "BUỔI 1: BÀI TOÁN DOANH THU - CHI PHÍ - LỢI NHUẬN",
+    palette: palette + (heading: rgb("#D40000"),),
+    title-stretch: true,
+    title-size: 28pt,
+    horizontal-inset: 3mm,
   ),
 )
 #set text(size: 14pt)
