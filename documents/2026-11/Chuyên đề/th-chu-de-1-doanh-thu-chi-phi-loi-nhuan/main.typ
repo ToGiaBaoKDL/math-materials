@@ -9,7 +9,7 @@
   variant: variant,
   heading-content: lesson-heading(
     text(font: "Noto Sans", weight: "semibold", top-edge: "bounds", bottom-edge: "bounds")[TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ],
-    "BÀI TOÁN DOANH THU - CHI PHÍ - LỢI NHUẬN",
+    "BUỔI 1: BÀI TOÁN DOANH THU - CHI PHÍ - LỢI NHUẬN",
   ),
 )
 #set text(size: 14pt)
