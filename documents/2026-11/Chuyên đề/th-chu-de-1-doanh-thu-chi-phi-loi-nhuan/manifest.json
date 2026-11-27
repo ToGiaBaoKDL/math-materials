@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "id": "th-chu-de-1-doanh-thu-chi-phi-loi-nhuan",
+  "kind": "tinh-hoa",
+  "received_date": "2026-11-27",
+  "status": "implemented",
+  "metadata": {
+    "title": "CHỦ ĐỀ 1: BÀI TOÁN DOANH THU – CHI PHÍ – LỢI NHUẬN",
+    "topic": "TOÁN THỰC TẾ HÀM SỐ",
+    "lesson": 1,
+    "homework": true
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-11/Chuyên đề/th-chu-de-1-doanh-thu-chi-phi-loi-nhuan/source.docx",
+      "original_name": "CHỦ ĐỀ 1 - BÀI TOÁN DOANH THU - CHI PHÍ - LỢI NHUẬN.docx",
+      "bytes": 956576,
+      "sha256": "68f65bf36d40b750707747b1d66e089fa40d5ee0c95e9cb70179cb1d28ab00f0",
+      "word_reported_pages": 16
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true,
+    "questions": 25,
+    "worked_examples": 7,
+    "practice_questions": 18
+  },
+  "variants": {
+    "de": {
+      "filename": "de.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "de-cach.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    },
+    "dap-an": {
+      "filename": "dap-an.pdf",
+      "inputs": {
+        "variant": "dap-an"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Chuyên đề",
+    "filenames": {
+      "de": "KHÓA TH - CHỦ ĐỀ 1 - DOANH THU - CHI PHÍ - LỢI NHUẬN - ĐỀ.pdf",
+      "de-cach": "KHÓA TH - CHỦ ĐỀ 1 - DOANH THU - CHI PHÍ - LỢI NHUẬN - ĐỀ CÁCH.pdf",
+      "dap-an": "KHÓA TH - CHỦ ĐỀ 1 - DOANH THU - CHI PHÍ - LỢI NHUẬN - ĐÁP ÁN.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "minh-hoa-1",
+      "role": "question",
+      "source": {
+        "number": 1,
+        "body_block": 10,
+        "solution_block": 11,
+        "end_block_exclusive": 21
+      }
+    },
+    {
+      "id": "minh-hoa-2",
+      "role": "question",
+      "source": {
+        "number": 2,
+        "body_block": 21,
+        "solution_block": 22,
+        "end_block_exclusive": 34
+      }
+    },
+    {
+      "id": "minh-hoa-3",
+      "role": "question",
+      "source": {
+        "number": 3,
+        "body_block": 34,
+        "solution_block": 36,
+        "end_block_exclusive": 47
+      }
+    },
+    {
+      "id": "minh-hoa-4",
+      "role": "question",
+      "source": {
+        "number": 4,
+        "body_block": 47,
+        "solution_block": 49,
+        "end_block_exclusive": 56
+      }
+    },
+    {
+      "id": "minh-hoa-5",
+      "role": "question",
+      "source": {
+        "number": 5,
+        "body_block": 56,
+        "solution_block": 57,
+        "end_block_exclusive": 69
+      }
+    },
+    {
+      "id": "minh-hoa-6",
+      "role": "question",
+      "source": {
+        "number": 6,
+        "body_block": 69,
+        "solution_block": 70,
+        "end_block_exclusive": 76
+      }
+    },
+    {
+      "id": "minh-hoa-7",
+      "role": "question",
+      "source": {
+        "number": 7,
+        "body_block": 76,
+        "solution_block": 77,
+        "end_block_exclusive": 88
+      }
+    },
+    {
+      "id": "tu-luyen-1",
+      "role": "question",
+      "source": {
+        "number": 1,
+        "body_block": 92,
+        "solution_block": 93,
+        "end_block_exclusive": 100
+      }
+    },
+    {
+      "id": "tu-luyen-2",
+      "role": "question",
+      "source": {
+        "number": 2,
+        "body_block": 100,
+        "solution_block": 101,
+        "end_block_exclusive": 108
+      }
+    },
+    {
+      "id": "tu-luyen-3",
+      "role": "question",
+      "source": {
+        "number": 3,
+        "body_block": 108,
+        "solution_block": 109,
+        "end_block_exclusive": 120
+      }
+    },
+    {
+      "id": "tu-luyen-4",
+      "role": "question",
+      "source": {
+        "number": 2,
+        "body_block": 120,
+        "solution_block": 121,
+        "end_block_exclusive": 135
+      }
+    },
+    {
+      "id": "tu-luyen-5",
+      "role": "question",
+      "source": {
+        "number": 3,
+        "body_block": 135,
+        "solution_block": 139,
+        "end_block_exclusive": 148
+      }
+    },
+    {
+      "id": "tu-luyen-6",
+      "role": "question",
+      "source": {
+        "number": 3,
+        "body_block": 148,
+        "solution_block": 150,
+        "end_block_exclusive": 159
+      }
+    },
+    {
+      "id": "tu-luyen-7",
+      "role": "question",
+      "source": {
+        "number": 4,
+        "body_block": 159,
+        "solution_block": 160,
+        "end_block_exclusive": 167
+      }
+    },
+    {
+      "id": "tu-luyen-8",
+      "role": "question",
+      "source": {
+        "number": 5,
+        "body_block": 167,
+        "solution_block": 168,
+        "end_block_exclusive": 178
+      }
+    },
+    {
+      "id": "tu-luyen-9",
+      "role": "question",
+      "source": {
+        "number": 6,
+        "body_block": 178,
+        "solution_block": 179,
+        "end_block_exclusive": 202
+      }
+    },
+    {
+      "id": "tu-luyen-10",
+      "role": "question",
+      "source": {
+        "number": 7,
+        "body_block": 202,
+        "solution_block": 206,
+        "end_block_exclusive": 220
+      }
+    },
+    {
+      "id": "tu-luyen-11",
+      "role": "question",
+      "source": {
+        "number": 8,
+        "body_block": 220,
+        "solution_block": 221,
+        "end_block_exclusive": 231
+      }
+    },
+    {
+      "id": "tu-luyen-12",
+      "role": "question",
+      "source": {
+        "number": 9,
+        "body_block": 231,
+        "solution_block": 232,
+        "end_block_exclusive": 241
+      }
+    },
+    {
+      "id": "tu-luyen-13",
+      "role": "question",
+      "source": {
+        "number": 10,
+        "body_block": 241,
+        "solution_block": 242,
+        "end_block_exclusive": 256
+      }
+    },
+    {
+      "id": "tu-luyen-14",
+      "role": "question",
+      "source": {
+        "number": 11,
+        "body_block": 256,
+        "solution_block": 257,
+        "end_block_exclusive": 265
+      }
+    },
+    {
+      "id": "tu-luyen-15",
+      "role": "question",
+      "source": {
+        "number": 12,
+        "body_block": 265,
+        "solution_block": 267,
+        "end_block_exclusive": 275
+      }
+    },
+    {
+      "id": "tu-luyen-16",
+      "role": "question",
+      "source": {
+        "number": 13,
+        "body_block": 275,
+        "solution_block": 277,
+        "end_block_exclusive": 289
+      }
+    },
+    {
+      "id": "tu-luyen-17",
+      "role": "question",
+      "source": {
+        "number": 14,
+        "body_block": 289,
+        "solution_block": 291,
+        "end_block_exclusive": 299
+      }
+    },
+    {
+      "id": "tu-luyen-18",
+      "role": "question",
+      "source": {
+        "number": 15,
+        "body_block": 299,
+        "solution_block": 301,
+        "end_block_exclusive": 307
+      }
+    }
+  ],
+  "provenance": {
+    "transcription": "376 đối tượng MathType đã đối chiếu với preview WMF. Đối tượng 259 rỗng ở cuối câu về công viên. Dựng lại 11 bảng biến thiên bằng Typst từ các bảng của nguồn. Giữ hai ảnh minh họa theo ghi chú illustrations.",
+    "numbering": "Đánh số liên tục trong từng phần. Số in trong DOCX lưu ở content_mapping.source.number.",
+    "source_ending": "Nguồn kết thúc lời giải cuối giữa câu “(Khi chở 15”.",
+    "illustrations": "Hai ảnh minh họa ở câu tự luyện 5 và 11 được tăng độ nét bằng AI từ ảnh nhúng trong DOCX.",
+    "variation_tables": [
+      "Minh họa 2 chỉ xét [1; 500]. Giữ nghiệm 1000 ở hàng đạo hàm ngoài miền xét và gạch chéo đúng hai miền ngoài. Tự luyện 9 gạch chéo ngoài từng khoảng khảo sát.",
+      "Minh họa 3: theo hàm Q trong lời giải, Q(5) = 22500 (hình nguồn ghi 27500). Minh họa 4: giới hạn phải khi x tiến đến −20 bằng 6000 (hình nguồn ghi −∞)."
+    ]
+  },
+  "qa": {
+    "review_status": "pending",
+    "compile": "passed",
+    "content": "Text trích từ cả ba PDF có đúng 7 + 18 câu theo thứ tự. Bản đề có 0 tiêu đề lời giải, bản đề cách và đáp án có 25.",
+    "pagination": "Đã xem bố cục 22 trang đáp án, kiểm tra khung văn bản và cách căn các phép tính ở phần tự luyện 3–5. Đề 7 trang, đề cách 18 trang; đã kiểm tra đủ 25 câu ở cả ba bản.",
+    "fonts": "Môi trường build dùng Libertinus Serif thay cho Times New Roman/Arial còn thiếu; font 9Slide và New Computer Modern Math đã nhúng.",
+    "source_integrity": "SHA-256 bản lưu trùng DOCX gốc.",
+    "figures": "Đã đối chiếu 11 bảng với hình nguồn, kiểm tra các mốc, miền gạch, hướng biến thiên và hai hiệu chỉnh nêu trong provenance. Các bảng được dựng vector trong PDF."
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-11/Chuyên đề/th-chu-de-1-doanh-thu-chi-phi-loi-nhuan/de.pdf",
+      "pages": 7,
+      "bytes": 5450624,
+      "sha256": "8f15578b5084c6d70c5653546c7abca088530ba56a1bf8713abd5aa8711a6d14"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-11/Chuyên đề/th-chu-de-1-doanh-thu-chi-phi-loi-nhuan/de-cach.pdf",
+      "pages": 18,
+      "bytes": 5480435,
+      "sha256": "dd66295c077db1ad88d79fa3d5804b20592e2e41cea882cc6bd9293f525ff9ce"
+    },
+    "dap-an": {
+      "pdf": "assets/targets/2026-11/Chuyên đề/th-chu-de-1-doanh-thu-chi-phi-loi-nhuan/dap-an.pdf",
+      "pages": 22,
+      "bytes": 5686783,
+      "sha256": "9243a36c6f76e5a1153b7e5128f6dff0a025050c76456bd20994a0f1843aa004"
+    }
+  }
+}
