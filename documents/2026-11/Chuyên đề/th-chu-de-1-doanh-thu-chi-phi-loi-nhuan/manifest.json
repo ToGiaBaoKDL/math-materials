@@ -329,20 +329,20 @@
     "de": {
       "pdf": "assets/targets/2026-11/Chuyên đề/th-chu-de-1-doanh-thu-chi-phi-loi-nhuan/de.pdf",
       "pages": 7,
-      "bytes": 5450624,
-      "sha256": "8f15578b5084c6d70c5653546c7abca088530ba56a1bf8713abd5aa8711a6d14"
+      "bytes": 5504388,
+      "sha256": "959d4b5b02b6baf1bd31a9be77a84fca38a92c2022151d72a4e872e6874ab050"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-11/Chuyên đề/th-chu-de-1-doanh-thu-chi-phi-loi-nhuan/de-cach.pdf",
-      "pages": 18,
-      "bytes": 5480435,
-      "sha256": "dd66295c077db1ad88d79fa3d5804b20592e2e41cea882cc6bd9293f525ff9ce"
+      "pages": 17,
+      "bytes": 5536352,
+      "sha256": "ce4fdc0307aac95c2e85b89460f63bff34469ed255650b5dee4f6d0b1e860d4e"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-11/Chuyên đề/th-chu-de-1-doanh-thu-chi-phi-loi-nhuan/dap-an.pdf",
       "pages": 22,
-      "bytes": 5686783,
-      "sha256": "9243a36c6f76e5a1153b7e5128f6dff0a025050c76456bd20994a0f1843aa004"
+      "bytes": 5744000,
+      "sha256": "54c865e490339d55f5e2c481b7cd2d2b29d555114e847c3336c655627ad16e03"
     }
   }
 }
