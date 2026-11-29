@@ -24,6 +24,8 @@ make build DOC="2026-10/Đề thi/phan-boi-chau-12-gk1-ma-1108-26-27"
 
 Makefile gọi `scripts/build.py` với `--font-path assets/fonts`, tìm tài liệu theo `documents/<tháng>/<loại>/<id>/main.typ`. Manifest schema 1 khai báo các recipe `variants` gồm `filename` và `inputs` truyền vào Typst qua `sys.inputs`. Build mặc định chọn đầu ra bằng profile chung trong `document_model.py`; `VARIANT` cho phép build chủ động một recipe để kiểm tra. Build cập nhật đường dẫn, số trang, byte và checksum trong `outputs`. Build cố định creation timestamp theo ngày tiếp nhận trong manifest để cùng mã nguồn/toolchain cho checksum ổn định. PDF dùng chuẩn 1.5, nhúng font và giữ văn bản có thể chọn/tìm kiếm. Khi PDF thay đổi, trạng thái review là `pending` cho đến khi bản xuất được đối chiếu; phiên bản công cụ và kết quả kiểm tra lưu trong manifest.
 
+Sau mỗi lần build, script dùng `pdftoppm` (Poppler) để dò các dải trắng ngang trong vùng giữa header và footer. Dải dài hơn 25 mm được báo kèm tên PDF, số trang và vị trí tính từ mép trên. Hình và dòng kẻ được tính là nội dung. Khoảng trống sau nội dung cuối cùng của tài liệu được bỏ qua, trừ khi cả trang cuối trống. Đây là cảnh báo để duyệt lại bố cục. Có thể kiểm tra riêng với ngưỡng khác bằng `uv run python scripts/check_whitespace.py duong-dan/toi/de.pdf --threshold-mm 20`.
+
 ## Render hình
 
 Các hình cần hiển thị nét ổn định giữa trình đọc PDF có thể khai báo `figure_renders` trong manifest: `entry`, `output` (tương đối với thư mục tài liệu), `inputs`, `ppi`. Build dựng ảnh 600 dpi từ mã Typst trước khi biên dịch PDF; mã hình vector vẫn là nguồn chỉnh sửa. Mỗi lần build đều dựng lại các hình đã khai báo, kể cả khi chỉ build một variant PDF.

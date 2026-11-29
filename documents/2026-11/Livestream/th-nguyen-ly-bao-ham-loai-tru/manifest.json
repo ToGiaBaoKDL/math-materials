@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "id": "th-nguyen-ly-bao-ham-loai-tru",
+  "kind": "livestream",
+  "received_date": "2026-11-28",
+  "status": "implemented",
+  "metadata": {
+    "title": "NGUYÊN LÝ BAO HÀM LOẠI TRỪ",
+    "topic": "GIẢI TỔ HỢP - XÁC SUẤT",
+    "branch": "Nguyên lý bao hàm loại trừ"
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-11/Livestream/th-nguyen-ly-bao-ham-loai-tru/source.docx",
+      "original_name": "LIVE NGUYÊN LÝ BAO HÀM LOẠI TRỪ.docx",
+      "bytes": 24275,
+      "sha256": "89b2e313387edbe937e16d9d3dd1dc382ac7dd2d143ebf9150ce90ec77da4b30"
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": false,
+    "questions": 10,
+    "theory_sections": 1
+  },
+  "variants": {
+    "de": {
+      "filename": "de.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "de-cach.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "ly-thuyet",
+      "role": "source",
+      "source": {
+        "body_block": 1,
+        "end_block_exclusive": 7
+      }
+    },
+    {
+      "id": "cau-1",
+      "role": "question",
+      "source": {
+        "body_block": 8,
+        "end_block_exclusive": 9
+      }
+    },
+    {
+      "id": "cau-2",
+      "role": "question",
+      "source": {
+        "body_block": 9,
+        "end_block_exclusive": 10
+      }
+    },
+    {
+      "id": "cau-3",
+      "role": "question",
+      "source": {
+        "body_block": 10,
+        "end_block_exclusive": 11
+      }
+    },
+    {
+      "id": "cau-4",
+      "role": "question",
+      "source": {
+        "body_block": 11,
+        "end_block_exclusive": 16
+      }
+    },
+    {
+      "id": "cau-5",
+      "role": "question",
+      "source": {
+        "body_block": 17,
+        "end_block_exclusive": 18
+      }
+    },
+    {
+      "id": "cau-6",
+      "role": "question",
+      "source": {
+        "body_block": 18,
+        "end_block_exclusive": 19
+      }
+    },
+    {
+      "id": "cau-7",
+      "role": "question",
+      "source": {
+        "body_block": 19,
+        "end_block_exclusive": 20
+      }
+    },
+    {
+      "id": "cau-8",
+      "role": "question",
+      "source": {
+        "body_block": 20,
+        "end_block_exclusive": 21
+      }
+    },
+    {
+      "id": "cau-9",
+      "role": "question",
+      "source": {
+        "body_block": 21,
+        "end_block_exclusive": 22
+      }
+    },
+    {
+      "id": "cau-10",
+      "role": "question",
+      "source": {
+        "body_block": 22,
+        "end_block_exclusive": 23
+      }
+    }
+  ],
+  "drive": {
+    "folder": "Livestream",
+    "filenames": {
+      "de": "NGUYÊN LÝ BAO HÀM LOẠI TRỪ - ĐỀ.pdf",
+      "de-cach": "NGUYÊN LÝ BAO HÀM LOẠI TRỪ - ĐỀ CÁCH.pdf"
+    }
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-11/Livestream/th-nguyen-ly-bao-ham-loai-tru/de.pdf",
+      "pages": 2,
+      "bytes": 1137293,
+      "sha256": "806c8fd76ecab4964249dc4fda734d11a7a000ba45a610d8bc3613271f38d118"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-11/Livestream/th-nguyen-ly-bao-ham-loai-tru/de-cach.pdf",
+      "pages": 6,
+      "bytes": 1157727,
+      "sha256": "048e26f6e17319ca3e788119178240c80e547f61e8ef1bbcbd1f34c9ba6aff9c"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "pending"
+  }
+}

@@ -6,6 +6,7 @@ import subprocess
 from datetime import UTC, datetime
 from pathlib import Path
 
+from check_whitespace import report_whitespace
 from config import ROOT
 from document_model import Output, Variant, documents, load_manifest, publication_variants
 from pdf import page_count
@@ -76,6 +77,7 @@ def build(entry: Path, variant: str | None = None) -> None:
         previous = outputs.get(name, {})
         changed |= previous.get("sha256") != output["sha256"]
         outputs[name] = output
+        report_whitespace(pdf, output["pages"])
     manifest["outputs"] = outputs
     manifest.setdefault("qa", {})["compile"] = "passed"
     if changed:
