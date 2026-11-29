@@ -1,6 +1,6 @@
 #import "theme.typ": content-style, document-style, line-style, palette, rhythm
 
-#let choices(values, columns: auto, label-color: palette.primary, row-gap: none, column-gap: none) = layout(size => {
+#let choices(values, columns: auto, label-color: palette.primary, row-gap: none, column-gap: none, marked: none, marked-color: none) = layout(size => {
   set par(justify: false)
   let format(value) = {
     show math.equation: set text(top-edge: "bounds", bottom-edge: "bounds")
@@ -23,7 +23,9 @@
       .enumerate()
       .map(((index, value)) => block(width: 100%)[
         #set par(hanging-indent: content-style.answer-label-width + content-style.answer-label-gap)
-        #box(width: content-style.answer-label-width, text(weight: document-style.emphasis, fill: label-color)[#("ABCD".at(index)).])#h(content-style.answer-label-gap)#format(value)
+        #let letter = "ABCD".at(index)
+        #let label = if letter == marked { underline(letter) } else { letter }
+        #box(width: content-style.answer-label-width, text(weight: document-style.emphasis, fill: label-color)[#label.])#h(content-style.answer-label-gap)#if letter == marked and marked-color != none { text(fill: marked-color, format(value)) } else { format(value) }
       ]),
   )
 })

@@ -20,7 +20,7 @@ def publication_category(path: Path) -> str:
 
 
 def document_title(filename: str) -> str:
-    for suffix in (" - ĐỀ + ĐÁP ÁN.pdf", " - ĐỀ CÁCH.pdf", " - ĐÁP ÁN.pdf", " - ĐỀ.pdf", " - MA TRẬN.pdf"):
+    for suffix in (" - ĐỀ + ĐÁP ÁN.pdf", " - ĐỀ CÁCH.pdf", " - ĐÁP ÁN.pdf", " - ĐỀ.pdf", " - MA TRẬN.pdf", " (ĐA).pdf"):
         if filename.endswith(suffix):
             return filename.removesuffix(suffix)
     raise ValueError(f"Invalid publication filename: {filename}")
@@ -58,7 +58,16 @@ def document_files(path: Path) -> DocumentFiles:
     titles = {document_title(filename) for filename in mapping["filenames"].values()}
     if len(titles) != 1:
         raise ValueError(f"Inconsistent document titles in Drive filenames: {path}")
-    files["goc"] = (sources[0], titles.pop() + " - GỐC" + sources[0].suffix)
+    source_filename = titles.pop() + " - GỐC" + sources[0].suffix
+    for variant, (_, filename) in files.items():
+        if filename.endswith(" (ĐA).pdf"):
+            expected = Path(filename).with_suffix(sources[0].suffix).name
+            if variant not in ("dap-an", "de-dap-an") or not any(
+                s.get("original_name") == expected for s in manifest["sources"]
+            ):
+                raise ValueError(f"Source-named answer PDF must match the original filename: {filename}")
+            source_filename = expected
+    files["goc"] = (sources[0], source_filename)
     for _, filename in files.values():
         if "/" in filename or "\\" in filename:
             raise ValueError(f"Invalid Drive filename: {filename}")
