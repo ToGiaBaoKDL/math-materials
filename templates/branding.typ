@@ -36,6 +36,7 @@
   badge,
   title,
   branded: false,
+  solid-logo: false,
   palette: palette,
   title-align: left,
   title-offset: 0mm,
@@ -71,7 +72,9 @@
       (head.tab-width, 0mm),
       (head.tab-bottom, head.height),
       (0mm, head.height),
-      fill: gradient.linear((rgb("#E02232"), 0%), (palette.primary, 33%), (palette.primary, 100%), angle: 0deg),
+      fill: if solid-logo { palette.primary } else {
+        gradient.linear((rgb("#E02232"), 0%), (palette.primary, 33%), (palette.primary, 100%), angle: 0deg)
+      },
       stroke: none,
     ))
     #place(top + left, polygon(
@@ -89,7 +92,7 @@
     ))
     #let badge-display = if branded {
       image(
-        "/assets/branding/logo-original.png",
+        if solid-logo { "/assets/branding/logo-solid.svg" } else { "/assets/branding/logo-original.png" },
         width: head.badge-diameter,
         height: head.badge-diameter,
         fit: "contain",

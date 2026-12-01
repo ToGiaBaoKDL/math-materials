@@ -454,20 +454,20 @@
     "de": {
       "pdf": "assets/targets/2026-11/Chuyên đề/b01-hoan-vi-nen-tang/B01 - HOÁN VỊ NỀN TẢNG - ĐỀ.pdf",
       "pages": 3,
-      "bytes": 1211029,
-      "sha256": "1905e1574e1c176ae879fa57a8f2ca22a5b8bf473db68d7f08d5e7a5d8d27753"
+      "bytes": 201849,
+      "sha256": "784555fe4d74b2a525b220941425aaf381e4d1a4e9aa5008cac4177751afed75"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-11/Chuyên đề/b01-hoan-vi-nen-tang/B01 - HOÁN VỊ NỀN TẢNG - ĐỀ CÁCH.pdf",
       "pages": 9,
-      "bytes": 1226912,
-      "sha256": "5e392efccdfc28ee34730fdcf0cb9b92ba05beb9d5e3061638e4bc155aad372e"
+      "bytes": 224837,
+      "sha256": "d2c818a897fbeb237f08bfb6ac4a65dfd558183d32e37c1dfff09d02c175dffb"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-11/Chuyên đề/b01-hoan-vi-nen-tang/B01 - HOÁN VỊ NỀN TẢNG (ĐA).pdf",
       "pages": 9,
-      "bytes": 1323045,
-      "sha256": "5f3ed7ef4b812a840f151d2c0c5b89d74f2546fa8113a399565ee3da1cd82520"
+      "bytes": 321411,
+      "sha256": "9371df9389863283b1dd1ae40f808252474533a5eac36255f5788c9c3c584bb9"
     }
   },
   "qa": {
@@ -488,9 +488,9 @@
       "formula_check": "Decoded source expressions and checked their ordered math glyphs in each compiled PDF; set separators also checked across line wraps."
     },
     "checked_output_sha256": {
-      "de": "1905e1574e1c176ae879fa57a8f2ca22a5b8bf473db68d7f08d5e7a5d8d27753",
-      "de-cach": "5e392efccdfc28ee34730fdcf0cb9b92ba05beb9d5e3061638e4bc155aad372e",
-      "dap-an": "5f3ed7ef4b812a840f151d2c0c5b89d74f2546fa8113a399565ee3da1cd82520"
+      "de": "784555fe4d74b2a525b220941425aaf381e4d1a4e9aa5008cac4177751afed75",
+      "de-cach": "d2c818a897fbeb237f08bfb6ac4a65dfd558183d32e37c1dfff09d02c175dffb",
+      "dap-an": "9371df9389863283b1dd1ae40f808252474533a5eac36255f5788c9c3c584bb9"
     }
   }
 }

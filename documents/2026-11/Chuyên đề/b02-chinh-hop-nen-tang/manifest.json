@@ -534,20 +534,20 @@
     "de": {
       "pdf": "assets/targets/2026-11/Chuyên đề/b02-chinh-hop-nen-tang/B02 - CHỈNH HỢP NỀN TẢNG - ĐỀ.pdf",
       "pages": 3,
-      "bytes": 1203887,
-      "sha256": "5f8a6adddc1a371e7c92546a3e60d073f6a4aad89f6242cf2c1dc4cb687c17aa"
+      "bytes": 194336,
+      "sha256": "252edee8feb1cf1bb7dc71feadc83d4111c33af98d79041a0afdbd7b941541af"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-11/Chuyên đề/b02-chinh-hop-nen-tang/B02 - CHỈNH HỢP NỀN TẢNG - ĐỀ CÁCH.pdf",
       "pages": 11,
-      "bytes": 1233142,
-      "sha256": "a6b8aa005d93a712184a1bb765af5eb259140d89e347d3e071ca9869a5462bf5"
+      "bytes": 233262,
+      "sha256": "e2202eeebeb7ad9bc94fcf1827856e3083a4f8ab0bfab97a7b0906ebbfd083aa"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-11/Chuyên đề/b02-chinh-hop-nen-tang/B02 - CHỈNH HỢP NỀN TẢNG (ĐA).pdf",
       "pages": 12,
-      "bytes": 1363064,
-      "sha256": "e40bb09b7a2efe315bf14d863d67f42a181e06f817a9bca7b726553d45be4ea7"
+      "bytes": 364887,
+      "sha256": "063120ce4bc1396a8d8000d4985df50c77f568314dd3676b87582556e31d512b"
     }
   },
   "qa": {
@@ -568,9 +568,9 @@
       "formula_check": "Decoded source expressions and checked their ordered math glyphs in each compiled PDF; set separators also checked across line wraps."
     },
     "checked_output_sha256": {
-      "de": "5f8a6adddc1a371e7c92546a3e60d073f6a4aad89f6242cf2c1dc4cb687c17aa",
-      "de-cach": "a6b8aa005d93a712184a1bb765af5eb259140d89e347d3e071ca9869a5462bf5",
-      "dap-an": "e40bb09b7a2efe315bf14d863d67f42a181e06f817a9bca7b726553d45be4ea7"
+      "de": "252edee8feb1cf1bb7dc71feadc83d4111c33af98d79041a0afdbd7b941541af",
+      "de-cach": "e2202eeebeb7ad9bc94fcf1827856e3083a4f8ab0bfab97a7b0906ebbfd083aa",
+      "dap-an": "063120ce4bc1396a8d8000d4985df50c77f568314dd3676b87582556e31d512b"
     }
   }
 }

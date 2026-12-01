@@ -85,14 +85,17 @@
   show math.frac: it => math.display(it)
   set math.cases(gap: 0.8em)
   set par(justify: true, leading: lesson-style.leading, spacing: lesson-style.paragraph-gap)
+  let running-palette = palette + (accent: branding.at("accent", default: palette.accent))
   set page(paper: document-style.paper, margin: lesson-style.margin, fill: palette.paper, background: context {
     let number = counter(page).get().first()
     let total = counter(page).final().first()
     place(top + left, running-head(branding.badge, branding.header, branded: true, margin: lesson-style.margin,
+      palette: running-palette, solid-logo: branding.at("solid-logo", default: false),
       title-align: branding.at("header-align", default: left),
       title-offset: branding.at("header-offset", default: 0mm),
       title-x-offset: branding.at("header-x-offset", default: 0mm)))
     place(bottom + left, running-foot(branding.footer, number, total, margin: lesson-style.margin,
+      palette: running-palette,
       caption-align: branding.at("footer-align", default: left),
       caption-page-center: branding.at("footer-page-center", default: false),
       caption-offset: branding.at("footer-offset", default: 0mm),
