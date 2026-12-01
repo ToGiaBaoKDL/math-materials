@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "id": "phu-tho-12-kscl-lan1-ma-0107-26-27",
+  "kind": "exam",
+  "received_date": "2026-12-01",
+  "status": "implemented",
+  "metadata": {
+    "title": "Khảo sát chất lượng ôn TN THPT lần thứ 1 – Sở GD&ĐT Phú Thọ – Mã đề 0107",
+    "department": "Sở GD&ĐT Phú Thọ",
+    "school_year": "2026–2027",
+    "exam_code": "0107",
+    "duration_minutes": 90,
+    "subject": "Toán 12"
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Đề thi/phu-tho-12-kscl-lan1-ma-0107-26-27/trang-1.jpg",
+      "bytes": 625253,
+      "sha256": "9acc7aa08672ce3c8c7b3ae16e7b3b685f294876ab3006326850afdbe0e41346",
+      "original_name": "2aOboRGFaZfJ073PrbQrWUWmGEKJY1VzGoahw9zs.jpg",
+      "page": 1
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/phu-tho-12-kscl-lan1-ma-0107-26-27/trang-2.jpg",
+      "bytes": 593300,
+      "sha256": "78f8c327c014a36575caf13f2cdb88ed69661977ba595f4ffa45ea4e8251d05b",
+      "original_name": "2aOboRGFaa2G4ltBK4kcLfmFnrXJxszsFqp3CeIK.jpg",
+      "page": 2
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/phu-tho-12-kscl-lan1-ma-0107-26-27/trang-3.jpg",
+      "bytes": 795138,
+      "sha256": "fc0bfce3783ac174721dba34db67b8c2bab0af8a291915d967b83037a752eebd",
+      "original_name": "2aOboRGFaaKcXIYatFo1PQBbdxXAQQIdql22X2ky.jpg",
+      "page": 3
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/phu-tho-12-kscl-lan1-ma-0107-26-27/trang-4.jpg",
+      "bytes": 762640,
+      "sha256": "2199cb37451278a1f5bafe525b504307e517ffdf6429ae1003031ad951ca76ba",
+      "original_name": "2aOboRGFaaZS3sTt9kCEUpYm18jHZhhixyEf5nKy.jpg",
+      "page": 4
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/phu-tho-12-kscl-lan1-ma-0107-26-27/source.pdf",
+      "bytes": 3470422,
+      "sha256": "24b8ac7291a09cc9e96e04a142f9e01ef760a88d4bb4d30dcbb197b0c69a4483",
+      "original_name": "source.pdf",
+      "pages": 4,
+      "derivation": "Bốn ảnh nguồn theo số trang in trên đề."
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": false,
+    "questions": 22,
+    "question_pages": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "content_mapping": [
+    {
+      "id": "I-1",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 1,
+        "page": 1
+      }
+    },
+    {
+      "id": "I-1-figure",
+      "role": "figure",
+      "source": {
+        "section": "I",
+        "number": 1,
+        "page": 1,
+        "description": "Bảng số liệu ghép nhóm"
+      }
+    },
+    {
+      "id": "I-2",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 2,
+        "page": 1
+      }
+    },
+    {
+      "id": "I-3",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 3,
+        "page": 1
+      }
+    },
+    {
+      "id": "I-4",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 4,
+        "page": 1
+      }
+    },
+    {
+      "id": "I-5",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 5,
+        "page": 1
+      }
+    },
+    {
+      "id": "I-6",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 6,
+        "page": 1
+      }
+    },
+    {
+      "id": "I-6-figure",
+      "role": "figure",
+      "source": {
+        "section": "I",
+        "number": 6,
+        "page": 1,
+        "description": "Đồ thị hàm bậc ba"
+      }
+    },
+    {
+      "id": "I-7",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 7,
+        "page": 1
+      }
+    },
+    {
+      "id": "I-7-figure",
+      "role": "figure",
+      "source": {
+        "section": "I",
+        "number": 7,
+        "page": 1,
+        "description": "Hình hộp"
+      }
+    },
+    {
+      "id": "I-8",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 8,
+        "page": 1
+      }
+    },
+    {
+      "id": "I-9",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 9,
+        "page": 2
+      }
+    },
+    {
+      "id": "I-10",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 10,
+        "page": 2
+      }
+    },
+    {
+      "id": "I-10-figure",
+      "role": "figure",
+      "source": {
+        "section": "I",
+        "number": 10,
+        "page": 2,
+        "description": "Bảng biến thiên có tiệm cận đứng"
+      }
+    },
+    {
+      "id": "I-11",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 11,
+        "page": 2
+      }
+    },
+    {
+      "id": "I-11-figure",
+      "role": "figure",
+      "source": {
+        "section": "I",
+        "number": 11,
+        "page": 2,
+        "description": "Bảng biến thiên trên đoạn"
+      }
+    },
+    {
+      "id": "I-12",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 12,
+        "page": 2
+      }
+    },
+    {
+      "id": "I-12-figure",
+      "role": "figure",
+      "source": {
+        "section": "I",
+        "number": 12,
+        "page": 2,
+        "description": "Hình lập phương"
+      }
+    },
+    {
+      "id": "II-1",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 1,
+        "page": 2
+      }
+    },
+    {
+      "id": "II-2",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 2,
+        "page": 3,
+        "label_page": 2
+      }
+    },
+    {
+      "id": "II-2-figure",
+      "role": "figure",
+      "source": {
+        "section": "II",
+        "number": 2,
+        "page": 3,
+        "label_page": 2,
+        "description": "Lực căng dây và trọng lực của đèn chùm"
+      }
+    },
+    {
+      "id": "II-3",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 3,
+        "page": 3
+      }
+    },
+    {
+      "id": "II-4",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 4,
+        "page": 3
+      }
+    },
+    {
+      "id": "III-1",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 1,
+        "page": 3
+      }
+    },
+    {
+      "id": "III-1-figure",
+      "role": "figure",
+      "source": {
+        "section": "III",
+        "number": 1,
+        "page": 3,
+        "description": "Ba vectơ lực tại O"
+      }
+    },
+    {
+      "id": "III-2",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 2,
+        "page": 4,
+        "label_page": 3
+      }
+    },
+    {
+      "id": "III-2-figure",
+      "role": "figure",
+      "source": {
+        "section": "III",
+        "number": 2,
+        "page": 4,
+        "label_page": 3,
+        "description": "Lưới 2 × 4"
+      }
+    },
+    {
+      "id": "III-3",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 3,
+        "page": 4
+      }
+    },
+    {
+      "id": "III-4",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 4,
+        "page": 4
+      }
+    },
+    {
+      "id": "III-5",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 5,
+        "page": 4
+      }
+    },
+    {
+      "id": "III-5-figure",
+      "role": "figure",
+      "source": {
+        "section": "III",
+        "number": 5,
+        "page": 4,
+        "description": "Hình chóp đáy vuông"
+      }
+    },
+    {
+      "id": "III-6",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 6,
+        "page": 4
+      }
+    },
+    {
+      "id": "III-6-figure",
+      "role": "figure",
+      "source": {
+        "section": "III",
+        "number": 6,
+        "page": 4,
+        "description": "Bảng đèn 2 × 5"
+      }
+    }
+  ],
+  "provenance": {
+    "source_notes": [
+      "Chỉ chép phần in của đề SHCM. Các lựa chọn khoanh tay, thông tin thí sinh viết tay và nét nháp không thuộc đề."
+    ]
+  },
+  "variants": {
+    "de": {
+      "filename": "de.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "de-cach.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Đề thi",
+    "filenames": {
+      "de": "PHU-THO-12-KSCL-LAN1-MA-0107-26-27 - ĐỀ.pdf",
+      "de-cach": "PHU-THO-12-KSCL-LAN1-MA-0107-26-27 - ĐỀ CÁCH.pdf"
+    }
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Đề thi/phu-tho-12-kscl-lan1-ma-0107-26-27/de.pdf",
+      "pages": 5,
+      "bytes": 265678,
+      "sha256": "5bc0b11307b15bbab0bd76628954ba5723b839b1f21b08c4914cab9ddcaa6665"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Đề thi/phu-tho-12-kscl-lan1-ma-0107-26-27/de-cach.pdf",
+      "pages": 12,
+      "bytes": 304810,
+      "sha256": "0ec7fc258c6f1e5d145a45fb3151f06f8dea475bb6e05343b63e759cfac1e3a8"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "reviewed",
+    "content": "Đã đối chiếu bốn ảnh theo số trang in. Kiểm tra PDF có 12 + 4 + 6 câu theo thứ tự, 48 lựa chọn và 16 mệnh đề.",
+    "pagination": "5 trang A4. Mã đề 0107 đủ trên 5 trang; kiểm tra khoảng trắng với ngưỡng 25 mm không phát hiện khoảng trống vượt ngưỡng ngoài phần cuối trang cuối. Đã xem lại câu III.6 sau khi giãn ba điều kiện; cả câu, hình và dòng hỏi cuối nằm trọn trên trang 5.",
+    "figures": "Hai bảng biến thiên, đồ thị, các lưới và hình không gian dựng lại bằng vector. PDF có văn bản chọn được và font nhúng. Đã đối chiếu lại hình I.12 trên trang 2 của bản xuất: mặt trước là hình vuông cạnh 25 mm, đủ tám nhãn đỉnh và ba cạnh khuất. Lưới III.2 trên trang 4: đo bản PDF ở 360 dpi, ba đường ngang và năm đường dọc đều dày 7 pixel.",
+    "header": "Logo DXT nền đỏ đồng nhất; kiểm tra vùng logo trên cả 5 trang.",
+    "writing": "Đã kiểm tra 12 trang: đủ 22 câu và 22 khoảng làm bài, các hình và lựa chọn đi cùng câu. Chữ HẾT nằm sau phần kẻ trang cuối."
+  },
+  "publication": {
+    "include_writing": true
+  }
+}

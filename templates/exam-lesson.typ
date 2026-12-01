@@ -5,7 +5,7 @@
 #import "exam.typ": exam-end, exam-table
 
 // New exam identity reuses lesson components, with the source exam code in the folio.
-#let exam(title, code, body, variant: "de-dap-an", footer: move(dy: 0.6mm, contact-links(color: white))) = {
+#let exam(title, code, body, variant: "de-dap-an", solid-logo: false, footer: move(dy: 0.6mm, contact-links(color: white))) = {
   set document(title: title)
   set text(font: fonts.body, size: 13pt, lang: "vi", fill: palette.ink, overhang: false)
   show math.equation: set text(font: fonts.math, top-edge: "bounds", bottom-edge: "bounds")
@@ -13,7 +13,7 @@
   show math.frac: it => math.display(it)
   set par(justify: true, leading: 0.85em, spacing: 2.5mm)
   set page(paper: "a4", margin: lesson-style.margin, background: context {
-    place(top + left, running-head([DXT], lesson-style.branding.header, branded: true,
+    place(top + left, running-head([DXT], lesson-style.branding.header, branded: true, solid-logo: solid-logo,
       margin: lesson-style.margin, palette: palette,
       style: header-style + (strip-color: palette.primary.lighten(78%),)))
     place(bottom + left, running-foot(footer,
