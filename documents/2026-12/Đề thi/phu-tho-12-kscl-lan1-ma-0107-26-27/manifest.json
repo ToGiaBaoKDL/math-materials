@@ -405,14 +405,14 @@
     "de": {
       "pdf": "assets/targets/2026-12/Đề thi/phu-tho-12-kscl-lan1-ma-0107-26-27/de.pdf",
       "pages": 5,
-      "bytes": 265678,
-      "sha256": "5bc0b11307b15bbab0bd76628954ba5723b839b1f21b08c4914cab9ddcaa6665"
+      "bytes": 265426,
+      "sha256": "f8a31801bad3a286cbb449f15ca5462ec7111f517f6a0160c1f8313d18ceb261"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Đề thi/phu-tho-12-kscl-lan1-ma-0107-26-27/de-cach.pdf",
       "pages": 12,
-      "bytes": 304810,
-      "sha256": "0ec7fc258c6f1e5d145a45fb3151f06f8dea475bb6e05343b63e759cfac1e3a8"
+      "bytes": 304386,
+      "sha256": "958b509c68a9315155eb0233ce538347aa4e3a663fdd66f8754868533f37cd3b"
     }
   },
   "qa": {
@@ -421,7 +421,7 @@
     "content": "Đã đối chiếu bốn ảnh theo số trang in. Kiểm tra PDF có 12 + 4 + 6 câu theo thứ tự, 48 lựa chọn và 16 mệnh đề.",
     "pagination": "5 trang A4. Mã đề 0107 đủ trên 5 trang; kiểm tra khoảng trắng với ngưỡng 25 mm không phát hiện khoảng trống vượt ngưỡng ngoài phần cuối trang cuối. Đã xem lại câu III.6 sau khi giãn ba điều kiện; cả câu, hình và dòng hỏi cuối nằm trọn trên trang 5.",
     "figures": "Hai bảng biến thiên, đồ thị, các lưới và hình không gian dựng lại bằng vector. PDF có văn bản chọn được và font nhúng. Đã đối chiếu lại hình I.12 trên trang 2 của bản xuất: mặt trước là hình vuông cạnh 25 mm, đủ tám nhãn đỉnh và ba cạnh khuất. Lưới III.2 trên trang 4: đo bản PDF ở 360 dpi, ba đường ngang và năm đường dọc đều dày 7 pixel.",
-    "header": "Logo DXT nền đỏ đồng nhất; kiểm tra vùng logo trên cả 5 trang.",
+    "header": "Logo DXT nền đỏ đồng nhất. Đã kiểm tra trên cả hai bản: đường đỏ đầu trang mảnh 0,4 mm; dải đỏ chân trang cao 4 mm, ngang với mép chéo.",
     "writing": "Đã kiểm tra 12 trang: đủ 22 câu và 22 khoảng làm bài, các hình và lựa chọn đi cùng câu. Chữ HẾT nằm sau phần kẻ trang cuối."
   },
   "publication": {

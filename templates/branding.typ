@@ -147,6 +147,7 @@
   folio-width: footer-style.folio-width,
   folio-right-inset: none,
   folio-size: footer-style.folio-size,
+  strip-height: footer-style.strip-height,
   caption-align: left,
   caption-page-center: false,
   caption-offset: 0mm,
@@ -166,10 +167,10 @@
   let rule-left = text-x + measure(caption-label).width + foot.rule-gap
   let rule-right = folio-left - foot.rule-gap
   block(width: 100%, height: foot.height)[
-    #place(top + left, dy: bar-top - foot.strip-height, fading-rule(
+    #place(top + left, dy: bar-top - strip-height, fading-rule(
       size.width,
       palette.accent,
-      height: foot.strip-height,
+      height: strip-height,
       reverse: true,
     ))
     #place(top + left, dy: bar-top, rect(width: 100%, height: foot.bar-height, fill: palette.primary, stroke: none))

@@ -1,11 +1,14 @@
-#import "theme.typ": exam-lesson-palette as palette, lesson-style, fonts, header-style
+#import "theme.typ": exam-lesson-palette as palette, lesson-style, fonts, header-style, footer-style
 #import "branding.typ": running-head, running-foot
 #import "contacts.typ": contact-links
 #import "lesson.typ": lesson-heading, lesson-section
 #import "exam.typ": exam-end, exam-table
 
 // New exam identity reuses lesson components, with the source exam code in the folio.
-#let exam(title, code, body, variant: "de-dap-an", solid-logo: false, footer: move(dy: 0.6mm, contact-links(color: white))) = {
+#let exam(title, code, body, variant: "de-dap-an", solid-logo: false, accent: palette.accent,
+  match-footer-diagonal: false, footer: move(dy: 0.6mm, contact-links(color: white))) = {
+  let running-palette = palette + (accent: accent)
+  let head = header-style + (strip-color: palette.primary.lighten(78%),)
   set document(title: title)
   set text(font: fonts.body, size: 13pt, lang: "vi", fill: palette.ink, overhang: false)
   show math.equation: set text(font: fonts.math, top-edge: "bounds", bottom-edge: "bounds")
@@ -14,11 +17,11 @@
   set par(justify: true, leading: 0.85em, spacing: 2.5mm)
   set page(paper: "a4", margin: lesson-style.margin, background: context {
     place(top + left, running-head([DXT], lesson-style.branding.header, branded: true, solid-logo: solid-logo,
-      margin: lesson-style.margin, palette: palette,
-      style: header-style + (strip-color: palette.primary.lighten(78%),)))
+      margin: lesson-style.margin, palette: running-palette, style: head))
     place(bottom + left, running-foot(footer,
       counter(page).get().first(), counter(page).final().first(),
-      margin: lesson-style.margin, palette: palette, folio-width: 48mm, folio-right-inset: 6mm,
+      margin: lesson-style.margin, palette: running-palette, folio-width: 48mm, folio-right-inset: 6mm,
+      strip-height: if match-footer-diagonal { footer-style.height - footer-style.bar-height } else { footer-style.strip-height },
       folio: [#if code != none {[Mã đề #code – ]}Trang #counter(page).display()/#counter(page).final().first()]))
   })
   body
