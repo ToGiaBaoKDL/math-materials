@@ -330,20 +330,20 @@
     "de": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-2-toc-do-thay-doi-cua-mot-dai-luong/de.pdf",
       "pages": 8,
-      "bytes": 188058,
-      "sha256": "259068e5ef367f630562a20f406aa5be8e987cab62f42976b288cf92ba956dbb"
+      "bytes": 233293,
+      "sha256": "645359d53681e7f7c39fa99fee6605b951456b4b3efb773919e11ad78cb0180a"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-2-toc-do-thay-doi-cua-mot-dai-luong/de-cach.pdf",
       "pages": 21,
-      "bytes": 240001,
-      "sha256": "d88e487ebea7b50b4ab388fec2c825965467c69b23bb30fc5c3bfe7ff4f3e9d0"
+      "bytes": 288785,
+      "sha256": "f6575291954b509d1b3354b22bf1f106dac7e4de0dd902b48156df3e6b9835f4"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-2-toc-do-thay-doi-cua-mot-dai-luong/dap-an.pdf",
       "pages": 23,
-      "bytes": 450337,
-      "sha256": "031e0ed8bd7f26f3a3d294a88c9b7497d2b7bc6e9d4494d6696d76ae1cdbb042"
+      "bytes": 499516,
+      "sha256": "3ebe06ffe7928090bd84e81f261e407551d5dba28b3996284ca355507b9ee442"
     }
   },
   "qa": {

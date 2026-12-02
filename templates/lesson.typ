@@ -338,10 +338,11 @@
     #if source-id != none {
       context [#metadata((id: source-id, page: counter(page).get().first())) <exercise-location>]
     }
-    #let question-label = [#text(weight: document-style.emphasis, fill: palette.ink)[Câu #number:] #text(weight: document-style.emphasis, fill: palette.question-tag)[\[DXT\]]]
+    #let tag-color = if course-label { palette.heading } else { palette.question-tag }
+    #let question-label = [#text(weight: document-style.emphasis, fill: palette.ink)[Câu #number:] #text(weight: document-style.emphasis, fill: tag-color)[\[DXT\]]]
     #if course-label {
       block(width: 100%, above: 0pt, below: 4mm, sticky: true, layout(size => {
-        let title = [#question-label #text(weight: "bold", fill: palette.primary)[KHOÁ CHUYÊN SÂU TOÁN THỰC TẾ - XÁC SUẤT & VỀ ĐÍCH THPT]]
+        let title = [#question-label #text(weight: "bold", fill: palette.heading)[KHOÁ CHUYÊN SÂU TOÁN THỰC TẾ - XÁC SUẤT & VỀ ĐÍCH THPT]]
         let size-pt = 13pt
         let label-width = measure(text(size: size-pt, title)).width
         box(text(size: size-pt * calc.min(1, size.width / label-width), title))

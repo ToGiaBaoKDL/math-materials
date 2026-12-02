@@ -135,14 +135,14 @@
     "de": {
       "pdf": "assets/targets/2026-12/Livestream/th-bai-toan-chia-keo-euler/de.pdf",
       "pages": 2,
-      "bytes": 79019,
-      "sha256": "0fefe508e19502894b7491c71f0dbca4d7116f98e18332f6f18142f7d9066495"
+      "bytes": 123519,
+      "sha256": "5e6dfc8648809308a675181ffcfbf2eb454ce96b9b63c2087e7cfb010c00ee95"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Livestream/th-bai-toan-chia-keo-euler/de-cach.pdf",
       "pages": 5,
-      "bytes": 92529,
-      "sha256": "51aee9099de887acfe258e31d55248e084299e068d3a124f1b865a9227206bdf"
+      "bytes": 144639,
+      "sha256": "e90daf63fae18c0d4388ce5440c2d2ff9bfff5eb27d53ffafcd9f1ce74b2875f"
     }
   },
   "qa": {

@@ -11,7 +11,6 @@
   heading-content: lesson-heading(
     text(font: "Noto Sans", weight: "semibold", top-edge: "bounds", bottom-edge: "bounds")[TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ],
     "BUỔI 2: TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG",
-    palette: palette + (heading: rgb("#D40000"),),
     title-stretch: true,
     title-size: 28pt,
     horizontal-inset: 3mm,

@@ -54,6 +54,7 @@ Dùng template làm nguồn triển khai, skill làm quy tắc tái sử dụng.
 ### Nhãn câu bài giảng từ 02/12/2026
 
 - Livestream và Chuyên đề mới dùng `course-exercise` từ `templates/lesson.typ` cho mọi variant. Giữ “Câu X: [DXT] KHOÁ CHUYÊN SÂU TOÁN THỰC TẾ - XÁC SUẤT & VỀ ĐÍCH THPT” trên một dòng và bắt đầu đề bài ở dòng kế tiếp. Các tài liệu cũ dùng `exercise` như trước.
+- Tiêu đề bài giảng, nhãn `[DXT]` và tên khóa học trong dòng nhãn câu dùng chung màu đỏ `palette.heading`.
 
 ### Font và thành phần chung
 
