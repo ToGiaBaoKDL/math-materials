@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "id": "th-bai-toan-chia-keo-euler",
+  "kind": "livestream",
+  "received_date": "2026-12-02",
+  "status": "implemented",
+  "metadata": {
+    "title": "BÀI TOÁN CHIA KẸO EULER",
+    "topic": "TỔ HỢP - XÁC SUẤT",
+    "course": "SERIE CHINH PHỤC TỔ HỢP - XÁC SUẤT VD - VDC | THẦY DXT"
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Livestream/th-bai-toan-chia-keo-euler/source.docx",
+      "original_name": "LIVE BÀI TOÁN CHIA KẸO EULER.docx",
+      "bytes": 29089,
+      "sha256": "8f5fd807254185f1b71ae11112a0f7f1672badb6827754d814ed000385d820af"
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": false,
+    "questions": 10
+  },
+  "variants": {
+    "de": {
+      "filename": "de.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "de-cach.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Livestream",
+    "filenames": {
+      "de": "BÀI TOÁN CHIA KẸO EULER - ĐỀ.pdf",
+      "de-cach": "BÀI TOÁN CHIA KẸO EULER - ĐỀ CÁCH.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "cau-1",
+      "role": "question",
+      "source": {
+        "body_block": 1,
+        "end_block_exclusive": 2
+      }
+    },
+    {
+      "id": "cau-2",
+      "role": "question",
+      "source": {
+        "body_block": 2,
+        "end_block_exclusive": 3
+      }
+    },
+    {
+      "id": "cau-3",
+      "role": "question",
+      "source": {
+        "body_block": 3,
+        "end_block_exclusive": 4
+      }
+    },
+    {
+      "id": "cau-4",
+      "role": "question",
+      "source": {
+        "body_block": 4,
+        "end_block_exclusive": 5
+      }
+    },
+    {
+      "id": "cau-5",
+      "role": "question",
+      "source": {
+        "body_block": 5,
+        "end_block_exclusive": 6
+      }
+    },
+    {
+      "id": "cau-6",
+      "role": "question",
+      "source": {
+        "body_block": 6,
+        "end_block_exclusive": 7
+      }
+    },
+    {
+      "id": "cau-7",
+      "role": "question",
+      "source": {
+        "body_block": 7,
+        "end_block_exclusive": 8
+      }
+    },
+    {
+      "id": "cau-8",
+      "role": "question",
+      "source": {
+        "body_block": 8,
+        "end_block_exclusive": 9
+      }
+    },
+    {
+      "id": "cau-9",
+      "role": "question",
+      "source": {
+        "body_block": 9,
+        "end_block_exclusive": 10
+      }
+    },
+    {
+      "id": "cau-10",
+      "role": "question",
+      "source": {
+        "body_block": 10,
+        "end_block_exclusive": 11
+      }
+    }
+  ],
+  "provenance": {
+    "mathtype_preview_pairs": 8,
+    "source_notes": [
+      "Câu 5 chỉ cho cận trên x₄ ≤ 4 với nghiệm nguyên, nên có vô hạn nghiệm. Giữ nguyên điều kiện của DOCX."
+    ]
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Livestream/th-bai-toan-chia-keo-euler/de.pdf",
+      "pages": 2,
+      "bytes": 79019,
+      "sha256": "0fefe508e19502894b7491c71f0dbca4d7116f98e18332f6f18142f7d9066495"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Livestream/th-bai-toan-chia-keo-euler/de-cach.pdf",
+      "pages": 5,
+      "bytes": 92529,
+      "sha256": "51aee9099de887acfe258e31d55248e084299e068d3a124f1b865a9227206bdf"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "pending",
+    "question_headings": "Đã kiểm tra số thứ tự và từng nhãn câu trong tất cả các bản PDF. Mỗi nhãn nằm trọn một dòng, cùng trang với phần đầu đề bài.",
+    "running_branding": "Đã kiểm tra màu đỏ ở thanh nền và họa tiết đầu/chân trang trên mọi trang của từng PDF. Văn bản và tọa độ chữ trùng bản trước khi đổi màu."
+  }
+}

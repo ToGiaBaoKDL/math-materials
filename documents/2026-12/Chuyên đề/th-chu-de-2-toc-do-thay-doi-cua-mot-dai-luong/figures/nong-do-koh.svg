@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 176">
+  <title>Bảng biến thiên của nồng độ KOH, miền xét x ≥ 0</title>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" stroke="#999" stroke-width=".8"/>
+    </pattern>
+    <marker id="arrow" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3">
+      <path d="M0 0L6 3L0 6Z" fill="#c8102e"/>
+    </marker>
+  </defs>
+  <path fill="#f1d8de" d="M1 1H599V43H1ZM1 43H60V175H1Z"/>
+  <path fill="url(#hatch)" d="M60 43H372V175H60Z"/>
+  <g stroke="#c8102e" fill="none">
+    <rect x="1" y="1" width="598" height="174"/>
+    <path d="M60 1V175M1 43H599M1 72H599M266 43V175M270 43V175"/>
+    <path d="M105 92L225 153M295 90L351 113M391 118L551 155" stroke-width="1.5" marker-end="url(#arrow)"/>
+  </g>
+  <g font-family="Liberation Serif,serif" font-size="17" text-anchor="middle">
+    <g fill="#c8102e" font-style="italic"><text x="30" y="27">x</text><text x="30" y="63">y′</text><text x="30" y="130">y</text></g>
+    <text x="88" y="28">−∞</text><text x="268" y="28">−30</text><text x="372" y="28">0</text><text x="574" y="28">+∞</text>
+    <text x="476" y="64">−</text><text x="87" y="94">8</text><text x="244" y="165">−∞</text><text x="294" y="88">+∞</text><text x="373" y="120">100</text><text x="571" y="164">8</text>
+  </g>
+</svg>

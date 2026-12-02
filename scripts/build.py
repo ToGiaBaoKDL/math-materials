@@ -63,6 +63,10 @@ def build(entry: Path, variant: str | None = None) -> None:
             "--font-path",
             str(ROOT / "assets/fonts"),
         ]
+        if manifest["kind"] in ("tinh-hoa", "livestream") and manifest["received_date"] >= "2026-12-02":
+            command.extend(["--input", "course-label=true"])
+        if manifest["kind"] == "livestream" and name == "de-cach":
+            command.extend(["--input", "min-writing-lines=5"])
         for key, value in spec.get("inputs", {}).items():
             command.extend(["--input", f"{key}={value}"])
         print(f"Build {entry.parent.relative_to(ROOT)} → {pdf.name}", flush=True)

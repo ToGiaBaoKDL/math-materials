@@ -8,7 +8,7 @@
   below: 0pt,
 )[
   #solution-heading(below: heading-gap)
-  #for _ in range(lines) {
+  #for _ in range(calc.max(lines, int(sys.inputs.at("min-writing-lines", default: "0")))) {
     block(width: 100%, height: gap, above: 0pt, below: 0pt, align(bottom, line(
       length: 100%,
       stroke: writing-style.ruled-width + palette.ink.transparentize(100% - writing-style.ruled-opacity),

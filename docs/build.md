@@ -26,6 +26,8 @@ Makefile gọi `scripts/build.py` với `--font-path assets/fonts`, tìm tài li
 
 Sau mỗi lần build, script dùng `pdftoppm` (Poppler) để dò các dải trắng ngang trong vùng giữa header và footer. Dải dài hơn 25 mm được báo kèm tên PDF, số trang và vị trí tính từ mép trên. Hình và dòng kẻ được tính là nội dung. Khoảng trống sau nội dung cuối cùng của tài liệu được bỏ qua, trừ khi cả trang cuối trống. Đây là cảnh báo để duyệt lại bố cục. Có thể kiểm tra riêng với ngưỡng khác bằng `uv run python scripts/check_whitespace.py duong-dan/toi/de.pdf --threshold-mm 20`.
 
+Bài giảng Tinh Hoa và Livestream tiếp nhận từ 02/12/2026 nhận input `course-label=true` khi build để nhãn khóa học nằm trọn một dòng phía trên câu dẫn.
+
 ## Render hình
 
 Các hình cần hiển thị nét ổn định giữa trình đọc PDF có thể khai báo `figure_renders` trong manifest: `entry`, `output` (tương đối với thư mục tài liệu), `inputs`, `ppi`. Build dựng ảnh 600 dpi từ mã Typst trước khi biên dịch PDF; mã hình vector vẫn là nguồn chỉnh sửa. Mỗi lần build đều dựng lại các hình đã khai báo, kể cả khi chỉ build một variant PDF.

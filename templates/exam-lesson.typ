@@ -1,4 +1,4 @@
-#import "theme.typ": exam-lesson-palette as palette, lesson-style, fonts, header-style, footer-style
+#import "theme.typ": exam-lesson-palette as palette, lesson-style, fonts, header-style
 #import "branding.typ": running-head, running-foot
 #import "contacts.typ": contact-links
 #import "lesson.typ": lesson-heading, lesson-section
@@ -21,7 +21,7 @@
     place(bottom + left, running-foot(footer,
       counter(page).get().first(), counter(page).final().first(),
       margin: lesson-style.margin, palette: running-palette, folio-width: 48mm, folio-right-inset: 6mm,
-      strip-height: if match-footer-diagonal { footer-style.height - footer-style.bar-height } else { footer-style.strip-height },
+      match-diagonal: match-footer-diagonal,
       folio: [#if code != none {[Mã đề #code – ]}Trang #counter(page).display()/#counter(page).final().first()]))
   })
   body

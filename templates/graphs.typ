@@ -12,6 +12,7 @@
   breaks: (),
   domain: auto,
   points: (),
+  x-axis-label: [$x$],
   xticks: (),
   yticks: (),
   guides: (),
@@ -87,7 +88,7 @@
       ))
     }
     // Label plates are last, so guides can never run through a digit.
-    #label((width - pad + 0.5mm, origin.at(1)), [$x$], horizontal: left)
+    #label((width - pad + 0.5mm, origin.at(1)), x-axis-label, horizontal: left)
     #label((origin.at(0) - 1mm, pad - 0.5mm), [$y$], horizontal: right, vertical: bottom)
     #label(
       (origin.at(0) + origin-offset.at(0), origin.at(1) + origin-offset.at(1)),

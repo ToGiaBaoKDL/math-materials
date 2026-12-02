@@ -42,14 +42,18 @@ Dùng template làm nguồn triển khai, skill làm quy tắc tái sử dụng.
 
 Áp dụng cho **đề thi, chuyên đề/Tinh Hoa và livestream**, kể cả đề thi xuất thêm bản `de-cach`.
 
-- Với bản cách, đánh giá lượng thao tác cần viết của từng câu trước khi chọn số dòng. Câu nhận biết rất dễ, chỉ chọn đáp án hoặc làm một phép tính nhỏ chỉ chừa ít khoảng trống: giữ tối thiểu khoảng 3 dòng viết. Không cấp khoảng giải dài đồng loạt theo số câu hoặc loại trắc nghiệm.
+- Với bản cách, đánh giá lượng thao tác cần viết của từng câu trước khi chọn số dòng. Mỗi câu livestream có ít nhất 5 dòng viết, kể cả câu dễ. Trang có đúng 2 câu dành ít nhất 7 dòng cho mỗi câu. Kiểm tra lại từng trang trong PDF sau khi chỉnh vì số câu trên trang có thể thay đổi. Với đề thi và chuyên đề, câu rất dễ có thể chừa khoảng 3 dòng. Không cấp khoảng giải dài đồng loạt theo số câu hoặc loại trắc nghiệm.
 - Câu nhiều bước, chứng minh hoặc nhiều ý được chừa thêm khoảng theo lời giải dự kiến. Không suy độ khó chỉ từ độ dài câu dẫn hoặc việc có hình. Khi chưa chắc, ước lượng các bước giải cần thiết để chọn khoảng phù hợp.
-- Giữ câu hỏi cùng phần đầu vùng viết; cho phép nhiều câu ngắn trên một trang. Ưu tiên đưa câu tiếp theo lên nếu đủ chỗ, với tối thiểu khoảng 3 dòng cho câu dễ. Sau khi phân trang theo số dòng cần thiết, phần cuối trang còn dư trong bản cách phải có dòng viết nối tiếp bằng `final-writing-space`, không để một mảng trắng hoàn toàn. Không dùng `v(1fr)` trống để đẩy HẾT xuống cuối bản cách; dành phần dư cho dòng viết và giữ khoảng an toàn với footer.
+- Giữ câu hỏi cùng phần đầu vùng viết; cho phép nhiều câu ngắn trên một trang. Ưu tiên đưa câu tiếp theo lên nếu đủ chỗ cho phần đề và số dòng viết cần thiết. Sau khi phân trang theo số dòng cần thiết, phần cuối trang còn dư trong bản cách phải có dòng viết nối tiếp bằng `final-writing-space`, không để một mảng trắng hoàn toàn. Không dùng `v(1fr)` trống để đẩy HẾT xuống cuối bản cách; dành phần dư cho dòng viết và giữ khoảng an toàn với footer.
 - Với câu có hình, linh hoạt dùng grid hai cột: câu hỏi bên trái, hình bên phải; chọn tỉ lệ cột theo độ dài đề và kích thước hình, không bắt buộc chia đôi bằng nhau. Đáp án hoặc các ý dài có thể trải toàn chiều rộng bên dưới.
 - Ảnh đặt dưới toàn bộ câu hỏi cần khoảng hở thực khoảng 6–8 mm trước ảnh và 3–5 mm sau ảnh. Chèn khoảng cách ở cấp bố cục ngoài `align` để không bị mất do khoảng cách block lồng nhau; kiểm tra mép ảnh so với dòng chữ cuối.
 - Khi đặt hình bên cạnh, giữ toàn bộ câu dẫn liền mạch trong cột chữ, căn đầu cột; không tách nửa câu phía trên và nửa câu vào grid căn giữa gây khoảng hở. Đáp án/ý a–d đặt sát câu dẫn, không căn giữa theo chiều cao hình. Hình căn phải trong cột riêng và dùng khung sát nội dung.
 - Ưu tiên đặt cạnh bên cho hình đơn nhỏ, tránh để hình nhỏ đứng riêng ngay dưới câu hỏi tạo khoảng trống lớn. Hình rộng, nhóm nhiều hình hoặc câu có công thức dài vẫn có thể đặt dưới nếu dễ đọc hơn. Giữ nhãn đủ lớn, không ép hình/câu vào cột hẹp hoặc làm sai thứ tự đọc.
 - Việc có cần dựng thêm hình hay không theo [typst-figures](../typst-figures/SKILL.md): đề thi không có hình gốc thì không tự thêm hình minh họa.
+
+### Nhãn câu bài giảng từ 02/12/2026
+
+- Livestream và Chuyên đề mới dùng `course-exercise` từ `templates/lesson.typ` cho mọi variant. Giữ “Câu X: [DXT] KHOÁ CHUYÊN SÂU TOÁN THỰC TẾ - XÁC SUẤT & VỀ ĐÍCH THPT” trên một dòng và bắt đầu đề bài ở dòng kế tiếp. Các tài liệu cũ dùng `exercise` như trước.
 
 ### Font và thành phần chung
 

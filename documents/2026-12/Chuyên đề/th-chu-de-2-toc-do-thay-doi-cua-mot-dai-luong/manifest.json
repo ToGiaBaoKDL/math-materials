@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "id": "th-chu-de-2-toc-do-thay-doi-cua-mot-dai-luong",
+  "kind": "tinh-hoa",
+  "received_date": "2026-12-02",
+  "status": "implemented",
+  "metadata": {
+    "title": "CHỦ ĐỀ 2: TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG",
+    "topic": "TOÁN THỰC TẾ HÀM SỐ",
+    "lesson": 2,
+    "homework": true
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Chuyên đề/th-chu-de-2-toc-do-thay-doi-cua-mot-dai-luong/source.docx",
+      "original_name": "CHỦ ĐỀ 2 - TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG.docx",
+      "bytes": 1059023,
+      "sha256": "a81b7362f8fc3beaf4a79b4a98e76160530041fc0a886fdc60c0105e1c460db2"
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true,
+    "questions": 29,
+    "worked_examples": 12,
+    "practice_questions": 17
+  },
+  "variants": {
+    "de": {
+      "filename": "de.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "de-cach.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    },
+    "dap-an": {
+      "filename": "dap-an.pdf",
+      "inputs": {
+        "variant": "dap-an"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Chuyên đề",
+    "filenames": {
+      "de": "KHÓA TH - CHỦ ĐỀ 2 - TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG - ĐỀ.pdf",
+      "de-cach": "KHÓA TH - CHỦ ĐỀ 2 - TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG - ĐỀ CÁCH.pdf",
+      "dap-an": "KHÓA TH - CHỦ ĐỀ 2 - TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG - ĐÁP ÁN.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "bai-hoc-1",
+      "role": "question",
+      "source": {
+        "body_block": 4,
+        "end_block_exclusive": 11,
+        "solution_block": 5
+      }
+    },
+    {
+      "id": "bai-hoc-2",
+      "role": "question",
+      "source": {
+        "body_block": 11,
+        "end_block_exclusive": 19,
+        "solution_block": 13
+      }
+    },
+    {
+      "id": "bai-hoc-3",
+      "role": "question",
+      "source": {
+        "body_block": 19,
+        "end_block_exclusive": 27,
+        "solution_block": 21
+      }
+    },
+    {
+      "id": "bai-hoc-4",
+      "role": "question",
+      "source": {
+        "body_block": 27,
+        "end_block_exclusive": 35,
+        "solution_block": 28
+      }
+    },
+    {
+      "id": "bai-hoc-5",
+      "role": "question",
+      "source": {
+        "body_block": 35,
+        "end_block_exclusive": 45,
+        "solution_block": 36
+      }
+    },
+    {
+      "id": "bai-hoc-6",
+      "role": "question",
+      "source": {
+        "body_block": 45,
+        "end_block_exclusive": 55,
+        "solution_block": 48
+      }
+    },
+    {
+      "id": "bai-hoc-7",
+      "role": "question",
+      "source": {
+        "body_block": 55,
+        "end_block_exclusive": 68,
+        "solution_block": 58
+      }
+    },
+    {
+      "id": "bai-hoc-8",
+      "role": "question",
+      "source": {
+        "body_block": 69,
+        "end_block_exclusive": 78,
+        "solution_block": 70
+      }
+    },
+    {
+      "id": "bai-hoc-9",
+      "role": "question",
+      "source": {
+        "body_block": 78,
+        "end_block_exclusive": 88,
+        "solution_block": 79
+      }
+    },
+    {
+      "id": "bai-hoc-10",
+      "role": "question",
+      "source": {
+        "body_block": 88,
+        "end_block_exclusive": 99,
+        "solution_block": 89
+      }
+    },
+    {
+      "id": "bai-hoc-11",
+      "role": "question",
+      "source": {
+        "body_block": 100,
+        "end_block_exclusive": 113,
+        "solution_block": 104
+      }
+    },
+    {
+      "id": "bai-hoc-12",
+      "role": "question",
+      "source": {
+        "body_block": 113,
+        "end_block_exclusive": 131,
+        "solution_block": 116
+      }
+    },
+    {
+      "id": "tu-luyen-1",
+      "role": "question",
+      "source": {
+        "body_block": 132,
+        "end_block_exclusive": 136,
+        "solution_block": 133
+      }
+    },
+    {
+      "id": "tu-luyen-2",
+      "role": "question",
+      "source": {
+        "body_block": 136,
+        "end_block_exclusive": 144,
+        "solution_block": 137
+      }
+    },
+    {
+      "id": "tu-luyen-3",
+      "role": "question",
+      "source": {
+        "body_block": 144,
+        "end_block_exclusive": 147,
+        "solution_block": 145
+      }
+    },
+    {
+      "id": "tu-luyen-4",
+      "role": "question",
+      "source": {
+        "body_block": 147,
+        "end_block_exclusive": 157,
+        "solution_block": 148
+      }
+    },
+    {
+      "id": "tu-luyen-5",
+      "role": "question",
+      "source": {
+        "body_block": 157,
+        "end_block_exclusive": 164,
+        "solution_block": 158
+      }
+    },
+    {
+      "id": "tu-luyen-6",
+      "role": "question",
+      "source": {
+        "body_block": 164,
+        "end_block_exclusive": 172,
+        "solution_block": 165
+      }
+    },
+    {
+      "id": "tu-luyen-7",
+      "role": "question",
+      "source": {
+        "body_block": 172,
+        "end_block_exclusive": 183,
+        "solution_block": 177
+      }
+    },
+    {
+      "id": "tu-luyen-8",
+      "role": "question",
+      "source": {
+        "body_block": 183,
+        "end_block_exclusive": 196,
+        "solution_block": 186
+      }
+    },
+    {
+      "id": "tu-luyen-9",
+      "role": "question",
+      "source": {
+        "body_block": 196,
+        "end_block_exclusive": 206,
+        "solution_block": 201
+      }
+    },
+    {
+      "id": "tu-luyen-10",
+      "role": "question",
+      "source": {
+        "body_block": 206,
+        "end_block_exclusive": 218,
+        "solution_block": 213
+      }
+    },
+    {
+      "id": "tu-luyen-11",
+      "role": "question",
+      "source": {
+        "body_block": 218,
+        "end_block_exclusive": 241,
+        "solution_block": 224
+      }
+    },
+    {
+      "id": "tu-luyen-12",
+      "role": "question",
+      "source": {
+        "body_block": 241,
+        "end_block_exclusive": 264,
+        "solution_block": 248
+      }
+    },
+    {
+      "id": "tu-luyen-13",
+      "role": "question",
+      "source": {
+        "body_block": 264,
+        "end_block_exclusive": 279,
+        "solution_block": 269
+      }
+    },
+    {
+      "id": "tu-luyen-14",
+      "role": "question",
+      "source": {
+        "body_block": 279,
+        "end_block_exclusive": 295,
+        "solution_block": 286
+      }
+    },
+    {
+      "id": "tu-luyen-15",
+      "role": "question",
+      "source": {
+        "body_block": 295,
+        "end_block_exclusive": 319,
+        "solution_block": 300
+      }
+    },
+    {
+      "id": "tu-luyen-16",
+      "role": "question",
+      "source": {
+        "body_block": 319,
+        "end_block_exclusive": 339,
+        "solution_block": 324
+      }
+    },
+    {
+      "id": "tu-luyen-17",
+      "role": "question",
+      "source": {
+        "body_block": 339,
+        "end_block_exclusive": 358,
+        "solution_block": 344
+      }
+    }
+  ],
+  "provenance": {
+    "mathtype_preview_pairs": 418,
+    "source_notes": [
+      "Câu 7 dạng 1: nguồn ghi a(25) = −1,3 và kết luận vận tốc giảm. Theo công thức a(t) = −0,06t + 2,2 trong nguồn, a(25) = 0,7 và vận tốc đại số đang tăng.",
+      "Tự luyện 2: lời giải nguồn in v′ = −6t² + 12, dù đạo hàm của v = −3t² + 12t + 17 là −6t + 12. Bảng và kết quả dùng t = 2.",
+      "Tự luyện 5: nguồn so sánh dấu v′ để kết luận về thời gian gia tốc tăng. Từ hàm vận tốc trong đề, gia tốc tăng sau t ≈ 23,12 giây, tới khi t = 126 giây.",
+      "Tự luyện 8a: N được tính bằng trăm người. Nguồn kết luận 256 người thay vì 25 600 người.",
+      "Tự luyện 14: bảng nguồn ghi cực tiểu −3. Với v(t) = 3t² − 14t + 11, giá trị tại t = 7/3 là −16/3."
+    ]
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-2-toc-do-thay-doi-cua-mot-dai-luong/de.pdf",
+      "pages": 8,
+      "bytes": 188058,
+      "sha256": "259068e5ef367f630562a20f406aa5be8e987cab62f42976b288cf92ba956dbb"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-2-toc-do-thay-doi-cua-mot-dai-luong/de-cach.pdf",
+      "pages": 21,
+      "bytes": 240001,
+      "sha256": "d88e487ebea7b50b4ab388fec2c825965467c69b23bb30fc5c3bfe7ff4f3e9d0"
+    },
+    "dap-an": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-2-toc-do-thay-doi-cua-mot-dai-luong/dap-an.pdf",
+      "pages": 23,
+      "bytes": 450337,
+      "sha256": "031e0ed8bd7f26f3a3d294a88c9b7497d2b7bc6e9d4494d6696d76ae1cdbb042"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "pending",
+    "question_headings": "Đã kiểm tra số thứ tự và từng nhãn câu trong tất cả các bản PDF. Mỗi nhãn nằm trọn một dòng, cùng trang với phần đầu đề bài.",
+    "running_branding": "Đã kiểm tra màu đỏ ở thanh nền và họa tiết đầu/chân trang trên mọi trang của từng PDF. Văn bản và tọa độ chữ trùng bản trước khi đổi màu."
+  }
+}

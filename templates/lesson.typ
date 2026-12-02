@@ -96,6 +96,7 @@
       title-x-offset: branding.at("header-x-offset", default: 0mm)))
     place(bottom + left, running-foot(branding.footer, number, total, margin: lesson-style.margin,
       palette: running-palette,
+      match-diagonal: branding.at("match-footer-diagonal", default: false),
       caption-align: branding.at("footer-align", default: left),
       caption-page-center: branding.at("footer-page-center", default: false),
       caption-offset: branding.at("footer-offset", default: 0mm),
@@ -301,6 +302,7 @@
 #let exercise(
   number,
   body,
+  course-label: sys.inputs.at("course-label", default: "false") == "true",
   answers: (),
   statements: (),
   solution: [],
@@ -337,10 +339,19 @@
       context [#metadata((id: source-id, page: counter(page).get().first())) <exercise-location>]
     }
     #let question-label = [#text(weight: document-style.emphasis, fill: palette.ink)[Câu #number:] #text(weight: document-style.emphasis, fill: palette.question-tag)[\[DXT\]]]
+    #if course-label {
+      block(width: 100%, above: 0pt, below: 4mm, sticky: true, layout(size => {
+        let title = [#question-label #text(weight: "bold", fill: palette.primary)[KHOÁ CHUYÊN SÂU TOÁN THỰC TẾ - XÁC SUẤT & VỀ ĐÍCH THPT]]
+        let size-pt = 13pt
+        let label-width = measure(text(size: size-pt, title)).width
+        box(text(size: size-pt * calc.min(1, size.width / label-width), title))
+      }))
+    }
+    #let prompt-text = if course-label { body } else { [#question-label #body] }
     #if figure-side != none {
       grid(columns: figure-columns, gutter: 4mm, align: (left+top, center+horizon),
-        [#question-label #body], figure-side)
-    } else { [#question-label #body] }
+        prompt-text, figure-side)
+    } else { prompt-text }
     #if answers.len() > 0 {
       v(answer-gap)
       choices(answers, columns: answer-columns, column-gap: answer-column-gap, row-gap: answer-row-gap)
@@ -423,3 +434,6 @@
     ]
   }
 }
+
+// Question format for new Livestream and Chuyên đề materials.
+#let course-exercise = exercise.with(course-label: true)

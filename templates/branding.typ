@@ -147,6 +147,7 @@
   folio-width: footer-style.folio-width,
   folio-right-inset: none,
   folio-size: footer-style.folio-size,
+  match-diagonal: false,
   strip-height: footer-style.strip-height,
   caption-align: left,
   caption-page-center: false,
@@ -159,6 +160,7 @@
   let foot = footer-style
   let inset = page-insets(margin)
   let bar-top = foot.height - foot.bar-height
+  let strip-height = if match-diagonal { bar-top } else { strip-height }
   let right-inset = if folio-right-inset == none { inset.right } else { folio-right-inset }
   let folio-left = size.width - right-inset - folio-width
   let caption-width = folio-left - foot.caption-left - 2 * foot.rule-gap
