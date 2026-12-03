@@ -84,12 +84,12 @@
     "de-dap-an": {
       "pdf": "assets/targets/2026-12/Đề thi/le-thanh-tong-12-thi-thu-tn-thpt-26-27/de-dap-an.pdf",
       "pages": 24,
-      "bytes": 6052036,
-      "sha256": "8b4174f09bc7d3c47f917a8c34577ea7534898e3e0d4c41ff373cae599ced907"
+      "bytes": 6053302,
+      "sha256": "c068dfc68a8abe5c4e3a1dcf778a96c25a027c655c4c9a3b3e97db16fe4a0a84"
     }
   },
   "qa": {
-    "review_status": "reviewed",
+    "review_status": "pending",
     "compile": "passed",
     "content": "Đã kiểm tra cả 44 cặp câu–đáp án theo thứ tự hai mã với bảng ở trang 13 nguồn, gồm từng ý a–d và đáp số thập phân.",
     "layout": "Đáp án ngay dưới từng câu, phần II và III có hướng dẫn giải. Đã kiểm tra khoảng cách chú thích hình hai chu trình trong cả hai mã."
