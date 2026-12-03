@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "le-thanh-tong-12-thi-thu-tn-thpt-ma-559-26-27",
+  "kind": "exam",
+  "received_date": "2026-12-03",
+  "status": "implemented",
+  "metadata": {
+    "title": "ĐỀ THI THỬ TN THPT – TRƯỜNG TH-THCS-THPT LÊ THÁNH TÔNG – MÃ 559",
+    "codes": [
+      "559"
+    ],
+    "exam_date": "2026-11-29",
+    "subject": "Toán",
+    "school_year": "2026–2027"
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Đề thi/le-thanh-tong-12-thi-thu-tn-thpt-ma-559-26-27/source.pdf",
+      "original_name": "source.pdf",
+      "sha256": "02c3128f042b2faa246843f4b5a6d4d6468a0a4ce33ad0861df8572a6633aef7",
+      "bytes": 713960
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true
+  },
+  "variants": {
+    "de-dap-an": {
+      "filename": "le-thanh-tong-ma-559-de-dap-an.pdf",
+      "inputs": {
+        "variant": "de-dap-an"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Đề thi",
+    "filenames": {
+      "de-dap-an": "LE-THANH-TONG-12-THI-THU-TN-THPT-MA-559-26-27 - ĐỀ + ĐÁP ÁN.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "de-559",
+      "role": "question",
+      "source": {
+        "pages": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "id": "bang-dap-an",
+      "role": "solution",
+      "source": {
+        "pages": [
+          13,
+          13
+        ],
+        "path": "assets/sources/2026-12/Đề thi/le-thanh-tong-12-thi-thu-tn-thpt-26-27/source.pdf"
+      }
+    },
+    {
+      "id": "huong-dan",
+      "role": "solution",
+      "source": {
+        "pages": [
+          14,
+          24
+        ],
+        "path": "assets/sources/2026-12/Đề thi/le-thanh-tong-12-thi-thu-tn-thpt-26-27/source.pdf"
+      }
+    }
+  ],
+  "outputs": {
+    "de-dap-an": {
+      "pdf": "assets/targets/2026-12/Đề thi/le-thanh-tong-12-thi-thu-tn-thpt-ma-559-26-27/le-thanh-tong-ma-559-de-dap-an.pdf",
+      "pages": 12,
+      "bytes": 5818204,
+      "sha256": "4d08ab23416b04af1a38dba3526c9ba353473d8145203c993461119cd3c895f9"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "reviewed",
+    "content": "Đã đối chiếu đủ 22 câu kèm đáp án với phần mã 559 của bản đã duyệt.",
+    "layout": "So sánh hình ảnh 12 trang với bản hai mã. Chỉ tổng số trang ở footer thay đổi."
+  },
+  "provenance": {
+    "parent_document": "le-thanh-tong-12-thi-thu-tn-thpt-26-27",
+    "source_excerpt_pages": [
+      1,
+      6
+    ]
+  }
+}

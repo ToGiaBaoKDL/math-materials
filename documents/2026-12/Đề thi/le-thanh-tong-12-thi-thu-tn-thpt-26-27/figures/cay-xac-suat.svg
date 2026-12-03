@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 267 163" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 25.000,78.000 L 104.000,40.000" fill="none" stroke="#B00012" stroke-width="1.6"/>
+<path d="M 104.000,40.000 L 95.490,40.764 L 98.091,46.171 Z" fill="#B00012" stroke="#B00012" stroke-width="1"/>
+<text x="64.5" y="54.0" text-anchor="middle" font-family="Liberation Serif" font-size="14" fill="#191919">0,6</text>
+<path d="M 25.000,82.000 L 104.000,123.000" fill="none" stroke="#B00012" stroke-width="1.6"/>
+<path d="M 104.000,123.000 L 98.281,116.652 L 95.517,121.978 Z" fill="#B00012" stroke="#B00012" stroke-width="1"/>
+<text x="64.5" y="97.5" text-anchor="middle" font-family="Liberation Serif" font-size="14" fill="#191919">0,4</text>
+<path d="M 129.000,36.000 L 237.000,15.000" fill="none" stroke="#B00012" stroke-width="1.6"/>
+<path d="M 237.000,15.000 L 228.574,13.582 L 229.720,19.472 Z" fill="#B00012" stroke="#B00012" stroke-width="1"/>
+<text x="183.0" y="20.5" text-anchor="middle" font-family="Liberation Serif" font-size="14" fill="#191919">0,85</text>
+<path d="M 129.000,42.000 L 237.000,65.000" fill="none" stroke="#B00012" stroke-width="1.6"/>
+<path d="M 237.000,65.000 L 229.800,60.399 L 228.551,66.268 Z" fill="#B00012" stroke="#B00012" stroke-width="1"/>
+<text x="183.0" y="48.5" text-anchor="middle" font-family="Liberation Serif" font-size="14" fill="#191919">0,15</text>
+<path d="M 129.000,121.000 L 237.000,98.000" fill="none" stroke="#B00012" stroke-width="1.6"/>
+<path d="M 237.000,98.000 L 228.551,96.732 L 229.800,102.601 Z" fill="#B00012" stroke="#B00012" stroke-width="1"/>
+<text x="183.0" y="104.5" text-anchor="middle" font-family="Liberation Serif" font-size="14" fill="#191919">0,6</text>
+<path d="M 129.000,127.000 L 237.000,150.000" fill="none" stroke="#B00012" stroke-width="1.6"/>
+<path d="M 237.000,150.000 L 229.800,145.399 L 228.551,151.268 Z" fill="#B00012" stroke="#B00012" stroke-width="1"/>
+<text x="183.0" y="133.5" text-anchor="middle" font-family="Liberation Serif" font-size="14" fill="#191919">0,4</text>
+<text x="13" y="85" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">Ω</text>
+<text x="117" y="43" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">A</text>
+<text x="117" y="129" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">Ā</text>
+<text x="250" y="19" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">B</text>
+<text x="250" y="70" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">B̄</text>
+<text x="250" y="102" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">B</text>
+<text x="250" y="156" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">B̄</text>
+</svg>

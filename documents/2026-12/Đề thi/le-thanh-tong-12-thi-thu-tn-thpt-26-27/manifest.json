@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "le-thanh-tong-12-thi-thu-tn-thpt-26-27",
+  "kind": "exam",
+  "received_date": "2026-12-03",
+  "status": "implemented",
+  "metadata": {
+    "title": "ĐỀ THI THỬ TN THPT – TRƯỜNG TH-THCS-THPT LÊ THÁNH TÔNG",
+    "codes": [
+      "559",
+      "869"
+    ],
+    "exam_date": "2026-11-29"
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Đề thi/le-thanh-tong-12-thi-thu-tn-thpt-26-27/source.pdf",
+      "original_name": "de-thi-thu-tot-nghiep-thpt-2027-mon-toan-truong-le-thanh-tong-tp-hcm.pdf",
+      "sha256": "cc249a7fb2f8b05b358ab64b3a0613ce215a86d41e334738530b579fd4a6e28d",
+      "bytes": 1744951
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true
+  },
+  "variants": {
+    "de-dap-an": {
+      "filename": "de-dap-an.pdf",
+      "inputs": {
+        "variant": "de-dap-an"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Đề thi",
+    "filenames": {
+      "de-dap-an": "ĐỀ THI THỬ TN THPT – TRƯỜNG TH-THCS-THPT LÊ THÁNH TÔNG - ĐỀ + ĐÁP ÁN.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "de-559",
+      "role": "question",
+      "source": {
+        "pages": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "id": "de-869",
+      "role": "question",
+      "source": {
+        "pages": [
+          7,
+          12
+        ]
+      }
+    },
+    {
+      "id": "bang-dap-an",
+      "role": "solution",
+      "source": {
+        "pages": [
+          13,
+          13
+        ]
+      }
+    },
+    {
+      "id": "huong-dan",
+      "role": "solution",
+      "source": {
+        "pages": [
+          14,
+          24
+        ]
+      }
+    }
+  ],
+  "outputs": {
+    "de-dap-an": {
+      "pdf": "assets/targets/2026-12/Đề thi/le-thanh-tong-12-thi-thu-tn-thpt-26-27/de-dap-an.pdf",
+      "pages": 24,
+      "bytes": 6052036,
+      "sha256": "8b4174f09bc7d3c47f917a8c34577ea7534898e3e0d4c41ff373cae599ced907"
+    }
+  },
+  "qa": {
+    "review_status": "reviewed",
+    "compile": "passed",
+    "content": "Đã kiểm tra cả 44 cặp câu–đáp án theo thứ tự hai mã với bảng ở trang 13 nguồn, gồm từng ý a–d và đáp số thập phân.",
+    "layout": "Đáp án ngay dưới từng câu, phần II và III có hướng dẫn giải. Đã kiểm tra khoảng cách chú thích hình hai chu trình trong cả hai mã."
+  }
+}

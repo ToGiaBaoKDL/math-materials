@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 220">
+  <polygon points="82.4217,29.4911 127.578,29.4911 159.509,61.4217 159.509,106.578 127.578,138.509 82.4217,138.509 50.4911,106.578 50.4911,61.4217" stroke="#262626" fill="none" stroke-width="1.6" />
+  <line x1="87.96495468552742" y1="31.787208176024617" x2="146.5745789630079" y2="56.06410943734845" stroke="#B00012" stroke-width="1.6" stroke-dasharray="none" />
+  <polygon points="153.0417356905869,58.742893463904075 145.42652866591263,58.83574803488231 147.72262926010316,53.29247083981459" fill="#B00012" />
+  <line x1="129.87442310373083" y1="35.0343847769018" x2="154.15132436505465" y2="93.64400905438228" stroke="#575757" stroke-width="1.6" stroke-dasharray="4 3" />
+  <polygon points="156.83010839161028,100.11116578196129 151.37968576752078,94.79205935147755 156.9229629625885,92.49595875728701" fill="#575757" />
+  <line x1="157.21279182397538" y1="66.96495468552742" x2="132.93589056265157" y2="125.5745789630079" stroke="#B00012" stroke-width="1.6" stroke-dasharray="none" />
+  <polygon points="130.25710653609593,132.0417356905869 130.1642519651177,124.42652866591263 135.70752916018543,126.72262926010316" fill="#B00012" />
+  <line x1="153.96561522309818" y1="108.87442310373083" x2="95.35599094561772" y2="133.15132436505465" stroke="#575757" stroke-width="1.6" stroke-dasharray="4 3" />
+  <polygon points="88.88883421803871,135.83010839161028 94.20794064852245,130.37968576752078 96.50404124271299,135.9229629625885" fill="#575757" />
+  <line x1="122.03504531447258" y1="136.21279182397538" x2="63.4254210369921" y2="111.93589056265157" stroke="#B00012" stroke-width="1.6" stroke-dasharray="none" />
+  <polygon points="56.95826430941309,109.25710653609593 64.57347133408737,109.1642519651177 62.27737073989683,114.70752916018543" fill="#B00012" />
+  <line x1="80.12557689626917" y1="132.96561522309818" x2="55.84867563494533" y2="74.35599094561773" stroke="#575757" stroke-width="1.6" stroke-dasharray="4 3" />
+  <polygon points="53.169891608389705,67.88883421803872 58.62031423247919,73.20794064852247 53.07703703741147,75.504041242713" fill="#575757" />
+  <line x1="52.78720817602462" y1="101.03504531447258" x2="77.06410943734843" y2="42.4254210369921" stroke="#B00012" stroke-width="1.6" stroke-dasharray="none" />
+  <polygon points="79.74289346390407,35.95826430941309 79.8357480348823,43.573471334087365 74.29247083981457,41.27737073989683" fill="#B00012" />
+  <line x1="56.0343847769018" y1="59.12557689626917" x2="114.64400905438228" y2="34.84867563494534" stroke="#575757" stroke-width="1.6" stroke-dasharray="4 3" />
+  <polygon points="121.11116578196129,32.169891608389705 115.79205935147755,37.620314232479195 113.49595875728701,32.07703703741148" fill="#575757" />
+  <circle cx="82.4216774904597" cy="29.49110758183408" r="5" fill="#005CE8" stroke="#202020" />
+  <text x="75.91605914025318" y="18.7851555291422" text-anchor="middle" font-family="Liberation Serif" font-size="16">1</text>
+  <circle cx="127.5783225095403" cy="29.49110758183408" r="5" fill="#BF1531" stroke="#202020" />
+  <text x="134.08394085974683" y="18.7851555291422" text-anchor="middle" font-family="Liberation Serif" font-size="16">2</text>
+  <circle cx="159.5088924181659" cy="61.4216774904597" r="5" fill="#BF1531" stroke="#202020" />
+  <text x="175.2148444708578" y="59.916059140253175" text-anchor="middle" font-family="Liberation Serif" font-size="16">3</text>
+  <circle cx="159.5088924181659" cy="106.5783225095403" r="5" fill="#005CE8" stroke="#202020" />
+  <text x="175.2148444708578" y="118.08394085974683" text-anchor="middle" font-family="Liberation Serif" font-size="16">4</text>
+  <circle cx="127.5783225095403" cy="138.5088924181659" r="5" fill="#F5C800" stroke="#202020" />
+  <text x="134.08394085974683" y="159.2148444708578" text-anchor="middle" font-family="Liberation Serif" font-size="16">5</text>
+  <circle cx="82.4216774904597" cy="138.5088924181659" r="5" fill="#BF1531" stroke="#202020" />
+  <text x="75.91605914025318" y="159.2148444708578" text-anchor="middle" font-family="Liberation Serif" font-size="16">6</text>
+  <circle cx="50.49110758183408" cy="106.5783225095403" r="5" fill="#F5C800" stroke="#202020" />
+  <text x="34.7851555291422" y="118.08394085974683" text-anchor="middle" font-family="Liberation Serif" font-size="16">7</text>
+  <circle cx="50.49110758183408" cy="61.421677490459714" r="5" fill="#005CE8" stroke="#202020" />
+  <text x="34.7851555291422" y="59.91605914025318" text-anchor="middle" font-family="Liberation Serif" font-size="16">8</text>
+  <text x="105" y="89" text-anchor="middle" font-family="Liberation Serif" font-size="14">O</text>
+  <text x="105" y="182" text-anchor="middle" font-family="Liberation Serif" font-size="16">Bát giác đều</text>
+  <text x="105" y="203" text-anchor="middle" font-family="Liberation Serif" font-size="13">Quay 90° theo chiều kim đồng hồ</text>
+  <line x1="317.96495468552746" y1="31.787208176024617" x2="376.574578963008" y2="56.06410943734845" stroke="#B00012" stroke-width="1.6" stroke-dasharray="none" />
+  <polygon points="383.04173569058696,58.742893463904075 375.4265286659127,58.83574803488231 377.72262926010325,53.29247083981459" fill="#B00012" />
+  <line x1="387.2127918239754" y1="66.96495468552742" x2="362.9358905626515" y2="125.5745789630079" stroke="#B00012" stroke-width="1.6" stroke-dasharray="none" />
+  <polygon points="360.2571065360959,132.0417356905869 360.1642519651176,124.42652866591263 365.70752916018535,126.72262926010316" fill="#B00012" />
+  <line x1="352.03504531447254" y1="136.21279182397538" x2="293.425421036992" y2="111.93589056265157" stroke="#B00012" stroke-width="1.6" stroke-dasharray="none" />
+  <polygon points="286.95826430941304,109.25710653609593 294.5734713340873,109.1642519651177 292.27737073989675,114.70752916018543" fill="#B00012" />
+  <line x1="282.7872081760246" y1="101.03504531447258" x2="307.0641094373485" y2="42.42542103699209" stroke="#B00012" stroke-width="1.6" stroke-dasharray="none" />
+  <polygon points="309.7428934639041,35.95826430941308 309.8357480348824,43.573471334087365 304.29247083981465,41.27737073989682" fill="#B00012" />
+  <circle cx="312.42167749045973" cy="29.49110758183408" r="5" fill="#005CE8" stroke="#202020" />
+  <text x="305.9160591402532" y="18.7851555291422" text-anchor="middle" font-family="Liberation Serif" font-size="16">1</text>
+  <circle cx="389.50889241816594" cy="61.4216774904597" r="5" fill="#BF1531" stroke="#202020" />
+  <text x="405.21484447085777" y="59.916059140253175" text-anchor="middle" font-family="Liberation Serif" font-size="16">3</text>
+  <circle cx="357.57832250954027" cy="138.5088924181659" r="5" fill="#F5C800" stroke="#202020" />
+  <text x="364.0839408597468" y="159.2148444708578" text-anchor="middle" font-family="Liberation Serif" font-size="16">5</text>
+  <circle cx="280.49110758183406" cy="106.5783225095403" r="5" fill="#F5C800" stroke="#202020" />
+  <text x="264.78515552914223" y="118.08394085974683" text-anchor="middle" font-family="Liberation Serif" font-size="16">7</text>
+  <text x="335" y="182" text-anchor="middle" font-family="Liberation Serif" font-size="16">Chu trình 1</text>
+  <text x="335" y="203" text-anchor="middle" font-family="Liberation Serif" font-size="16">1 → 3 → 5 → 7 → 1</text>
+  <line x1="577.8744231037308" y1="35.034384776901796" x2="602.1513243650547" y2="93.64400905438228" stroke="#B00012" stroke-width="1.6" stroke-dasharray="none" />
+  <polygon points="604.8301083916103,100.11116578196129 599.3796857675209,94.79205935147755 604.9229629625886,92.49595875728701" fill="#B00012" />
+  <line x1="601.9656152230982" y1="108.87442310373083" x2="543.3559909456177" y2="133.15132436505465" stroke="#B00012" stroke-width="1.6" stroke-dasharray="none" />
+  <polygon points="536.8888342180387,135.83010839161028 542.2079406485224,130.37968576752078 544.504041242713,135.9229629625885" fill="#B00012" />
+  <line x1="528.1255768962692" y1="132.96561522309818" x2="503.84867563494527" y2="74.35599094561773" stroke="#B00012" stroke-width="1.6" stroke-dasharray="none" />
+  <polygon points="501.16989160838966,67.88883421803872 506.62031423247913,73.20794064852247 501.0770370374114,75.504041242713" fill="#B00012" />
+  <line x1="504.0343847769018" y1="59.12557689626917" x2="562.6440090543823" y2="34.84867563494534" stroke="#B00012" stroke-width="1.6" stroke-dasharray="none" />
+  <polygon points="569.1111657819613,32.169891608389705 563.7920593514776,37.620314232479195 561.495958757287,32.07703703741148" fill="#B00012" />
+  <circle cx="575.5783225095403" cy="29.49110758183408" r="5" fill="#BF1531" stroke="#202020" />
+  <text x="582.0839408597468" y="18.7851555291422" text-anchor="middle" font-family="Liberation Serif" font-size="16">2</text>
+  <circle cx="607.5088924181659" cy="106.5783225095403" r="5" fill="#005CE8" stroke="#202020" />
+  <text x="623.2148444708578" y="118.08394085974683" text-anchor="middle" font-family="Liberation Serif" font-size="16">4</text>
+  <circle cx="530.4216774904597" cy="138.5088924181659" r="5" fill="#BF1531" stroke="#202020" />
+  <text x="523.9160591402532" y="159.2148444708578" text-anchor="middle" font-family="Liberation Serif" font-size="16">6</text>
+  <circle cx="498.49110758183406" cy="61.421677490459714" r="5" fill="#005CE8" stroke="#202020" />
+  <text x="482.78515552914223" y="59.91605914025318" text-anchor="middle" font-family="Liberation Serif" font-size="16">8</text>
+  <text x="553" y="182" text-anchor="middle" font-family="Liberation Serif" font-size="16">Chu trình 2</text>
+  <text x="553" y="203" text-anchor="middle" font-family="Liberation Serif" font-size="16">2 → 4 → 6 → 8 → 2</text>
+</svg>

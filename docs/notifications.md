@@ -57,7 +57,7 @@ Mẫu `exam` dùng các khối sau; tên kỳ thi, trường/Sở, môn, năm h�
 
 📍 File đề: <LINK DRIVE ĐÃ ĐỐI CHIẾU>
 
-🔥 Cộng đồng học tập miễn phí Mukbang Toán Thực Tế & Xác Suất cùng team thầy DXT: https://zalo.me/g/n2me9hw5l29ahqe8idlx
+🔥 Cộng đồng học tập miễn phí Mukbang Toán Thực Tế & Xác Suất cùng team thầy DXT: https://zalo.me/g/acicvej6uxuvjwhtpomb
 
 Thầy Thắng chúc em học tập hiệu quả. Đạt 9+ GHK1 nhé!! Siuuuu 🏆🏆
 ```
