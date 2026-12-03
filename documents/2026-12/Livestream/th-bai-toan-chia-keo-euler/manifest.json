@@ -135,20 +135,20 @@
     "de": {
       "pdf": "assets/targets/2026-12/Livestream/th-bai-toan-chia-keo-euler/de.pdf",
       "pages": 2,
-      "bytes": 123519,
-      "sha256": "5e6dfc8648809308a675181ffcfbf2eb454ce96b9b63c2087e7cfb010c00ee95"
+      "bytes": 118812,
+      "sha256": "9b27bbb8f5248b3ff98a26f45e0ca4afa843590253131927a8e66ec42036915b"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Livestream/th-bai-toan-chia-keo-euler/de-cach.pdf",
       "pages": 5,
-      "bytes": 144639,
-      "sha256": "e90daf63fae18c0d4388ce5440c2d2ff9bfff5eb27d53ffafcd9f1ce74b2875f"
+      "bytes": 139730,
+      "sha256": "2f3d5ef9de7479b6174023a65c5be64ed7ed6179aa121aa7c5f999775d087cdb"
     }
   },
   "qa": {
     "compile": "passed",
     "review_status": "pending",
-    "question_headings": "Đã kiểm tra số thứ tự và từng nhãn câu trong tất cả các bản PDF. Mỗi nhãn nằm trọn một dòng, cùng trang với phần đầu đề bài.",
+    "question_headings": "Đã kiểm tra đủ 10 nhãn Câu X: [DXT] cùng dòng với đề bài trong cả bản đề và bản cách.",
     "running_branding": "Đã kiểm tra màu đỏ ở thanh nền và họa tiết đầu/chân trang trên mọi trang của từng PDF. Văn bản và tọa độ chữ trùng bản trước khi đổi màu."
   }
 }
