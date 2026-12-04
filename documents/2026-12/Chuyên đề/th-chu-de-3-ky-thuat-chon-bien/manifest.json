@@ -1,0 +1,461 @@
+{
+  "schema_version": 1,
+  "id": "th-chu-de-3-ky-thuat-chon-bien",
+  "kind": "tinh-hoa",
+  "received_date": "2026-12-03",
+  "status": "implemented",
+  "metadata": {
+    "title": "CHỦ ĐỀ 3: KỸ THUẬT CHỌN BIẾN THIẾT LẬP HÀM",
+    "lesson": 3,
+    "homework": true,
+    "topic": "TOÁN THỰC TẾ HÀM SỐ"
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/source.docx",
+      "original_name": "CHỦ ĐỀ 3 - KỸ THUẬT CHỌN BIẾN.docx",
+      "bytes": 3544873,
+      "sha256": "df976797db8ffb173b6284ec34429fc49bd65959bddc38d3aeea8e6b9ff8ce50"
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true,
+    "questions": 37,
+    "worked_examples": 10,
+    "practice_questions": 27
+  },
+  "variants": {
+    "de": {
+      "filename": "de.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "de-cach.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    },
+    "dap-an": {
+      "filename": "dap-an.pdf",
+      "inputs": {
+        "variant": "dap-an"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Chuyên đề",
+    "filenames": {
+      "de": "KHÓA TH - CHỦ ĐỀ 3 - KỸ THUẬT CHỌN BIẾN THIẾT LẬP HÀM - ĐỀ.pdf",
+      "de-cach": "KHÓA TH - CHỦ ĐỀ 3 - KỸ THUẬT CHỌN BIẾN THIẾT LẬP HÀM - ĐỀ CÁCH.pdf",
+      "dap-an": "KHÓA TH - CHỦ ĐỀ 3 - KỸ THUẬT CHỌN BIẾN THIẾT LẬP HÀM - ĐÁP ÁN.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "bai-hoc-1",
+      "role": "question",
+      "source": {
+        "body_block": 2,
+        "end_block_exclusive": 11,
+        "solution_block": 6,
+        "printed_number": 2
+      }
+    },
+    {
+      "id": "bai-hoc-2",
+      "role": "question",
+      "source": {
+        "body_block": 11,
+        "end_block_exclusive": 22,
+        "solution_block": 14,
+        "printed_number": 3
+      }
+    },
+    {
+      "id": "bai-hoc-3",
+      "role": "question",
+      "source": {
+        "body_block": 22,
+        "end_block_exclusive": 32,
+        "solution_block": 23,
+        "printed_number": 4
+      }
+    },
+    {
+      "id": "bai-hoc-4",
+      "role": "question",
+      "source": {
+        "body_block": 32,
+        "end_block_exclusive": 43,
+        "solution_block": 34,
+        "printed_number": 5
+      }
+    },
+    {
+      "id": "bai-hoc-5",
+      "role": "question",
+      "source": {
+        "body_block": 43,
+        "end_block_exclusive": 52,
+        "solution_block": 45,
+        "printed_number": 6
+      }
+    },
+    {
+      "id": "bai-hoc-6",
+      "role": "question",
+      "source": {
+        "body_block": 52,
+        "end_block_exclusive": 66,
+        "solution_block": 55,
+        "printed_number": 9
+      }
+    },
+    {
+      "id": "bai-hoc-7",
+      "role": "question",
+      "source": {
+        "body_block": 66,
+        "end_block_exclusive": 77,
+        "solution_block": 70,
+        "printed_number": 10
+      }
+    },
+    {
+      "id": "bai-hoc-8",
+      "role": "question",
+      "source": {
+        "body_block": 77,
+        "end_block_exclusive": 89,
+        "solution_block": 81,
+        "printed_number": 21
+      }
+    },
+    {
+      "id": "bai-hoc-9",
+      "role": "question",
+      "source": {
+        "body_block": 89,
+        "end_block_exclusive": 107,
+        "solution_block": 91,
+        "printed_number": 4
+      }
+    },
+    {
+      "id": "bai-hoc-10",
+      "role": "question",
+      "source": {
+        "body_block": 107,
+        "end_block_exclusive": 121,
+        "solution_block": 109,
+        "printed_number": null
+      }
+    },
+    {
+      "id": "tu-luyen-1",
+      "role": "question",
+      "source": {
+        "body_block": 122,
+        "end_block_exclusive": 132,
+        "solution_block": 125,
+        "printed_number": 8
+      }
+    },
+    {
+      "id": "tu-luyen-2",
+      "role": "question",
+      "source": {
+        "body_block": 132,
+        "end_block_exclusive": 143,
+        "solution_block": 136,
+        "printed_number": 24
+      }
+    },
+    {
+      "id": "tu-luyen-3",
+      "role": "question",
+      "source": {
+        "body_block": 143,
+        "end_block_exclusive": 159,
+        "solution_block": 145,
+        "printed_number": 21
+      }
+    },
+    {
+      "id": "tu-luyen-4",
+      "role": "question",
+      "source": {
+        "body_block": 159,
+        "end_block_exclusive": 172,
+        "solution_block": 161,
+        "printed_number": 23
+      }
+    },
+    {
+      "id": "tu-luyen-5",
+      "role": "question",
+      "source": {
+        "body_block": 172,
+        "end_block_exclusive": 188,
+        "solution_block": 174,
+        "printed_number": 11
+      }
+    },
+    {
+      "id": "tu-luyen-6",
+      "role": "question",
+      "source": {
+        "body_block": 188,
+        "end_block_exclusive": 196,
+        "solution_block": 190,
+        "printed_number": 12
+      }
+    },
+    {
+      "id": "tu-luyen-7",
+      "role": "question",
+      "source": {
+        "body_block": 196,
+        "end_block_exclusive": 211,
+        "solution_block": 199,
+        "printed_number": 9
+      }
+    },
+    {
+      "id": "tu-luyen-8",
+      "role": "question",
+      "source": {
+        "body_block": 211,
+        "end_block_exclusive": 225,
+        "solution_block": 214,
+        "printed_number": 11
+      }
+    },
+    {
+      "id": "tu-luyen-9",
+      "role": "question",
+      "source": {
+        "body_block": 225,
+        "end_block_exclusive": 242,
+        "solution_block": 228,
+        "printed_number": 14
+      }
+    },
+    {
+      "id": "tu-luyen-10",
+      "role": "question",
+      "source": {
+        "body_block": 242,
+        "end_block_exclusive": 259,
+        "solution_block": 246,
+        "printed_number": 15
+      }
+    },
+    {
+      "id": "tu-luyen-11",
+      "role": "question",
+      "source": {
+        "body_block": 259,
+        "end_block_exclusive": 271,
+        "solution_block": 262,
+        "printed_number": 16
+      }
+    },
+    {
+      "id": "tu-luyen-12",
+      "role": "question",
+      "source": {
+        "body_block": 271,
+        "end_block_exclusive": 285,
+        "solution_block": 275,
+        "printed_number": 17
+      }
+    },
+    {
+      "id": "tu-luyen-13",
+      "role": "question",
+      "source": {
+        "body_block": 285,
+        "end_block_exclusive": 298,
+        "solution_block": 287,
+        "printed_number": 18
+      }
+    },
+    {
+      "id": "tu-luyen-14",
+      "role": "question",
+      "source": {
+        "body_block": 298,
+        "end_block_exclusive": 316,
+        "solution_block": 301,
+        "printed_number": 19
+      }
+    },
+    {
+      "id": "tu-luyen-15",
+      "role": "question",
+      "source": {
+        "body_block": 316,
+        "end_block_exclusive": 331,
+        "solution_block": 320,
+        "printed_number": 17
+      }
+    },
+    {
+      "id": "tu-luyen-16",
+      "role": "question",
+      "source": {
+        "body_block": 331,
+        "end_block_exclusive": 343,
+        "solution_block": 334,
+        "printed_number": 18
+      }
+    },
+    {
+      "id": "tu-luyen-17",
+      "role": "question",
+      "source": {
+        "body_block": 343,
+        "end_block_exclusive": 358,
+        "solution_block": 346,
+        "printed_number": 29
+      }
+    },
+    {
+      "id": "tu-luyen-18",
+      "role": "question",
+      "source": {
+        "body_block": 358,
+        "end_block_exclusive": 369,
+        "solution_block": 360,
+        "printed_number": 2
+      }
+    },
+    {
+      "id": "tu-luyen-19",
+      "role": "question",
+      "source": {
+        "body_block": 369,
+        "end_block_exclusive": 385,
+        "solution_block": 372,
+        "printed_number": 3
+      }
+    },
+    {
+      "id": "tu-luyen-20",
+      "role": "question",
+      "source": {
+        "body_block": 385,
+        "end_block_exclusive": 395,
+        "solution_block": 388,
+        "printed_number": 5
+      }
+    },
+    {
+      "id": "tu-luyen-21",
+      "role": "question",
+      "source": {
+        "body_block": 395,
+        "end_block_exclusive": 410,
+        "solution_block": 397,
+        "printed_number": 6
+      }
+    },
+    {
+      "id": "tu-luyen-22",
+      "role": "question",
+      "source": {
+        "body_block": 410,
+        "end_block_exclusive": 430,
+        "solution_block": 412,
+        "printed_number": 7
+      }
+    },
+    {
+      "id": "tu-luyen-23",
+      "role": "question",
+      "source": {
+        "body_block": 430,
+        "end_block_exclusive": 444,
+        "solution_block": 432,
+        "printed_number": 27
+      }
+    },
+    {
+      "id": "tu-luyen-24",
+      "role": "question",
+      "source": {
+        "body_block": 444,
+        "end_block_exclusive": 458,
+        "solution_block": 446,
+        "printed_number": 28
+      }
+    },
+    {
+      "id": "tu-luyen-25",
+      "role": "question",
+      "source": {
+        "body_block": 458,
+        "end_block_exclusive": 480,
+        "solution_block": 462,
+        "printed_number": 29
+      }
+    },
+    {
+      "id": "tu-luyen-26",
+      "role": "question",
+      "source": {
+        "body_block": 480,
+        "end_block_exclusive": 493,
+        "solution_block": 483,
+        "printed_number": 30
+      }
+    },
+    {
+      "id": "tu-luyen-27",
+      "role": "question",
+      "source": {
+        "body_block": 493,
+        "end_block_exclusive": 507,
+        "solution_block": 496,
+        "printed_number": 7
+      }
+    }
+  ],
+  "provenance": {
+    "mathtype_equations": 733,
+    "mathtype_preview_pairs": 733,
+    "corrections": {
+      "tu-luyen-10": "Câu 15: nguồn gạch chân A nhưng ghi Chọn B. Phép tính và kết luận trong lời giải đều cho 32π/9 m³ (A).",
+      "bai-hoc-5": "Câu 6: thay 9πR³ bằng 9πa³ trong lời giải theo giả thiết của đề.",
+      "tu-luyen-8": "Câu 11: từ MQ² = 2(2 − x)² suy ra MQ = √2 |2 − x|."
+    }
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/de.pdf",
+      "pages": 15,
+      "bytes": 1754956,
+      "sha256": "6455d7c7591235fe0b8f42e74ee0fed4442599be18b7dd44e535710e8a328878"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/de-cach.pdf",
+      "pages": 36,
+      "bytes": 1833711,
+      "sha256": "286c1f939d84354fbdeac6322fdc265a719cee1f031201e22761a5b7d763deb7"
+    },
+    "dap-an": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/dap-an.pdf",
+      "pages": 45,
+      "bytes": 2581487,
+      "sha256": "07ca4b7013241057ce4ea4a4f176a6f2b9aa714404ce6eedb13dadcdbf1ac772"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "pending"
+  }
+}
