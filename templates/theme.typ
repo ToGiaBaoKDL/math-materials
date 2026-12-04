@@ -161,7 +161,7 @@
   solution-heading-gap: 5mm,
   branding: (
     badge: [DXT],
-    header: [THẦY ĐỖ XUÂN THẮNG - CHUYÊN LUYỆN THI MÔN TOÁN THPT 10.11.12 - TỐT NGHIỆP, HSA, TSA],
+    header: [THẦY ĐỖ XUÂN THẮNG DXT - CHUYÊN LUYỆN THI 8+ 9+ THPT/HSA/TSA],
     footer: [DXT – HỌC THẤU HIỂU – THI BỨT PHÁ],
   ),
 )

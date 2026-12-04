@@ -13,17 +13,17 @@
   "bai-hoc-2": [
     #align(center, image("../figures/hinh-hop-15.svg", width: 68.0mm))
 
-    Gọi $x$ Gọi $x$ là chiều rộng của đáy, $h$ là chiều cao của đáy.
+    Gọi $x$ là chiều rộng của đáy, $h$ là chiều cao của bể.
 
     Thể tích của khối hộp chữ nhật không nắp bằng $200 "m"^(3)$ nên ta có
 
-    $V = 2 x dot x dot h = 200 "cm"^(3) ⇒ h = frac(100, x^(2))$.
+    $V = 2 x dot x dot h = 200 "m"^(3) ⇒ h = frac(100, x^(2))$.
 
     Diện tích bể nước là $S = 2 x^(2) + 6 x h = 2 x^(2) + frac(600, x) = f lr(( x ))$.
 
     $f' lr(( x )) = 4 x - frac(600, x^(2)) = 0 ⇔ x = root(3, 150)$. Suy ra $min f lr(( x )) = f lr(( root(3, 150) ))$.
 
-    Chi phí thấp nhất để xây bể là $f lr(( root(3, 150) ))$. $"300.000"$ $≈$ $51$ triệu đồng.
+    Chi phí thấp nhất để xây bể là $f lr(( root(3, 150) )) dot "300.000" ≈ "51.000.000"$ đồng.
   ],
   "bai-hoc-3": [
     Gọi bán kính đáy của bình là $x ( "cm" "," x > 0 )$
@@ -60,7 +60,7 @@
   "bai-hoc-5": [
     #align(center, image("../figures/image61.png", width: 52.1mm))
 
-    Tìm điều kiện để $S_("nhom") = S_(x q) = π R l = π R sqrt(R^(2) + h^(2))$ đạt giá trị nhỏ nhất
+    Tìm điều kiện để $S_("nhôm") = S_(x q) = π R l = π R sqrt(R^(2) + h^(2))$ đạt giá trị nhỏ nhất
 
     \+ Ta có: $V = frac(1, 3) π R^(2) h = 9 π a^(3) ⇔ R^(2) h = 27 a^(3)$ $⇒ h$ $= frac(27 a^(3), R^(2))$
 
@@ -89,7 +89,7 @@
 
     #align(center, image("../figures/image99.png", width: 96.2mm))
 
-    Vậy anh An phải chèo thuyền sang bờ ở điểm $D$ cách $B$ một khoảng bằng $frac(9, sqrt(7)) "km"$ thì đến $B$ sớm nhất.
+    Vậy anh An phải chèo thuyền sang bờ ở điểm $D$ cách $C$ một khoảng bằng $frac(9, sqrt(7)) "km"$ thì đến $B$ sớm nhất.
   ],
   "bai-hoc-7": [
     Đặt $M B = x ( "km" "," 0 ≤ x ≤ 10 )$, khi đó, $A M = 10 - x ( "km" )$ và $M C = sqrt(M B^(2) + C B^(2)) = sqrt(x^(2) + 16) ( "km" )$
@@ -105,7 +105,7 @@
     Vậy $M$ cách $B$ một khoảng $3 "km"$ trên đoạn $A B$ (điểm nối dây từ đất liền ra đảo) thì tổng chi phí lắp đặt là nhỏ nhất.
   ],
   "bai-hoc-8": [
-    #align(center, image("../figures/image132.svg", width: 87.3mm))
+    #align(center, image("../figures/image132.svg", width: 108mm))
 
     Đặt $B C = x lr(( x > 0 ))$. Ta cần tìm $x$ để độ dài $C D$ đạt GTNN.
 
@@ -118,6 +118,7 @@
     BBT
 
     #align(center, image("../figures/image140.png", width: 109.8mm))
+    Vậy chiều dài tối thiểu của thang là $f(2) = 4 sqrt(2)$ m.
   ],
   "bai-hoc-9": [
     Đáp án: 15.
@@ -128,7 +129,7 @@
 
     Cạnh đáy của lăng trụ lục giác đều: $A B = H K = 90 - 2 x$
 
-    Chiều cao của lăng trụ lục giác đều: $H A = M H dot tan 60^(0) = x sqrt(3)$
+    Chiều cao của lăng trụ lục giác đều: $H A = M H dot tan 60° = x sqrt(3)$
 
     Diện tích đáy của lăng trụ lục giác đều: $S_(A B C D E F) = 6 S_(A B O) = 6 dot frac(sqrt(3), 4) lr(( 90 - 2 x ))^(2)$
 
@@ -224,18 +225,20 @@
 
     BBT
 
-    #align(center, variation(($0$, $6$, $+infinity$), ([], $108000$, $+infinity$), (1, 0, 1), ((0.5, $-$), (1.5, $+$)), (1,), variable: $x$, function: $y$, derivative: $y'$))
+    #align(center, variation(($0$, $6$, $+infinity$), ($+infinity$, $108 thin 000 thin 000$, $+infinity$), (1, 0, 1), ((0.5, $-$), (1.5, $+$)), (1,), variable: $x$, function: $y$, derivative: $y'$))
   ],
   "tu-luyen-4": [
+    Chọn C
+
     Gọi $R$ và $h$ lần lượt là bán kính và chiều cao của bể chứa nước.
 
     Ta có thể tích bể chứa nước là: $V = 1$ $⇒ π R^(2) h = 1 ⇔ h = frac(1, π R^(2))$.
 
     Diện tích nắp và mặt đáy bể chứa nước là: $S_(1) = π R^(2)$.
 
-    Diện tích xung quanh của bể chứa nước là: $S_(2) = 2 π R h = 2 π R . frac(1, π R^(2)) = frac(2, R)$.
+    Diện tích xung quanh của bể chứa nước là: $S_(2) = 2 π R h = 2 π R dot frac(1, π R^(2)) = frac(2, R)$.
 
-    Chi phí làm bể chứa nước là: $f lr(( R )) = 6 π R^(2) + 2 π R^(2) + 4 . frac(2, R)$ $= 8 π R^(2) + frac(8, R)$ (trăm nghìn đồng).
+    Chi phí làm bể chứa nước là: $f lr(( R )) = 6 π R^(2) + 2 π R^(2) + 4 dot frac(2, R)$ $= 8 π R^(2) + frac(8, R)$ (trăm nghìn đồng).
 
     Ta có: $f' lr(( R )) = 16 π R - frac(8, R^(2))$. Xét $f' lr(( R )) = 0 ⇔ 16 π R - frac(8, R^(2)) = 0$ $⇔ 2 π R^(3) - 1 = 0 ⇔ R = root(3, frac(1, 2 π))$.
 
@@ -272,7 +275,7 @@
 
     Dựa vào bảng biến thiên $T lr(( x ))$ đạt giá trị nhỏ nhất tại $x = root(3, frac(11, 2))$.
 
-    Vậy chi phí ít nhất bằng $T = 150 root(3, frac(11, 2))^(2) + frac(1650, root(3, frac(11, 2)))$ $= "1.402.127"$ đồng.
+    Vậy chi phí ít nhất bằng $T = 150 root(3, frac(11, 2))^(2) + frac(1650, root(3, frac(11, 2)))$ $≈ "1.402,127"$ nghìn đồng. Làm tròn đến hàng nghìn được 1.402.000 đồng.
   ],
   "tu-luyen-6": [
     Chọn A
@@ -398,7 +401,7 @@
 
     Cho $f ' lr(( x )) = 0 ⇒ x = frac(15, frac(1, π) + frac(1, 4))$. Suy ra tổng diện tích hai hình nhỏ nhất khi $x = frac(60 π, 4 + π)$.
 
-    Khi đó cạnh hình vuông sẽ là $60 - frac(60 π, 4 + π) ≈ "33,61"$.
+    Khi đó chiều dài đoạn dây uốn thành hình vuông là $60 - frac(60 π, 4 + π) ≈ "33,61"$.
   ],
   "tu-luyen-12": [
     Chọn C
@@ -520,9 +523,9 @@
 
     Vậy $d = sqrt(85 t^(2) - 70 t + 25)$.
 
-    Đặt $f ( t ) = sqrt(85 t^(2) - 70 t + 25) ($ với $t > 0 )$.
+    Đặt $f ( t ) = sqrt(85 t^(2) - 70 t + 25)$ với $t ≥ 0$.
 
-    Bài toán trở thành tìm $min_(t ∈ ( 0 ";" 5 )) f ( t )$.
+    Bài toán trở thành tìm $min_(t ≥ 0) f(t)$.
 
     Ta có $f ' ( t ) = frac(170 t - 70, 2 sqrt(85 t^(2) - 70 t + 25)) "," f ' ( t )$ $= 0$ $⇔ t$ $= frac(7, 17) ( h ) .$
 
@@ -530,7 +533,7 @@
 
     #align(center, image("../figures/image529.png", width: 94.8mm))
 
-    Từ bảng biến thiên, ta có $min_(x ∈ lr(( 0 ";" frac(π, 2) ))) f ( t ) = f lr(( frac(7, 17) ))$ $= frac(6 sqrt(85), 17)$ $≈ "3,524"$ (hải lí)
+    Từ bảng biến thiên, ta có $min_(t ≥ 0) f(t) = f lr(( frac(7, 17) ))$ $= frac(6 sqrt(85), 17)$ $≈ "3,254"$ (hải lí). Khoảng cách nhỏ nhất sau $frac(7, 17)$ giờ.
   ],
   "tu-luyen-18": [
     Đáp án: 2,16.
@@ -579,9 +582,11 @@
     Vậy $T_(max) = frac(3 sqrt(25^(2) + "15,5"^(2)), 2) + frac(15, 2) lr(( sqrt(3) + frac(π, 6) )) + frac(3 lr(( 15 + "15,5" )), 4) ≈ "83,9"$ giây $≈ "1,4"$ phút.
   ],
   "tu-luyen-20": [
+    Chọn A
+
     #align(center, image("../figures/image583.png", width: 58.2mm))
 
-    Gọi $D "," E$ lần lượt là tâm đáy nhưu hình vẽ. Đặt bán kính đáy là $r = x ∈ lr(( 0 ";" R ))$.
+    Gọi $D "," E$ lần lượt là tâm đáy như hình vẽ. Đặt bán kính đáy là $r = x ∈ lr(( 0 ";" R ))$.
 
     Ta có $frac(G C, C E) = frac(F G, A E)$ $⇒ frac(R - x, R) = frac(F G, 2 R)$ $⇒ F G = 2 lr(( R - x )) = h$
 
@@ -589,7 +594,7 @@
 
     $V = π r^(2) h = 2 π x^(2) lr(( R - x )) =$ $8 π dot frac(x, 2) dot frac(x, 2) lr(( R - x )) ≤$ $8 π lr(( frac(frac(x, 2) + frac(x, 2) + R - x, 3) ))^(3)$ $= frac(8 π R^(3), 27)$.
 
-    Dấu $' ' = ' '$ xảy ra khi $frac(x, 2) = R - x ⇔ x = frac(2 R, 3) .$
+    Dấu bằng xảy ra khi $frac(x, 2) = R - x ⇔ x = frac(2 R, 3) .$
   ],
   "tu-luyen-21": [
     Chọn D
@@ -602,11 +607,11 @@
 
     Ta có $frac(V_(1), V_(2)) + 1 = frac(V, V - V_(1))$. Do đó để $frac(V_(1), V_(2))$ đạt GTLN thì $V_(1)$ đạt GTLN.
 
-    TH 1: Xét trường hợp $S I ≤ R$
+    TH 1: Xét trường hợp $S H ≤ R$
 
-    Khi đó thể tích của hình nón đạt GTLN khi $S I = R$ Lúc đó $V_(1) = frac(π R^(3), 3)$.
+    Khi đó thể tích của hình nón đạt GTLN khi $S H = R$ Lúc đó $V_(1) = frac(π R^(3), 3)$.
 
-    TH 2: $lr(( S I > R )) I$ nằm trong tam giác $S A B$ như hình vẽ.
+    TH 2: $lr(( S H > R )) I$ nằm trong tam giác $S A B$ như hình vẽ.
 
     Đặt $I H = x lr(( x > 0 ))$. Ta có
 
@@ -621,17 +626,17 @@
 
     Gọi $H C = x ( 0 < x < 70 )$ và $D K = y ( 0 < y < 70 )$.
 
-    Quãng đường đi từ $A$ đến $C$ là $A C = sqrt(100^(2) + x^(2)) ⇒ t_(1) = frac(A C, v_("Sahara ")) = frac(sqrt(10^(2) + x^(2)), 30) .$
+    Quãng đường đi từ $A$ đến $C$ là $A C = sqrt(10^(2) + x^(2)) ⇒ t_(1) = frac(A C, v_("Sahara ")) = frac(sqrt(10^(2) + x^(2)), 30) .$
 
-    Quãng đường đi từ $D$ đến $B$ là $D B = sqrt(100^(2) + y^(2)) ⇒ t_(2) = frac(D B, v_("Sahara ")) = frac(sqrt(10^(2) + y^(2)), 30) .$
+    Quãng đường đi từ $D$ đến $B$ là $D B = sqrt(10^(2) + y^(2)) ⇒ t_(2) = frac(D B, v_("Sahara ")) = frac(sqrt(10^(2) + y^(2)), 30) .$
 
-    Quãng đường đi từ $C$ đến $D$ là $t_(3) = frac(C D, v_("duong nhua ")) = frac(70 - ( x + y ), 50) .$
+    Quãng đường đi từ $C$ đến $D$ là $t_(3) = frac(C D, v_("đường nhựa")) = frac(70 - ( x + y ), 50) .$
 
     Tổng thời gian mà nhà địa chất học đi từ $A$ đến $B$ là $T = t_(1) + t_(2) + t_(3)$
 
     Suy ra $T ( x ";" y ) = frac(sqrt(10^(2) + x^(2)), 30) + frac(sqrt(10^(2) + y^(2)), 30) + frac(70 - ( x + y ), 50) .$
 
-    Đây là một biểu thức có dạng đối xứng 2 biến $x "," y$ và ta cân tìm $min T ( x ";" y )$
+    Đây là một biểu thức có dạng đối xứng 2 biến $x "," y$ và ta cần tìm $min T ( x ";" y )$
 
     Ta có $T ( x ";" y ) = frac(sqrt(10^(2) + x^(2)), 30) + frac(sqrt(10^(2) + y^(2)), 30) + frac(70 - ( x + y ), 50)$.
 
@@ -645,9 +650,9 @@
 
     $vec(f ' ( u ) = frac(u, 30 sqrt(10^(2) + u^(2))) - frac(1, 50) = 0, ⇔ sqrt(10^(2) + u^(2)) = frac(5 u, 3) > 0 ⇔ u = frac(15, 2) ., delim: #none)$
 
-    Lập bảng biến thiên, ta có $min_(x ∈ lr(( 0 ";" frac(π, 2) ))) f ( u ) = f lr(( frac(15, 2) ))$ $= frac(29, 30) .$
+    Lập bảng biến thiên, ta có $min_(0 < u < 70) f ( u ) = f lr(( frac(15, 2) ))$ $= frac(29, 30) .$
 
-    Do đó, ta có $T ( x ";" y ) = f ( x ) + f ( y ) ≥ frac(29, 30) + frac(29, 30)$ $= frac(29, 15)$ $≈ "1,93"$.
+    Do đó, ta có $T ( x ";" y ) = f ( x ) + f ( y ) ≥ frac(29, 30) + frac(29, 30)$ $= frac(29, 15)$ $≈ "1,93"$ giờ.
 
     Dấu "=" xảy ra khi và chỉ khi $x = y = frac(15, 2) ( "km" )$.
   ],
@@ -675,7 +680,7 @@
     Vậy, thể tích khối lăng trụ lớn nhất khi $x = frac(a, 6)$. Nên $b = 6$.
   ],
   "tu-luyen-24": [
-    Đáp án: $"99,8"$.
+    Đáp án: $"98,8"$.
 
     #align(center, image("../figures/image690.png", width: 74.3mm))
 
@@ -693,9 +698,9 @@
 
     Ta có: $V' ( x ) = 2 sqrt(3) lr(( frac(1, 3) - frac(4 sqrt(3), 3) x + 3 x^(2) ))$ $= 0$ $⇔ x$ $= frac(sqrt(3), 3)$ hoặc $x = frac(sqrt(3), 9)$.
 
-    Lập bảng giá trị của $V ( x )$ với $x ∈ lr(( 0 ";" frac(2, 3) ))$ ta thấy $V ( x )$ đạt giá trị lớn nhất bằng $frac(8, 81)$ tại $x = frac(sqrt(3), 9)$.
+    Lập bảng giá trị của $V ( x )$ với $x ∈ lr(( 0 ";" frac(sqrt(3), 3) ))$ ta thấy $V ( x )$ đạt giá trị lớn nhất bằng $frac(8, 81)$ tại $x = frac(sqrt(3), 9)$.
 
-    Vậy thể tích lớn nhất của khối lăng trụ lục giác đều là $frac(8, 81) ( m^(3) ) ≃ "98,8" ( d m^(3) )$.
+    Vậy thể tích lớn nhất của khối lăng trụ lục giác đều là $frac(8, 81) ( m^(3) ) ≃ "98,8" ( "dm"^(3) )$.
   ],
   "tu-luyen-25": [
     Đáp án: $16$.
@@ -768,8 +773,8 @@
 
     Đặt $h lr(( c )) = c^(3) - 6 c^(2) + 9 c ⇒ h' lr(( c )) = 3 c^(2) - 12 c + 9$ $⇒ h' lr(( c ))$ $= 0$ $⇔ lr(bracket.l vec(c = 1, c = 3, delim: #none) ) .$
 
-    #align(center, image("../figures/image780.png", width: 106.9mm))
+    #align(center, variation(($0$, $1$, $sqrt(6)$), ($0$, $4$, $15 sqrt(6) - 36$), (0, 1, 0), ((0.5, $+$), (1.5, $-$)), (1,), variable: $c$, function: $h(c)$, derivative: $h'(c)$))
 
-    Thể tích lớn nhất bằng $4 d m^(3)$ khi $c = 1 "," a = 4 "," b = 1 .$
+    Thể tích lớn nhất bằng $4 "dm"^(3)$ khi $c = 1 "," a = 4 "," b = 1 .$
   ],
 )

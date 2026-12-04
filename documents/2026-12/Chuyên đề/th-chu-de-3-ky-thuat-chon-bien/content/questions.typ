@@ -13,7 +13,7 @@
   ], source-id: "bai-hoc-1", writing-lines: 8, solution: solutions.at("bai-hoc-1"))
 
   item(3, [
-    Người ta cần xây một bể chứa nước sản xuất dạng khối hộp chữ nhật không nắp có thể tích bằng $200 "m"^(3)$. Đáy bể là hình chữ nhật có chiều dài gấp đôi chiều rộng. Chi phí để xây bể là $300$ nghìn đồng/ $"m"^(2)$ (chi phí được tính theo diện tích xây dựng, bao gồm diện tích đáy và diện tích xung quanh, không tính chiều dày của đáy và diện tích xung quanh, không tính chiều dày của đáy và thành bể). Hãy xác định chi phí thấp nhất để xây bể(làm tròn đến đơn vị triệu đồng).
+    Người ta cần xây một bể chứa nước sản xuất dạng khối hộp chữ nhật không nắp có thể tích bằng $200 "m"^(3)$. Đáy bể là hình chữ nhật có chiều dài gấp đôi chiều rộng. Chi phí để xây bể là $300$ nghìn đồng/ $"m"^(2)$ (chi phí được tính theo diện tích xây dựng, bao gồm diện tích đáy và diện tích xung quanh, không tính chiều dày của đáy và thành bể). Hãy xác định chi phí thấp nhất để xây bể(làm tròn đến đơn vị triệu đồng).
 
     Trả lời:……………………
   ], source-id: "bai-hoc-2", writing-lines: 8, solution: solutions.at("bai-hoc-2"))
@@ -27,11 +27,11 @@
   ], source-id: "bai-hoc-4", writing-lines: 8, solution: solutions.at("bai-hoc-4"), answers: ([$frac(sqrt(3), root(3, π)) lr(( "m" ))$.], [$frac(3, root(3, π)) lr(( "m" ))$.], [$frac(2, root(3, π)) lr(( "m" ))$.], [$frac(3 root(3, 3), 2 root(3, π)) lr(( "m" ))$.]), answer-columns: 2)
 
   item(6, [
-    Một cơ sở sản xuất đồ gia dụng được đặt hang làm các chiếc cốc hình nón không nắp bằng nhôm có thể tích là $V = 9 π a^(3)$. Để tiết kiệm sản suất và mang lợi nhuận cao nhất thì cơ sở sẽ sản xuất những chiếc cốc hình nón có bán kính miệng cốc $R$ sao cho diện tích nhôm cầu sử dụng là ít nhất. Tính $R$ theo $a ?$
+    Một cơ sở sản xuất đồ gia dụng được đặt hàng làm các chiếc cốc hình nón không nắp bằng nhôm có thể tích là $V = 9 π a^(3)$. Để tiết kiệm sản xuất và mang lợi nhuận cao nhất thì cơ sở sẽ sản xuất những chiếc cốc hình nón có bán kính miệng cốc $R$ sao cho diện tích nhôm cần sử dụng là ít nhất. Tính $R$ theo $a ?$
   ], source-id: "bai-hoc-5", writing-lines: 8, solution: solutions.at("bai-hoc-5"))
 
   item(9, [
-    Anh An chèo thuyền từ điểm $A$ trên bờ một con sông thẳng rộng $3 "km"$ và muốn đến điểm $B$ ở bờ đối diện cách $8 "km"$ về phía hạ lưu càng nhanh càng tốt. Anh An có thể chèo thuyền trực tiếp qua sông đến điểm $C$ rồi chạy bộ đến $B$, hoặc anh có thể chèo thuyền thẳng đến $B$, hoặc anh cũng có thể chèo thuyền đến một điểm $D$ nào đó giữa $C$ và $B$ rồi chạy bộ đến $B$. Nếu vận tốc chèo thuyền là $6 "km/h"$ và vận tốc chạy bộ là $8 "km/h"$ thì anh $A n$ phải chèo thuyền sang bờ ở điểm nào để đến được $B$ càng sớm càng tốt? (Giả sử rằng vận tốc của nước là không đáng kể so với vận tốc chèo thuyền của anh An).
+    Anh An chèo thuyền từ điểm $A$ trên bờ một con sông thẳng rộng $3 "km"$ và muốn đến điểm $B$ ở bờ đối diện cách $8 "km"$ về phía hạ lưu càng nhanh càng tốt. Anh An có thể chèo thuyền trực tiếp qua sông đến điểm $C$ rồi chạy bộ đến $B$, hoặc anh có thể chèo thuyền thẳng đến $B$, hoặc anh cũng có thể chèo thuyền đến một điểm $D$ nào đó giữa $C$ và $B$ rồi chạy bộ đến $B$. Nếu vận tốc chèo thuyền là $6 "km/h"$ và vận tốc chạy bộ là $8 "km/h"$ thì anh An phải chèo thuyền sang bờ ở điểm nào để đến được $B$ càng sớm càng tốt? (Giả sử rằng vận tốc của nước là không đáng kể so với vận tốc chèo thuyền của anh An).
 
     #align(center, image("../figures/image82.png", width: 51.5mm))
   ], source-id: "bai-hoc-6", writing-lines: 8, solution: solutions.at("bai-hoc-6"))
@@ -47,7 +47,7 @@
   item(21, [
     Một bức tường cao $2 "m"$ nằm song song với tòa nhà và cách tòa nhà $2 "m"$. Người ta muốn chế tạo một chiếc thang bắc từ mặt đất bên ngoài bức tường, gác qua bức tường và chạm vào tòa nhà (xem hình vẽ). Hỏi chiều dài tối thiểu của thang bằng bao nhiêu mét ?
 
-    #align(center, image("../figures/image131.svg", width: 90.5mm))
+    #align(center, image("../figures/image131.svg", width: 108mm))
 
     Trả lời:……………………
   ], source-id: "bai-hoc-8", writing-lines: 8, solution: solutions.at("bai-hoc-8"))
@@ -82,11 +82,11 @@
   ], source-id: "tu-luyen-2", writing-lines: 8, solution: solutions.at("tu-luyen-2"))
 
   item(21, [
-    Người ta muốn xây một cái bể chứa nước lớn dạng một khối hộp chữ nhật không nắp có thể tích bằng $288 m^(3)$.Đáy bể là hình chữ nhật có chiều dài gấp đôi chiều rộng,tiền chi phí xây bể là $"500.000"$ đồng/ $m^(2)$.Xác định các kích thước của bể hợp lí thì chi phí sẽ thấp nhất. Hỏi chi phí thấp nhất để xây bể là bao nhiêu ?
+    Người ta muốn xây một cái bể chứa nước lớn dạng một khối hộp chữ nhật không nắp có thể tích bằng $288 m^(3)$. Đáy bể là hình chữ nhật có chiều dài gấp đôi chiều rộng, tiền chi phí xây bể là $"500.000"$ đồng/ $m^(2)$. Xác định các kích thước của bể hợp lí thì chi phí sẽ thấp nhất. Hỏi chi phí thấp nhất để xây bể là bao nhiêu ?
   ], source-id: "tu-luyen-3", writing-lines: 8, solution: solutions.at("tu-luyen-3"), answers: ([$168$ triệu đồng.], [$54$ triệu đồng.], [$108$ triệu đồng.], [$90$ triệu đồng.]), answer-columns: 2)
 
   item(23, [
-    Một người dự định làm một bể chứa nước hình trụ bằng inốc có nắp đậy với thể tích $1$ (m#super[3]). Chi phí mỗi m#super[2] đáy là $600$ nghìn đồng, mỗi m#super[2] nắp là $200$ nghìn đồng và mỗi m#super[2] mặt bên là $400$ nghìn đồng. Hỏi người đó án kính bể là bao nhiêu để chi phí làm bể ít nhất?
+    Một người dự định làm một bể chứa nước hình trụ bằng inốc có nắp đậy với thể tích $1$ (m#super[3]). Chi phí mỗi m#super[2] đáy là $600$ nghìn đồng, mỗi m#super[2] nắp là $200$ nghìn đồng và mỗi m#super[2] mặt bên là $400$ nghìn đồng. Hỏi bán kính bể là bao nhiêu để chi phí làm bể ít nhất?
   ], source-id: "tu-luyen-4", writing-lines: 8, solution: solutions.at("tu-luyen-4"), answers: ([$root(3, 2 π)$.], [$root(3, frac(1, 2))$.], [$root(3, frac(1, 2 π))$.], [$root(3, frac(1, π))$.]), answer-columns: 2)
 
   item(11, [
@@ -204,7 +204,7 @@
   ], source-id: "tu-luyen-23", writing-lines: 8, solution: solutions.at("tu-luyen-23"))
 
   item(28, [
-    Cho một tấm tôn hình một tam giác đều có cạnh bằng $2 m$. Người ta thiết kế một hình lục giác đều và sáu hình chữ nhật ở phía ngoài lục giác có một cạnh bằng cạnh của lục giác, một cạnh bằng $x$ (mét) với $0 < x < frac(2, 3)$. Sau đó người ta cắt theo nét đứt đoạn để thu được một hình hợp bởi một lục giác đều và sáu hình chữ nhật. Sau đó gấp các hình chữ nhật để tạo thành khối lăng trụ lục giác đều (tham khảo hình vẽ dưới đây). Thể tích của khối lăng trụ lớn nhất bằng bao nhiêu đề - xi – mét khối ( $d m^(3)$) (làm tròn kết quả đến hàng phần mười)?
+    Cho một tấm tôn hình một tam giác đều có cạnh bằng $2 m$. Người ta thiết kế một hình lục giác đều và sáu hình chữ nhật ở phía ngoài lục giác có một cạnh bằng cạnh của lục giác, một cạnh bằng $x$ (mét) với $0 < x < frac(2, 3)$. Sau đó người ta cắt theo nét đứt đoạn để thu được một hình hợp bởi một lục giác đều và sáu hình chữ nhật. Sau đó gấp các hình chữ nhật để tạo thành khối lăng trụ lục giác đều (tham khảo hình vẽ dưới đây). Thể tích của khối lăng trụ lớn nhất bằng bao nhiêu đề - xi – mét khối ( $"dm"^(3)$) (làm tròn kết quả đến hàng phần mười)?
 
     #align(center, image("../figures/image688.png", width: 110.3mm))
   ], source-id: "tu-luyen-24", writing-lines: 8, solution: solutions.at("tu-luyen-24"))
@@ -224,8 +224,8 @@
   ], source-id: "tu-luyen-26", writing-lines: 8, solution: solutions.at("tu-luyen-26"))
 
   item(7, [
-    Một người thợ gò làm một cái hòm dạng hình hộp chữ nhật có nắp bằng tôn. Biết rằng độ dài đường chéo hình hộp bằng $3 sqrt(2) d m$ và chi được sử dụng vừa đủ $18 "dm"^(2)$ tôn. Với yêu cầu như trên người thợ có thể làm được cái hòm có thể tích lớn nhất bằng
+    Một người thợ gò làm một cái hòm dạng hình hộp chữ nhật có nắp bằng tôn. Biết rằng độ dài đường chéo hình hộp bằng $3 sqrt(2) "dm"$ và chỉ được sử dụng vừa đủ $18 "dm"^(2)$ tôn. Với yêu cầu như trên người thợ có thể làm được cái hòm có thể tích lớn nhất bằng
 
     #align(center, image("../figures/image765.png", width: 65.9mm))
-  ], source-id: "tu-luyen-27", writing-lines: 8, solution: solutions.at("tu-luyen-27"), answers: ([$8 "dm"^(3)$.], [$2 sqrt(2) d m^(3)$.], [$6 "dm"^(3)$.], [$4 "dm"^(3)$.]), answer-columns: 2)
+  ], source-id: "tu-luyen-27", writing-lines: 8, solution: solutions.at("tu-luyen-27"), answers: ([$8 "dm"^(3)$.], [$2 sqrt(2) "dm"^(3)$.], [$6 "dm"^(3)$.], [$4 "dm"^(3)$.]), answer-columns: 2)
 }

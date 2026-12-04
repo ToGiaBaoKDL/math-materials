@@ -217,7 +217,7 @@ q(5,[
     #set text(fill: black, size: 12pt, weight: "regular")
     #set par(justify: false, leading: 0.5em)
     #move(dy: if variant == "de" { 9mm } else { 5mm }, block(width: 100%)[
-      #align(center)[Xem lại video record buổi học tại YouTube Thầy Đỗ Xuân Thắng (\@toanthaythangdxt)]
+      #align(center)[Xem lại video record buổi học tại YouTube Thầy Đỗ Xuân Thắng DXT (\@toanthaythangdxt)]
       #v(1mm)
       #align(center, text(fill: rgb("#B00012"), contact-links(color: rgb("#B00012"))))
     ])

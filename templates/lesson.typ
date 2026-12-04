@@ -16,7 +16,7 @@
   course-inset: (x: 7mm, y: 2mm),
   course-tracking: 0pt,
   title-stroke: none,
-  author: [Biên soạn và giảng dạy: Thầy Đỗ Xuân Thắng],
+  author: [Biên soạn và giảng dạy: Thầy Đỗ Xuân Thắng DXT],
   author-color: none,
   plain: false,
   palette: palette,

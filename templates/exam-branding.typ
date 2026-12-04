@@ -1,5 +1,5 @@
 #import "contacts.typ": contact-links
-#import "theme.typ": exam-palette as palette, exam-style, fonts
+#import "theme.typ": exam-palette as palette, exam-style, fonts, lesson-style
 // Exam-only running matter.
 #let plain-header() = block(width: 100%, inset: (x: 12mm, top: 5mm))[
   #set text(
@@ -10,11 +10,7 @@
     stroke: exam-style.running-stroke + palette.primary,
   )
   #set par(justify: false, leading: 0pt)
-  #grid(
-    columns: (1fr, auto),
-    column-gutter: 5mm,
-    align(left)[Thầy Đỗ Xuân Thắng], align(right)[Luyện thi 9+ Toán THPT 10.11.12],
-  )
+  #align(center, lesson-style.branding.header)
   #v(-0.5mm)
   #line(length: 100%, stroke: 1pt + palette.primary)
 ]

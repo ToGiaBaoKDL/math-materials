@@ -405,14 +405,14 @@
     "de": {
       "pdf": "assets/targets/2026-12/Đề thi/phu-tho-12-kscl-lan1-ma-0107-26-27/de.pdf",
       "pages": 5,
-      "bytes": 218657,
-      "sha256": "cd667b1777446175b1f946b6e622086656404c18bbe804212ba76cad40004b0f"
+      "bytes": 218267,
+      "sha256": "01cbe60935b3e92c8cb3df4e4e4ecdaec09cf12117d965b6da755bf6f971db09"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Đề thi/phu-tho-12-kscl-lan1-ma-0107-26-27/de-cach.pdf",
       "pages": 12,
-      "bytes": 250308,
-      "sha256": "bf9e8a4eeacc2cc3814459d408a243441bc75475aff7c4d45b8bfb737657876b"
+      "bytes": 249728,
+      "sha256": "fcadd1c737882a38d18bfaf92e393392d6015cb705724fa0d84772e743809f3d"
     }
   },
   "qa": {

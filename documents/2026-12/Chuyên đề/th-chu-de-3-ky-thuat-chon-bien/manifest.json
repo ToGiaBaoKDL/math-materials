@@ -431,31 +431,45 @@
     "corrections": {
       "tu-luyen-10": "Câu 15: nguồn gạch chân A nhưng ghi Chọn B. Phép tính và kết luận trong lời giải đều cho 32π/9 m³ (A).",
       "bai-hoc-5": "Câu 6: thay 9πR³ bằng 9πa³ trong lời giải theo giả thiết của đề.",
-      "tu-luyen-8": "Câu 11: từ MQ² = 2(2 − x)² suy ra MQ = √2 |2 − x|."
+      "tu-luyen-8": "Câu 11: từ MQ² = 2(2 − x)² suy ra MQ = √2 |2 − x|.",
+      "bai-hoc-2": "Dùng m³ cho thể tích 200 m³, xác định h là chiều cao bể và ghi phép nhân với đơn giá bằng đồng.",
+      "bai-hoc-6": "x = CD, nên D cách C một khoảng 9/√7 km.",
+      "bai-hoc-8": "Nêu kết luận chiều dài tối thiểu 4√2 m từ f(2).",
+      "tu-luyen-3": "Bảng biến thiên theo đồng: f(6) = 108.000.000; giới hạn bên phải tại 0 là +∞.",
+      "tu-luyen-5": "Đổi kết quả từ nghìn đồng sang đồng và làm tròn theo đề.",
+      "tu-luyen-11": "33,61 cm là chiều dài dây uốn hình vuông (chu vi).",
+      "tu-luyen-17": "Biến t ≥ 0. Trả lời thời điểm 7/17 giờ; khoảng cách nhỏ nhất xấp xỉ 3,254 hải lí.",
+      "tu-luyen-21": "Phân trường hợp theo chiều cao SH. SI luôn bằng bán kính mặt cầu.",
+      "tu-luyen-22": "Khoảng cách tới đường nhựa là 10 km, miền biến u là (0;70).",
+      "tu-luyen-24": "8/81 m³ làm tròn là 98,8 dm³. Hình không suy biến khi x < √3/3.",
+      "tu-luyen-27": "Dựng lại bảng của hàm h; loại dấu 0 ghi sai ở c = √6 trong hàng đạo hàm."
     }
   },
   "outputs": {
     "de": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/de.pdf",
       "pages": 15,
-      "bytes": 1754956,
-      "sha256": "6455d7c7591235fe0b8f42e74ee0fed4442599be18b7dd44e535710e8a328878"
+      "bytes": 1754033,
+      "sha256": "a2d231bbc8c0bf9c31747a9395be7cd0203932a87dfdce481f3d5dc1031acb45"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/de-cach.pdf",
       "pages": 36,
-      "bytes": 1833711,
-      "sha256": "286c1f939d84354fbdeac6322fdc265a719cee1f031201e22761a5b7d763deb7"
+      "bytes": 1832158,
+      "sha256": "7697c202e4364c3e114ab80b78cc592427119426024f76a4cce017a57938d3b5"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/dap-an.pdf",
-      "pages": 45,
-      "bytes": 2581487,
-      "sha256": "07ca4b7013241057ce4ea4a4f176a6f2b9aa714404ce6eedb13dadcdbf1ac772"
+      "pages": 46,
+      "bytes": 2571982,
+      "sha256": "b43c015f63de010d1d864e705ce798e299282a360c56c48c7fd83fc0877636dc"
     }
   },
   "qa": {
     "compile": "passed",
-    "review_status": "pending"
+    "review_status": "reviewed",
+    "content_review": "Đã đối chiếu thứ tự 37 bài và vị trí hình theo vai trò đề/lời giải. Các hiệu đính toán học được ghi trong provenance.corrections.",
+    "figure_review": "47 ảnh PNG khớp pixel sau crop Word, 2 ảnh DIB khớp pixel và 15 SVG giữ đúng thứ tự/nội dung nhãn của EMF. Hai hình hộp dùng đường thấy/khuất và nhãn từ nhóm hình Word. Hai bảng được dựng bằng mẫu bảng biến thiên.",
+    "layout_review": "Kiểm tra header từng trang, tên tác giả, đủ 37 nhãn bài ở mỗi bản, biên chữ và font nhúng trên 3 PDF."
   }
 }
