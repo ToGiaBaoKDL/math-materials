@@ -16,7 +16,7 @@
   course-inset: (x: 7mm, y: 2mm),
   course-tracking: 0pt,
   title-stroke: none,
-  author: [Biên soạn và giảng dạy: Thầy Đỗ Xuân Thắng],
+  author: [Biên soạn và giảng dạy: Thầy Đỗ Xuân Thắng DXT],
   author-color: none,
   plain: false,
   palette: palette,
@@ -339,7 +339,7 @@
       context [#metadata((id: source-id, page: counter(page).get().first())) <exercise-location>]
     }
     #let tag-color = if course-label { palette.heading } else { palette.question-tag }
-    #let question-label = [#text(weight: document-style.emphasis, fill: palette.ink)[Câu #number:] #text(weight: document-style.emphasis, fill: tag-color)[\[DXT\]]]
+    #let question-label = [#if number != none { text(weight: document-style.emphasis, fill: palette.ink)[Câu #number:] + [ ] }#text(weight: document-style.emphasis, fill: tag-color)[\[DXT\]]]
     #if course-label {
       block(width: 100%, above: 0pt, below: 4mm, sticky: true, layout(size => {
         let title = [#question-label #text(weight: "bold", fill: palette.heading)[KHOÁ CHUYÊN SÂU TOÁN THỰC TẾ - XÁC SUẤT & VỀ ĐÍCH THPT]]

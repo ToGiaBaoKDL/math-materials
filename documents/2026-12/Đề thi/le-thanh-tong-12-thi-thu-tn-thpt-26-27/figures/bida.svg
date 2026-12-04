@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 301 274" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 35.000,45.000 L 275.000,45.000" fill="none" stroke="#191919" stroke-width="2"/>
+<path d="M 35.000,45.000 L 35.000,245.000" fill="none" stroke="#191919" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M 35.000,245.000 L 275.000,245.000" fill="none" stroke="#191919" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M 275.000,245.000 L 275.000,45.000" fill="none" stroke="#191919" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M 35.000,145.000 L 275.000,145.000" fill="none" stroke="#191919" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="47.4" cy="145" r="12.4" fill="#FBE4E8" stroke="#B00012" stroke-width="1.2"/>
+<circle cx="47.4" cy="145" r="1.6" fill="#191919" stroke="#191919" stroke-width="1.2"/>
+<circle cx="72.2" cy="145" r="12.4" fill="#FBE4E8" stroke="#B00012" stroke-width="1.2"/>
+<circle cx="72.2" cy="145" r="1.6" fill="#191919" stroke="#191919" stroke-width="1.2"/>
+<circle cx="275" cy="245" r="12.4" fill="#FFE795" stroke="#B00012" stroke-width="1.2"/>
+<circle cx="275" cy="245" r="1.6" fill="#191919" stroke="#191919" stroke-width="1.2"/>
+<path d="M 275.000,245.000 L 115.883,57.400" fill="none" stroke="#B00012" stroke-width="1.6"/>
+<path d="M 115.883,57.400 L 118.770,65.442 L 123.346,61.561 Z" fill="#B00012" stroke="#B00012" stroke-width="1"/>
+<path d="M 115.883,57.400 L 99.883,76.264" fill="none" stroke="#B00012" stroke-width="1.6"/>
+<path d="M 99.883,76.264 L 107.346,72.104 L 102.770,68.223 Z" fill="#B00012" stroke="#B00012" stroke-width="1"/>
+<text x="26" y="40" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">A</text>
+<text x="283" y="40" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">B</text>
+<text x="26" y="258" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">E</text>
+<text x="275" y="269" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">K</text>
+<text x="25" y="149" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">D</text>
+<text x="285" y="150" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">C</text>
+<text x="46.4" y="171" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">I</text>
+<text x="73.2" y="171" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">J</text>
+<text x="115.88321349494285" y="40" text-anchor="middle" font-family="Liberation Serif" font-size="17" fill="#191919">H</text>
+</svg>

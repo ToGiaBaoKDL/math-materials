@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="329" height="159" viewBox="0 0 329 159">
+<polygon points="8.00,152.00 96.00,3.00 184.00,152.00" fill="#ffffff" stroke="#252125" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="40.00,134.00 96.00,39.00 152.00,134.00" fill="#f8e4e6" stroke="#b00026" stroke-width="2" stroke-linejoin="round"/>
+<path d="M40.00,134.00 L40.00,152.00" fill="none" stroke="#b00026" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M40.00,134.00 L24.00,125.00" fill="none" stroke="#b00026" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M152.00,134.00 L152.00,152.00" fill="none" stroke="#b00026" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M152.00,134.00 L169.00,125.00" fill="none" stroke="#b00026" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M96.00,39.00 L79.00,31.00" fill="none" stroke="#b00026" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M96.00,39.00 L113.00,31.00" fill="none" stroke="#b00026" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="81" y="18" fill="#252125" font-size="13" text-anchor="middle" font-style="italic" font-family="Liberation Serif">x</text>
+<polygon points="199.00,14.00 320.00,14.00 320.00,61.00 260.00,145.00 199.00,61.00" fill="#f8e4e6" stroke="#252125" stroke-width="2" stroke-linejoin="round"/>
+<path d="M199.00,14.00 L260.00,98.00" fill="none" stroke="#b00026" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M260.00,98.00 L320.00,14.00" fill="none" stroke="#b00026" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M260.00,98.00 L260.00,145.00" fill="none" stroke="#b00026" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M199.00,61.00 L320.00,61.00" fill="none" stroke="#252125" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+</svg>

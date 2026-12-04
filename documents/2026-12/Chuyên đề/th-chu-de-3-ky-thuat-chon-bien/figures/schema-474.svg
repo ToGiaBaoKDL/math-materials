@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="247" height="176" viewBox="0 0 247 176">
+<path d="M30.00,20.00 L30.00,125.00" fill="none" stroke="#252125" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M30.00,125.00 L221.00,125.00" fill="none" stroke="#b00026" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M30.00,20.00 L108.00,125.00" fill="none" stroke="#b00026" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="30.00,117.00 38.00,117.00 38.00,125.00 30.00,125.00" fill="none" stroke="#252125" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="22" y="17" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">A</text>
+<text x="20" y="140" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">O</text>
+<text x="108" y="141" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">P</text>
+<text x="227" y="130" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">B</text>
+<text x="15" y="78" fill="#252125" font-size="12" text-anchor="middle" font-style="italic" font-family="Liberation Serif">2 km</text>
+<path d="M30.00,155.00 L221.00,155.00" fill="none" stroke="#252125" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="124" y="172" fill="#252125" font-size="13" text-anchor="middle" font-style="italic" font-family="Liberation Serif">4 km</text>
+<polygon points="11.00,16.00 48.00,16.00 42.00,21.00 17.00,21.00" fill="#e8a4ad" stroke="#b00026" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="33.00,14.00 33.00,2.00 42.00,14.00" fill="#f8e4e6" stroke="#b00026" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="208.00,106.00 230.00,106.00 230.00,123.00 208.00,123.00" fill="#f8e4e6" stroke="#252125" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="204.00,106.00 219.00,92.00 233.00,106.00" fill="#e8a4ad" stroke="#b00026" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="216.00,113.00 221.00,113.00 221.00,123.00 216.00,123.00" fill="#ffffff" stroke="#252125" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

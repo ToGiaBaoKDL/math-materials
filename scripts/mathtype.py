@@ -230,8 +230,8 @@ def render(n):
                 7: ("ceil.l", "ceil.r"),
             }[s]
             return f"lr({left} {cs[0]} {right})"
-        if s == 23 and v == 16 and len(cs) == 3 and cs[0] in ("m i n", "l i m") and not cs[2]:
-            operator = {"m i n": "min", "l i m": "lim"}[cs[0]]
+        if s == 23 and v == 16 and len(cs) == 3 and cs[0] in ("m i n", "m a x", "l i m") and not cs[2]:
+            operator = {"m i n": "min", "m a x": "max", "l i m": "lim"}[cs[0]]
             return "limits(" + operator + ")_(" + cs[1] + ")"
         if s == 14:
             # MTEF single arrows: direction bits plus optional upper/lower slots.
@@ -266,6 +266,8 @@ def render(n):
             if v != 2:
                 raise ValueError(f"Unsupported template variation: {s}, {v}")
             return "arrow(" + cs[0] + ")"
+        if s == 34 and v == 0 and len(cs) == 2 and cs[1] == "⌢":
+            return "accent(" + cs[0] + ', "⌢")'
         if s == 33:
             return "hat(" + cs[0] + ")"
         if s == 24:

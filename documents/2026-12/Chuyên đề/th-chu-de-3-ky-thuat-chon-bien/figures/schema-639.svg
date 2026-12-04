@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="305" height="127" viewBox="0 0 305 127">
+<polygon points="22.00,25.00 281.00,25.00 281.00,103.00 22.00,103.00" fill="none" stroke="#252125" stroke-width="1" stroke-linejoin="round"/>
+<path d="M22.00,25.00 L70.00,103.00" fill="none" stroke="#b00026" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M281.00,25.00 L232.00,103.00" fill="none" stroke="#b00026" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M12.00,103.00 L290.00,103.00" fill="none" stroke="#b00026" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="18" y="19" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">A</text>
+<text x="282" y="19" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">B</text>
+<text x="21" y="119" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">H</text>
+<text x="70" y="119" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">C</text>
+<text x="231" y="119" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">D</text>
+<text x="281" y="119" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">K</text>
+<text x="151" y="19" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">70 km</text>
+<text x="261" y="68" fill="#252125" font-size="13" text-anchor="middle" font-style="italic" font-family="Liberation Serif">10 km</text>
+<text x="45" y="96" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">x</text>
+<text x="143" y="68" fill="#252125" font-size="13" text-anchor="middle" font-style="normal" font-family="Liberation Serif">Sa mạc</text>
+<text x="152" y="119" fill="#252125" font-size="13" text-anchor="middle" font-style="normal" font-family="Liberation Serif">Đường nhựa</text>
+</svg>

@@ -72,7 +72,7 @@ def announcement_config(
         period = re.search(r"GIỮA HK([12])", config["title"])
         target = f" GHK{period[1]}" if period else ""
         config.update(
-            group_url="https://zalo.me/g/n2me9hw5l29ahqe8idlx",
+            group_url="https://zalo.me/g/acicvej6uxuvjwhtpomb",
             closing=f"Thầy Thắng chúc em học tập hiệu quả. Đạt 9+{target} nhé!! Siuuuu 🏆🏆",
         )
     elif kind == "livestream":
@@ -164,7 +164,7 @@ def exam_livestream_blocks(config: dict[str, Any], links: dict[str, str]) -> lis
             if variant in links
         ),
         f"🔥Cộng đồng học tập miễn phí cùng nhau Mukbang Toán Thực Tế &amp; Xác Suất {escape(year)}: "
-        "https://zalo.me/g/n2me9hw5l29ahqe8idlx",
+        "https://zalo.me/g/acicvej6uxuvjwhtpomb",
     ]
 
 

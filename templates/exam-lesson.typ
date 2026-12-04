@@ -27,11 +27,18 @@
   body
 }
 
-#let exam-cover(organization, title, code, duration: 90, year: [2026–2027]) = {
+#let exam-cover(organization, title, code, duration: 90, year: [2026–2027], exam-date: none) = {
+  let details = if exam-date == none {
+    [Thời gian: #duration phút · Mã đề: #code]
+  } else {
+    [Mã đề: #code · Ngày kiểm tra: #exam-date]
+  }
   lesson-heading(organization, title, course-size: 19pt, course-inset: (x: 10mm, y: 3mm), title-size: 23pt,
-    subtitle: [Năm học #year · Môn: TOÁN 12 · Thời gian: #duration phút · Mã đề: #code],
+    subtitle: [Năm học #year · Môn: TOÁN 12 · #details],
     author: none, palette: palette, border: 0.7pt + palette.primary)
-  align(center, text(size: 10.5pt, style: "italic")[(Không kể thời gian giao đề)])
+  if exam-date == none {
+    align(center, text(size: 10.5pt, style: "italic")[(Không kể thời gian giao đề)])
+  }
   block(above: 4mm, below: 4mm)[
     #set par(justify: false)
     #grid(columns: (1fr, 1fr), gutter: 8mm,

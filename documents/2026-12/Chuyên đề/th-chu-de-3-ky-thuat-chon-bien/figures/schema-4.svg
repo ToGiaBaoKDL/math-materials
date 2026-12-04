@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="146" viewBox="0 0 212 146">
+<polygon points="26.00,50.00 151.00,50.00 151.00,125.00 26.00,125.00" fill="#faecee" stroke="#252125" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="151.00,50.00 188.00,21.00 188.00,96.00 151.00,125.00" fill="#e6b6bd" stroke="#252125" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="26.00,50.00 151.00,50.00 188.00,21.00 63.00,21.00" fill="#f8e4e6" stroke="#b00026" stroke-width="2" stroke-linejoin="round"/>
+<path d="M63.00,21.00 L63.00,96.00" fill="none" stroke="#252125" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M63.00,96.00 L26.00,125.00" fill="none" stroke="#252125" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M63.00,96.00 L188.00,96.00" fill="none" stroke="#252125" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="15" y="139" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">D</text>
+<text x="154" y="141" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">C</text>
+<text x="198" y="103" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">B</text>
+<text x="72" y="104" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">A</text>
+<text x="15" y="51" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">D′</text>
+<text x="146" y="46" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">C′</text>
+<text x="198" y="24" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">B′</text>
+<text x="61" y="17" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">A′</text>
+<text x="82" y="118" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">2x</text>
+<text x="45" y="105" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">x</text>
+<text x="75" y="61" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">h</text>
+</svg>
