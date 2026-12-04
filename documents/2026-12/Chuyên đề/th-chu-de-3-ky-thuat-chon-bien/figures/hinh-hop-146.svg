@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="6584.956 5443.956 3718.088 2597.088">
-<path d="M6912 7740V6300L7420 5760H9972V7222L9464 7740Z M6912 6300H9464L9972 5760 M9464 6300V7740" fill="none" stroke="black" stroke-width="22.044"/>
-<line x1="7419" x2="7419" y1="5760" y2="7200" stroke="black" stroke-width="22.044" stroke-dasharray="88.176 66.132"/>
-<line x1="7452" x2="6912" y1="7211" y2="7751" stroke="black" stroke-width="22.044" stroke-dasharray="88.176 66.132"/>
-<line x1="7441" x2="9961" y1="7222" y2="7222" stroke="black" stroke-width="22.044" stroke-dasharray="88.176 66.132"/>
+<path d="M6912 7740V6300L7420 5760H9972V7222L9464 7740Z M6912 6300H9464L9972 5760 M9464 6300V7740" fill="none" stroke="#b00026" stroke-width="22.044"/>
+<line x1="7419" x2="7419" y1="5760" y2="7200" stroke="#b00026" stroke-width="22.044" stroke-dasharray="88.176 66.132"/>
+<line x1="7452" x2="6912" y1="7211" y2="7751" stroke="#b00026" stroke-width="22.044" stroke-dasharray="88.176 66.132"/>
+<line x1="7441" x2="9961" y1="7222" y2="7222" stroke="#b00026" stroke-width="22.044" stroke-dasharray="88.176 66.132"/>
 <text x="6671" y="7763.58" font-family="Liberation Serif" font-style="italic" font-size="234.0">A</text>
 <text x="7158" y="7223.58" font-family="Liberation Serif" font-style="italic" font-size="234.0">B</text>
 <text x="7272" y="5669.58" font-family="Liberation Serif" font-style="italic" font-size="234.0">B′</text>

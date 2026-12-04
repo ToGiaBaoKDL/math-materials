@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="215" viewBox="0 0 240 215">
+<polygon points="12.61,16.00 227.39,16.00 120.00,202.00" fill="none" stroke="#252125" stroke-width="2" stroke-linejoin="round"/>
+<path d="M166.00,78.00 L185.05,89.00" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M185.05,89.00 L162.05,128.84" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M162.05,128.84 L143.00,117.84" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M143.00,117.84 L143.00,139.84" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M143.00,139.84 L97.00,139.84" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M97.00,139.84 L97.00,117.84" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M97.00,117.84 L77.95,128.84" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M77.95,128.84 L54.95,89.00" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M54.95,89.00 L74.00,78.00" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M74.00,78.00 L54.95,67.00" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M54.95,67.00 L77.95,27.16" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M77.95,27.16 L97.00,38.16" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M97.00,38.16 L97.00,16.16" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M97.00,16.16 L143.00,16.16" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M143.00,16.16 L143.00,38.16" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M143.00,38.16 L162.05,27.16" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M162.05,27.16 L185.05,67.00" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M185.05,67.00 L166.00,78.00" fill="none" stroke="#b00026" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="166.00,78.00 143.00,117.84 97.00,117.84 74.00,78.00 97.00,38.16 143.00,38.16" fill="#f8e4e6" stroke="#b00026" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12.61,16.00 L173.69,109.00" fill="none" stroke="#252125" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M120.00,78.00 L143.00,117.84" fill="none" stroke="#b00026" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M120.00,78.00 L166.00,78.00" fill="none" stroke="#b00026" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="120" cy="78" r="2.7" fill="#b00026"/>
+<text x="6.61284993072961" y="12.0" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">A</text>
+<text x="233.38715006927038" y="12.0" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">B</text>
+<text x="129" y="209" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">C</text>
+<text x="120" y="72" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">O</text>
+<text x="170.0" y="72.0" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">Q</text>
+<text x="140.0" y="131.83716857408416" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">P</text>
+<text x="165.5" y="97.91858428704208" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">H</text>
+<text x="182.6935750346352" y="116.0" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">M</text>
+</svg>

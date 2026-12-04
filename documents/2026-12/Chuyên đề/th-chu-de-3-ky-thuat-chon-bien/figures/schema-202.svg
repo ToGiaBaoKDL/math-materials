@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="398" height="150" viewBox="0 0 398 150">
+<polygon points="37.00,25.00 212.00,25.00 212.00,105.00 37.00,105.00" fill="none" stroke="#252125" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="37.00,25.00 56.00,25.00 56.00,44.00 37.00,44.00" fill="#e8a4ad" stroke="#b00026" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="37.00,86.00 56.00,86.00 56.00,105.00 37.00,105.00" fill="#e8a4ad" stroke="#b00026" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="193.00,25.00 212.00,25.00 212.00,44.00 193.00,44.00" fill="#e8a4ad" stroke="#b00026" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="193.00,86.00 212.00,86.00 212.00,105.00 193.00,105.00" fill="#e8a4ad" stroke="#b00026" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M56.00,44.00 L56.00,86.00" fill="none" stroke="#b00026" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M193.00,44.00 L193.00,86.00" fill="none" stroke="#b00026" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M56.00,44.00 L193.00,44.00" fill="none" stroke="#b00026" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M56.00,86.00 L193.00,86.00" fill="none" stroke="#b00026" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="124.5" y="125" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">80 cm</text>
+<text x="204" y="39" fill="#252125" font-size="13" text-anchor="middle" font-style="italic" font-family="Liberation Serif">x</text>
+<text x="17" y="65.0" fill="#252125" font-size="13" text-anchor="middle" font-style="italic" font-family="Liberation Serif">30 cm</text>
+<text x="124.5" y="143" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">a)</text>
+<text x="322" y="143" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">b)</text>
+<polygon points="245.00,80.00 348.00,80.00 348.00,99.00 245.00,99.00" fill="#faecee" stroke="#252125" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="348.00,80.00 386.00,54.00 386.00,73.00 348.00,99.00" fill="#e6b6bd" stroke="#252125" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="245.00,80.00 348.00,80.00 386.00,54.00 283.00,54.00" fill="#ffffff" stroke="#b00026" stroke-width="2" stroke-linejoin="round"/>
+<path d="M283.00,54.00 L283.00,73.00" fill="none" stroke="#252125" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M283.00,73.00 L245.00,99.00" fill="none" stroke="#252125" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M283.00,73.00 L386.00,73.00" fill="none" stroke="#252125" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+</svg>

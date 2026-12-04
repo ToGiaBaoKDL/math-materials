@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="207" height="134" viewBox="0 0 207 134">
+<polygon points="11.00,50.00 151.00,50.00 151.00,120.00 11.00,120.00" fill="#faecee" stroke="#252125" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="151.00,50.00 193.00,14.00 193.00,84.00 151.00,120.00" fill="#e6b6bd" stroke="#252125" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="11.00,50.00 151.00,50.00 193.00,14.00 53.00,14.00" fill="#f8e4e6" stroke="#b00026" stroke-width="2" stroke-linejoin="round"/>
+<path d="M53.00,14.00 L53.00,84.00" fill="none" stroke="#252125" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M53.00,84.00 L11.00,120.00" fill="none" stroke="#252125" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M53.00,84.00 L193.00,84.00" fill="none" stroke="#252125" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+</svg>

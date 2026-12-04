@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="318" height="128" viewBox="0 0 318 128">
+<polygon points="49.00,18.00 49.00,106.00 144.00,106.00" fill="#f8e4e6" stroke="#b00026" stroke-width="2" stroke-linejoin="round"/>
+<path d="M144.00,106.00 L300.00,106.00" fill="none" stroke="#252125" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="35" y="19" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">C</text>
+<text x="35" y="119" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">B</text>
+<text x="144" y="124" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">M</text>
+<text x="302" y="98" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">A</text>
+<text x="24" y="69" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">4 km</text>
+</svg>

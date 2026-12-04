@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="185" height="161" viewBox="0 0 185 161">
+<polygon points="12.00,136.00 91.00,14.00 170.00,136.00" fill="none" stroke="#252125" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="91.00,79.00 133.00,79.00 133.00,136.00 91.00,136.00" fill="#f8e4e6" stroke="#b00026" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M91.00,14.00 L91.00,79.00" fill="none" stroke="#252125" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="91" y="11" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">A</text>
+<text x="10" y="151" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">B</text>
+<text x="170" y="151" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">C</text>
+<text x="92" y="151" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">E</text>
+<text x="134" y="151" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">G</text>
+<text x="80" y="84" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">D</text>
+<text x="112" y="150" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">x</text>
+</svg>

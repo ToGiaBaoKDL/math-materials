@@ -61,7 +61,8 @@
         "body_block": 2,
         "end_block_exclusive": 11,
         "solution_block": 6,
-        "printed_number": 2
+        "printed_number": 2,
+        "display_number": 1
       }
     },
     {
@@ -71,7 +72,8 @@
         "body_block": 11,
         "end_block_exclusive": 22,
         "solution_block": 14,
-        "printed_number": 3
+        "printed_number": 3,
+        "display_number": 2
       }
     },
     {
@@ -81,7 +83,8 @@
         "body_block": 22,
         "end_block_exclusive": 32,
         "solution_block": 23,
-        "printed_number": 4
+        "printed_number": 4,
+        "display_number": 3
       }
     },
     {
@@ -91,7 +94,8 @@
         "body_block": 32,
         "end_block_exclusive": 43,
         "solution_block": 34,
-        "printed_number": 5
+        "printed_number": 5,
+        "display_number": 4
       }
     },
     {
@@ -101,7 +105,8 @@
         "body_block": 43,
         "end_block_exclusive": 52,
         "solution_block": 45,
-        "printed_number": 6
+        "printed_number": 6,
+        "display_number": 5
       }
     },
     {
@@ -111,7 +116,8 @@
         "body_block": 52,
         "end_block_exclusive": 66,
         "solution_block": 55,
-        "printed_number": 9
+        "printed_number": 9,
+        "display_number": 6
       }
     },
     {
@@ -121,7 +127,8 @@
         "body_block": 66,
         "end_block_exclusive": 77,
         "solution_block": 70,
-        "printed_number": 10
+        "printed_number": 10,
+        "display_number": 7
       }
     },
     {
@@ -131,7 +138,8 @@
         "body_block": 77,
         "end_block_exclusive": 89,
         "solution_block": 81,
-        "printed_number": 21
+        "printed_number": 21,
+        "display_number": 8
       }
     },
     {
@@ -141,7 +149,8 @@
         "body_block": 89,
         "end_block_exclusive": 107,
         "solution_block": 91,
-        "printed_number": 4
+        "printed_number": 4,
+        "display_number": 9
       }
     },
     {
@@ -151,7 +160,8 @@
         "body_block": 107,
         "end_block_exclusive": 121,
         "solution_block": 109,
-        "printed_number": null
+        "printed_number": null,
+        "display_number": 10
       }
     },
     {
@@ -161,7 +171,8 @@
         "body_block": 122,
         "end_block_exclusive": 132,
         "solution_block": 125,
-        "printed_number": 8
+        "printed_number": 8,
+        "display_number": 1
       }
     },
     {
@@ -171,7 +182,8 @@
         "body_block": 132,
         "end_block_exclusive": 143,
         "solution_block": 136,
-        "printed_number": 24
+        "printed_number": 24,
+        "display_number": 2
       }
     },
     {
@@ -181,7 +193,8 @@
         "body_block": 143,
         "end_block_exclusive": 159,
         "solution_block": 145,
-        "printed_number": 21
+        "printed_number": 21,
+        "display_number": 3
       }
     },
     {
@@ -191,7 +204,8 @@
         "body_block": 159,
         "end_block_exclusive": 172,
         "solution_block": 161,
-        "printed_number": 23
+        "printed_number": 23,
+        "display_number": 4
       }
     },
     {
@@ -201,7 +215,8 @@
         "body_block": 172,
         "end_block_exclusive": 188,
         "solution_block": 174,
-        "printed_number": 11
+        "printed_number": 11,
+        "display_number": 5
       }
     },
     {
@@ -211,7 +226,8 @@
         "body_block": 188,
         "end_block_exclusive": 196,
         "solution_block": 190,
-        "printed_number": 12
+        "printed_number": 12,
+        "display_number": 6
       }
     },
     {
@@ -221,7 +237,8 @@
         "body_block": 196,
         "end_block_exclusive": 211,
         "solution_block": 199,
-        "printed_number": 9
+        "printed_number": 9,
+        "display_number": 7
       }
     },
     {
@@ -231,7 +248,8 @@
         "body_block": 211,
         "end_block_exclusive": 225,
         "solution_block": 214,
-        "printed_number": 11
+        "printed_number": 11,
+        "display_number": 8
       }
     },
     {
@@ -241,7 +259,8 @@
         "body_block": 225,
         "end_block_exclusive": 242,
         "solution_block": 228,
-        "printed_number": 14
+        "printed_number": 14,
+        "display_number": 9
       }
     },
     {
@@ -251,7 +270,8 @@
         "body_block": 242,
         "end_block_exclusive": 259,
         "solution_block": 246,
-        "printed_number": 15
+        "printed_number": 15,
+        "display_number": 10
       }
     },
     {
@@ -261,7 +281,8 @@
         "body_block": 259,
         "end_block_exclusive": 271,
         "solution_block": 262,
-        "printed_number": 16
+        "printed_number": 16,
+        "display_number": 11
       }
     },
     {
@@ -271,7 +292,8 @@
         "body_block": 271,
         "end_block_exclusive": 285,
         "solution_block": 275,
-        "printed_number": 17
+        "printed_number": 17,
+        "display_number": 12
       }
     },
     {
@@ -281,7 +303,8 @@
         "body_block": 285,
         "end_block_exclusive": 298,
         "solution_block": 287,
-        "printed_number": 18
+        "printed_number": 18,
+        "display_number": 13
       }
     },
     {
@@ -291,7 +314,8 @@
         "body_block": 298,
         "end_block_exclusive": 316,
         "solution_block": 301,
-        "printed_number": 19
+        "printed_number": 19,
+        "display_number": 14
       }
     },
     {
@@ -301,7 +325,8 @@
         "body_block": 316,
         "end_block_exclusive": 331,
         "solution_block": 320,
-        "printed_number": 17
+        "printed_number": 17,
+        "display_number": 15
       }
     },
     {
@@ -311,7 +336,8 @@
         "body_block": 331,
         "end_block_exclusive": 343,
         "solution_block": 334,
-        "printed_number": 18
+        "printed_number": 18,
+        "display_number": 16
       }
     },
     {
@@ -321,7 +347,8 @@
         "body_block": 343,
         "end_block_exclusive": 358,
         "solution_block": 346,
-        "printed_number": 29
+        "printed_number": 29,
+        "display_number": 17
       }
     },
     {
@@ -331,7 +358,8 @@
         "body_block": 358,
         "end_block_exclusive": 369,
         "solution_block": 360,
-        "printed_number": 2
+        "printed_number": 2,
+        "display_number": 18
       }
     },
     {
@@ -341,7 +369,8 @@
         "body_block": 369,
         "end_block_exclusive": 385,
         "solution_block": 372,
-        "printed_number": 3
+        "printed_number": 3,
+        "display_number": 19
       }
     },
     {
@@ -351,7 +380,8 @@
         "body_block": 385,
         "end_block_exclusive": 395,
         "solution_block": 388,
-        "printed_number": 5
+        "printed_number": 5,
+        "display_number": 20
       }
     },
     {
@@ -361,7 +391,8 @@
         "body_block": 395,
         "end_block_exclusive": 410,
         "solution_block": 397,
-        "printed_number": 6
+        "printed_number": 6,
+        "display_number": 21
       }
     },
     {
@@ -371,7 +402,8 @@
         "body_block": 410,
         "end_block_exclusive": 430,
         "solution_block": 412,
-        "printed_number": 7
+        "printed_number": 7,
+        "display_number": 22
       }
     },
     {
@@ -381,7 +413,8 @@
         "body_block": 430,
         "end_block_exclusive": 444,
         "solution_block": 432,
-        "printed_number": 27
+        "printed_number": 27,
+        "display_number": 23
       }
     },
     {
@@ -391,7 +424,8 @@
         "body_block": 444,
         "end_block_exclusive": 458,
         "solution_block": 446,
-        "printed_number": 28
+        "printed_number": 28,
+        "display_number": 24
       }
     },
     {
@@ -401,7 +435,8 @@
         "body_block": 458,
         "end_block_exclusive": 480,
         "solution_block": 462,
-        "printed_number": 29
+        "printed_number": 29,
+        "display_number": 25
       }
     },
     {
@@ -411,7 +446,8 @@
         "body_block": 480,
         "end_block_exclusive": 493,
         "solution_block": 483,
-        "printed_number": 30
+        "printed_number": 30,
+        "display_number": 26
       }
     },
     {
@@ -421,7 +457,8 @@
         "body_block": 493,
         "end_block_exclusive": 507,
         "solution_block": 496,
-        "printed_number": 7
+        "printed_number": 7,
+        "display_number": 27
       }
     }
   ],
@@ -442,34 +479,35 @@
       "tu-luyen-21": "Phân trường hợp theo chiều cao SH. SI luôn bằng bán kính mặt cầu.",
       "tu-luyen-22": "Khoảng cách tới đường nhựa là 10 km, miền biến u là (0;70).",
       "tu-luyen-24": "8/81 m³ làm tròn là 98,8 dm³. Hình không suy biến khi x < √3/3.",
-      "tu-luyen-27": "Dựng lại bảng của hàm h; loại dấu 0 ghi sai ở c = √6 trong hàng đạo hàm."
+      "tu-luyen-27": "Dựng lại bảng của hàm h; loại dấu 0 ghi sai ở c = √6 trong hàng đạo hàm.",
+      "bai-hoc-10": "C thuộc nửa đường tròn đường kính AB; người đó chèo theo dây AC rồi đi bộ theo cung nhỏ CB. Thay ký hiệu cung AC trong câu mô tả quỹ tích của C bằng cung AB."
     }
   },
   "outputs": {
     "de": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/de.pdf",
-      "pages": 15,
-      "bytes": 1754033,
-      "sha256": "a2d231bbc8c0bf9c31747a9395be7cd0203932a87dfdce481f3d5dc1031acb45"
+      "pages": 12,
+      "bytes": 780206,
+      "sha256": "9524443629377dcd34484ad6b4b1a3234dc4e8e84542bb2a8082183a6315b82d"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/de-cach.pdf",
-      "pages": 36,
-      "bytes": 1832158,
-      "sha256": "7697c202e4364c3e114ab80b78cc592427119426024f76a4cce017a57938d3b5"
+      "pages": 35,
+      "bytes": 861020,
+      "sha256": "fa0f648a391df663e664eaf8d47092d102c713854f90c93cdc9cf3ac4bab9a43"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/dap-an.pdf",
-      "pages": 46,
-      "bytes": 2571982,
-      "sha256": "b43c015f63de010d1d864e705ce798e299282a360c56c48c7fd83fc0877636dc"
+      "pages": 41,
+      "bytes": 1268394,
+      "sha256": "e2ef2bc015c9dccada177637e86e6925bc7e2f495593ec4286bf90152997a49f"
     }
   },
   "qa": {
     "compile": "passed",
     "review_status": "reviewed",
     "content_review": "Đã đối chiếu thứ tự 37 bài và vị trí hình theo vai trò đề/lời giải. Các hiệu đính toán học được ghi trong provenance.corrections.",
-    "figure_review": "47 ảnh PNG khớp pixel sau crop Word, 2 ảnh DIB khớp pixel và 15 SVG giữ đúng thứ tự/nội dung nhãn của EMF. Hai hình hộp dùng đường thấy/khuất và nhãn từ nhóm hình Word. Hai bảng được dựng bằng mẫu bảng biến thiên.",
-    "layout_review": "Kiểm tra header từng trang, tên tác giả, đủ 37 nhãn bài ở mỗi bản, biên chữ và font nhúng trên 3 PDF."
+    "figure_review": "Hình học dùng vector có nét đỏ; ảnh hồ, ảnh minh họa thang và ảnh sa mạc tách khỏi sơ đồ. Vẽ lại hình kiện gỗ, khai triển, khối gấp, sơ đồ hồ và các bảng biến thiên. Cung AB chứa điểm C, cung CB là đoạn đi bộ.",
+    "layout_review": "Đề dùng khoảng cách cố định 3 mm trước câu. Đã kiểm tra thứ tự 37 câu, vị trí hình ở Câu 7 tự luyện, biên chữ và khoảng trắng theo ngưỡng 25 mm."
   }
 }

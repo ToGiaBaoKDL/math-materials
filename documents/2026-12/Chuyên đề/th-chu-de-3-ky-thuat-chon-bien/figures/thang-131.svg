@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="211" height="134" viewBox="0 0 211 134">
+<polygon points="158.00,16.00 203.00,16.00 203.00,126.00 158.00,126.00" fill="#f8e4e6" stroke="#b00026" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M18.00,126.00 L158.00,126.00" fill="none" stroke="#252125" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M107.00,126.00 L107.00,75.00" fill="none" stroke="#252125" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M18.00,126.00 L158.00,45.78" fill="none" stroke="#b00026" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="107.00,120.00 113.00,120.00 113.00,126.00 107.00,126.00" fill="none" stroke="#252125" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="180" y="11" fill="#252125" font-size="12" text-anchor="middle" font-style="normal" font-family="Liberation Serif">Tòa nhà</text>
+<text x="92" y="104" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">2 m</text>
+<text x="132" y="121" fill="#252125" font-size="14" text-anchor="middle" font-style="italic" font-family="Liberation Serif">2 m</text>
+<circle cx="18" cy="126" r="2.7" fill="#b00026"/>
+<circle cx="107" cy="75" r="2.7" fill="#b00026"/>
+<circle cx="158" cy="45.7752808988764" r="2.7" fill="#b00026"/>
+</svg>
