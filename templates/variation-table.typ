@@ -7,18 +7,28 @@
                variable: $x$, domain: none, width: 138mm) = context {
   let label-col = 16mm
   let margin = 12mm
-  let header = 12mm
+  let ink(body, color) = text(size: 11pt, fill: color, top-edge: "bounds", bottom-edge: "bounds", body)
+  let label-box(body, color: black, background: none) = box(fill: background, inset: (x: 0.6mm), ink(body, color))
+  let clearance = 1.5mm
+  let header = calc.max(12mm, ..(xs + (variable,)).map(body => measure(label-box(body)).height + 2 * clearance))
   let values-top = header + if derivative == none { 0mm } else { 8mm }
-  let height = values-top + 22mm
-  let step = (width - label-col - 2 * margin) / (xs.len() - 1)
-  let x(i) = label-col + margin + i * step
-  let y(i) = height - 4mm - levels.at(i) * 14mm
   let first = if domain == none { 0 } else { domain.first() }
   let last = if domain == none { xs.len() - 1 } else { domain.last() }
+  let rise = 14mm
+  let above = 4mm
+  let below = 4mm
+  for i in range(first, last + 1) {
+    let radius = measure(label-box(values.at(i))).height / 2 + clearance
+    above = calc.max(above, radius - (1 - levels.at(i)) * rise)
+    below = calc.max(below, radius - levels.at(i) * rise)
+  }
+  let height = values-top + above + rise + below
+  let step = (width - label-col - 2 * margin) / (xs.len() - 1)
+  let x(i) = label-col + margin + i * step
+  let y(i) = height - below - levels.at(i) * rise
   let rule(a, b) = place(top + left, line(start: a, end: b, stroke: plot-style.table-stroke))
-  let ink(body, color) = text(size: 11pt, fill: color, top-edge: "bounds", bottom-edge: "bounds", body)
   let label(cx, cy, body, color: black, background: none) = {
-    let item = box(fill: background, inset: (x: 0.6mm), ink(body, color))
+    let item = label-box(body, color: color, background: background)
     let size = measure(item)
     place(top + left, dx: cx - size.width / 2, dy: cy - size.height / 2, item)
   }
@@ -62,7 +72,7 @@
         label(x(i), header + 4mm, sign)
       }
     }
-    #label(label-col / 2, values-top + 11mm, function, color: palette.primary)
+    #label(label-col / 2, (values-top + height) / 2, function, color: palette.primary)
     #for (i, mark) in xs.enumerate() { label(x(i), header / 2, mark) }
     #for i in range(first, last + 1) {
       label(x(i), y(i), values.at(i))

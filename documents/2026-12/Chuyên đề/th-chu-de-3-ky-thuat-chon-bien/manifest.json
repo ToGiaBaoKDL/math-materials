@@ -480,34 +480,35 @@
       "tu-luyen-22": "Khoảng cách tới đường nhựa là 10 km, miền biến u là (0;70).",
       "tu-luyen-24": "8/81 m³ làm tròn là 98,8 dm³. Hình không suy biến khi x < √3/3.",
       "tu-luyen-27": "Dựng lại bảng của hàm h; loại dấu 0 ghi sai ở c = √6 trong hàng đạo hàm.",
-      "bai-hoc-10": "C thuộc nửa đường tròn đường kính AB; người đó chèo theo dây AC rồi đi bộ theo cung nhỏ CB. Thay ký hiệu cung AC trong câu mô tả quỹ tích của C bằng cung AB."
+      "bai-hoc-10": "C thuộc nửa đường tròn đường kính AB; người đó chèo theo dây AC rồi đi bộ theo cung nhỏ CB. Thay ký hiệu cung AC trong câu mô tả quỹ tích của C bằng cung AB.",
+      "tu-luyen-15": "Sửa vận tốc chèo thuyền từ 6 m/h thành 6 km/h, thống nhất với quãng đường tính bằng km, lời giải gốc và đáp án 40 phút."
     }
   },
   "outputs": {
     "de": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/de.pdf",
       "pages": 12,
-      "bytes": 780206,
-      "sha256": "9524443629377dcd34484ad6b4b1a3234dc4e8e84542bb2a8082183a6315b82d"
+      "bytes": 3385372,
+      "sha256": "3cccca4e210ff32dd0b72c1de0c81225dfc429bd9e499815785d8bb6ee6fcee3"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/de-cach.pdf",
-      "pages": 35,
-      "bytes": 861020,
-      "sha256": "fa0f648a391df663e664eaf8d47092d102c713854f90c93cdc9cf3ac4bab9a43"
+      "pages": 23,
+      "bytes": 3428400,
+      "sha256": "bb91c51a395959e99bcecffaf7cad3c98fe87e3b35298cb28daa7b9c67db77d7"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/dap-an.pdf",
-      "pages": 41,
-      "bytes": 1268394,
-      "sha256": "e2ef2bc015c9dccada177637e86e6925bc7e2f495593ec4286bf90152997a49f"
+      "pages": 39,
+      "bytes": 3867245,
+      "sha256": "6237178205368ae4b5df58a7906912558cf41213bc046259d1e73d136dd3282c"
     }
   },
   "qa": {
     "compile": "passed",
-    "review_status": "reviewed",
+    "review_status": "pending",
     "content_review": "Đã đối chiếu thứ tự 37 bài và vị trí hình theo vai trò đề/lời giải. Các hiệu đính toán học được ghi trong provenance.corrections.",
     "figure_review": "Hình học dùng vector có nét đỏ; ảnh hồ, ảnh minh họa thang và ảnh sa mạc tách khỏi sơ đồ. Vẽ lại hình kiện gỗ, khai triển, khối gấp, sơ đồ hồ và các bảng biến thiên. Cung AB chứa điểm C, cung CB là đoạn đi bộ.",
-    "layout_review": "Đề dùng khoảng cách cố định 3 mm trước câu. Đã kiểm tra thứ tự 37 câu, vị trí hình ở Câu 7 tự luyện, biên chữ và khoảng trắng theo ngưỡng 25 mm."
+    "layout_review": "Đã kiểm tra thứ tự 37 bài. Bản cách gồm 14 trang ghép hai bài và 9 trang một bài. Mỗi câu có ít nhất 5 dòng kẻ. Bản đáp án giữ trọn 37 khung đề, khoảng cách đoạn lời giải cố định 2 mm. Hình Câu 8 tự luyện nằm dưới Chọn C trên trang 17. Một số cuối trang còn khoảng trắng do giữ trọn khung câu hỏi."
   }
 }

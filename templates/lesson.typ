@@ -332,6 +332,7 @@
   flow-stem: false,
   figure-side: none,
   figure-columns: (58%, 1fr),
+  answers-beside-figure: false,
   statements-table: false,
 ) = {
   let stem = [
@@ -349,13 +350,17 @@
       }))
     }
     #let prompt-text = if course-label { body } else { [#question-label #body] }
-    #if figure-side != none {
-      grid(columns: figure-columns, gutter: 4mm, align: (left+top, center+horizon),
-        prompt-text, figure-side)
-    } else { prompt-text }
-    #if answers.len() > 0 {
+    #let options = if answers.len() > 0 {
       v(answer-gap)
       choices(answers, columns: answer-columns, column-gap: answer-column-gap, row-gap: answer-row-gap)
+    }
+    #if figure-side == none {
+      prompt-text
+      options
+    } else {
+      grid(columns: figure-columns, gutter: 4mm, align: (left+top, center+horizon),
+        [#prompt-text#if answers-beside-figure { options }], figure-side)
+      if not answers-beside-figure { options }
     }
   ]
   let prompt = [

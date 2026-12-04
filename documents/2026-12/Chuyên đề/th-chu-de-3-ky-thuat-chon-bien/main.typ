@@ -7,7 +7,7 @@
 #show: lesson.with(
   [CHỦ ĐỀ 3: KỸ THUẬT CHỌN BIẾN THIẾT LẬP HÀM],
   variant: variant,
-  branding: lesson-style.branding + (accent: palette.heading, solid-logo: true, match-footer-diagonal: true),
+  branding: lesson-style.branding + (header-align: right, accent: palette.heading, solid-logo: true, match-footer-diagonal: true),
   heading-content: lesson-heading(
     text(font: "Noto Sans", weight: "semibold", top-edge: "bounds", bottom-edge: "bounds")[TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ],
     "BUỔI 3: KỸ THUẬT CHỌN BIẾN THIẾT LẬP HÀM",
@@ -16,8 +16,8 @@
     horizontal-inset: 3mm,
   ),
 )
-#set text(size: 14pt)
-#set par(leading: 0.92em, spacing: 3mm, justify: variant != "dap-an")
+#set text(size: if variant == "de-cach" { 13pt } else { 14pt })
+#set par(leading: if variant == "de-cach" { 0.6em } else { 0.92em }, spacing: 3mm, justify: variant != "dap-an")
 #show math.equation.where(block: true): set block(above: 2mm, below: 2mm)
 #show "Lời giải": set text(font: ("Times New Roman", "Liberation Serif"))
 #questions(variant)
