@@ -27,19 +27,19 @@
   },
   "variants": {
     "de": {
-      "filename": "de.pdf",
+      "filename": "TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ - ĐỀ.pdf",
       "inputs": {
         "variant": "de"
       }
     },
     "de-cach": {
-      "filename": "de-cach.pdf",
+      "filename": "TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ - ĐỀ CÁCH.pdf",
       "inputs": {
         "variant": "de-cach"
       }
     },
     "dap-an": {
-      "filename": "dap-an.pdf",
+      "filename": "TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ - ĐÁP ÁN.pdf",
       "inputs": {
         "variant": "dap-an"
       }
@@ -48,9 +48,9 @@
   "drive": {
     "folder": "Chuyên đề",
     "filenames": {
-      "de": "KHÓA TH - CHỦ ĐỀ 3 - KỸ THUẬT CHỌN BIẾN THIẾT LẬP HÀM - ĐỀ.pdf",
-      "de-cach": "KHÓA TH - CHỦ ĐỀ 3 - KỸ THUẬT CHỌN BIẾN THIẾT LẬP HÀM - ĐỀ CÁCH.pdf",
-      "dap-an": "KHÓA TH - CHỦ ĐỀ 3 - KỸ THUẬT CHỌN BIẾN THIẾT LẬP HÀM - ĐÁP ÁN.pdf"
+      "de": "TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ - ĐỀ.pdf",
+      "de-cach": "TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ - ĐỀ CÁCH.pdf",
+      "dap-an": "TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ - ĐÁP ÁN.pdf"
     }
   },
   "content_mapping": [
@@ -486,19 +486,19 @@
   },
   "outputs": {
     "de": {
-      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/de.pdf",
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ - ĐỀ.pdf",
       "pages": 12,
       "bytes": 3385372,
       "sha256": "3cccca4e210ff32dd0b72c1de0c81225dfc429bd9e499815785d8bb6ee6fcee3"
     },
     "de-cach": {
-      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/de-cach.pdf",
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ - ĐỀ CÁCH.pdf",
       "pages": 23,
       "bytes": 3428400,
       "sha256": "bb91c51a395959e99bcecffaf7cad3c98fe87e3b35298cb28daa7b9c67db77d7"
     },
     "dap-an": {
-      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/dap-an.pdf",
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ - ĐÁP ÁN.pdf",
       "pages": 39,
       "bytes": 3867245,
       "sha256": "6237178205368ae4b5df58a7906912558cf41213bc046259d1e73d136dd3282c"
