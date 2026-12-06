@@ -1,16 +1,8 @@
 #import "../figures/arc.typ": widearc
 #import "/templates/variation-table.typ": variation
 
-// Distribute spare page height at the paragraph breaks in a worked solution.
-#let flow-solution(body) = {
-  for part in body.children {
-    part
-    if part.func() == parbreak { v(1fr, weak: true) }
-  }
-}
-
 #let solutions = (
-  "bai-hoc-1": flow-solution([
+  "bai-hoc-1": [
     #align(center, image("../figures/schema-4.svg", width: 61.0mm))
 
     Gọi $x lr(( m )) "," ( x > 0 )$ là chiều rộng của đáy thì chiều dài của đáy là $2 x .$ Chiều cao của lăng trụ đứng là $h lr(( h > 0 )) .$ Theo bài ra $V = 2 x^(2) h ⇒ 2 x h = frac(9, x) .$
@@ -18,8 +10,8 @@
     Diện tích toàn phần của kiện hàng là $S_(t p) = 4 x^(2) + 6 x h = 4 x^(2) + frac(27, x) = 4 x^(2) + frac(27, 2 x) + frac(27, 2 x) ≥ 3 root(3, lr(( frac(27, 2 x) ))^(2) dot 4 x^(2))$ $= 27 lr(( m^(2) )) .$
 
     Sau khi hoàn thành kiện hàng đó, người ta cần bỏ ra ít nhất số tiền là $27 dot "0,2" = "5,4"$ (triệu đồng).
-  ]),
-  "bai-hoc-2": flow-solution([
+  ],
+  "bai-hoc-2": [
     #align(center, image("../figures/hinh-hop-15.svg", width: 68.0mm))
 
     Gọi $x$ là chiều rộng của đáy, $h$ là chiều cao của bể.
@@ -33,8 +25,8 @@
     $f' lr(( x )) = 4 x - frac(600, x^(2)) = 0 ⇔ x = root(3, 150)$. Suy ra $min f lr(( x )) = f lr(( root(3, 150) ))$.
 
     Chi phí thấp nhất để xây bể là $f lr(( root(3, 150) )) dot "300.000" ≈ "51.000.000"$ đồng.
-  ]),
-  "bai-hoc-3": flow-solution([
+  ],
+  "bai-hoc-3": [
     Gọi bán kính đáy của bình là $x ( "cm" "," x > 0 )$
 
     Chiều cao của bình là: $frac(1000, π ⋅ x^(2)) ( "cm" )$
@@ -50,8 +42,8 @@
     #align(center, variation(($0$, $root(3,frac(625,2 π))$, $+infinity$), ($+infinity$, $T(root(3,frac(625,2 π)))$, $+infinity$), (1, 0, 1), ((0.5, $-$), (1.5, $+$)), (1,), variable: $x$, function: $T(x)$, derivative: $T'(x)$, width: 110mm))
 
     Để chi phí sản xuất mỗi chiếc bình là nhỏ nhất thì bán kính đáy của bình là $root(3, frac(625, 2 π)) "cm"$ và chiều cao của bình là: $frac(1000, π ⋅ lr(( root(3, frac(625, 2 π)) ))^(2)) ( "cm" )$
-  ]),
-  "bai-hoc-4": flow-solution([
+  ],
+  "bai-hoc-4": [
     Chọn B
 
     Gọi $x lr(( m )) "," lr(( x > 0 ))$ là bán kính đáy của bình chứa hình trụ.
@@ -65,8 +57,8 @@
     $f' lr(( x )) = 0 ⇔ 48 dot 10^(4) π x - frac(1296 dot 10^(4), x^(2))$ $= 0$ $⇔ x$ $= frac(3, root(3, π))$.
 
     Vậy để chi phí xây dựng là thấp nhất thì bán kính đáy bằng $frac(3, root(3, π))$.
-  ]),
-  "bai-hoc-5": flow-solution([
+  ],
+  "bai-hoc-5": [
     #align(center, image("../figures/schema-61.svg", width: 52.1mm))
 
     Tìm điều kiện để $S_("nhôm") = S_(x q) = π R l = π R sqrt(R^(2) + h^(2))$ đạt giá trị nhỏ nhất
@@ -78,8 +70,8 @@
     \+ Ta có: $R^(4) + frac(729 a^(6), R^(2)) = R^(4) + frac(729 a^(6), 2 R^(2)) + frac(729 a^(6), 2 R^(2)) ≥ 3 root(3, frac(729^(2) dot a^(12), 4))$ (BĐT Côsi)
 
     Dấu “=” xảy ra $⇔ R^(4) = frac(729 a^(6), 2 R^(2)) ⇔ R^(6) = frac(729 a^(6), 2)$ $⇔ R$ $= root(6, frac(729, 2)) a$
-  ]),
-  "bai-hoc-6": flow-solution([
+  ],
+  "bai-hoc-6": [
     Gọi độ dài đoạn $C D$ là $x ( "km" ) ( 0 < x < 8 )$
 
     Quãng đường $A D$ dài: $sqrt(A C^(2) + D C^(2)) = sqrt(9 + x^(2)) ( "km" )$
@@ -99,8 +91,8 @@
     #align(center, variation(($0$, $frac(9,sqrt(7))$, $8$), ($frac(3,2)$, $1+frac(sqrt(7),8)$, $frac(sqrt(73),6)$), (1, 0, 1), ((0.5, $-$), (1.5, $+$)), (1,), variable: $x$, function: $y$, derivative: $y'$, width: 110mm))
 
     Vậy anh An phải chèo thuyền sang bờ ở điểm $D$ cách $C$ một khoảng bằng $frac(9, sqrt(7)) "km"$ thì đến $B$ sớm nhất.
-  ]),
-  "bai-hoc-7": flow-solution([
+  ],
+  "bai-hoc-7": [
     Đặt $M B = x ( "km" "," 0 ≤ x ≤ 10 )$, khi đó, $A M = 10 - x ( "km" )$ và $M C = sqrt(M B^(2) + C B^(2)) = sqrt(x^(2) + 16) ( "km" )$
 
     Khi đó, chi phí nối điện từ $A$ đến $C$ là: $f ( x ) = 30 ( 10 - x ) + 50 sqrt(x^(2) + 16)$ (triệu đồng)
@@ -112,9 +104,9 @@
     Ta có: $f ( 0 ) = 500 ";" f ( 3 ) = 460 "," f ( 10 ) = 100 sqrt(29)$ nên chi phí nhỏ nhất là 460 triệu đồng khi $x = 3$
 
     Vậy $M$ cách $B$ một khoảng $3 "km"$ trên đoạn $A B$ (điểm nối dây từ đất liền ra đảo) thì tổng chi phí lắp đặt là nhỏ nhất.
-  ]),
-  "bai-hoc-8": flow-solution([
-    #align(center, image("../figures/thang-132.svg", width: 108mm))
+  ],
+  "bai-hoc-8": [
+    #align(center, image("../figures/thang-132.svg", width: 65mm))
 
     Đặt $B C = x lr(( x > 0 ))$. Ta cần tìm $x$ để độ dài $C D$ đạt GTNN.
 
@@ -128,8 +120,8 @@
 
     #align(center, variation(($0$, $2$, $+infinity$), ($+infinity$, $4 sqrt(2)$, $+infinity$), (1, 0, 1), ((0.5, $-$), (1.5, $+$)), (1,), variable: $x$, function: $f(x)$, derivative: $f'(x)$, width: 110mm))
     Vậy chiều dài tối thiểu của thang là $f(2) = 4 sqrt(2)$ m.
-  ]),
-  "bai-hoc-9": flow-solution([
+  ],
+  "bai-hoc-9": [
     Đáp án: 15.
 
     #align(center, image("../figures/image144.svg", width: 55.6mm))
@@ -159,8 +151,8 @@
     Từ bảng biến thiên ta có: $limits(max)_(lr(( 0 ";" 45 ))) V lr(( x )) = 243000 lr(( "cm"^(3) ))$ khi và chỉ khi $x = 15 "cm"$
 
     Vậy thể tích của khối lăng trụ lục giác đều lớn nhất khi và chỉ khi $x = 15 "cm" .$
-  ]),
-  "bai-hoc-10": flow-solution([
+  ],
+  "bai-hoc-10": [
     Đáp án: $"11,8"$.
 
     #align(center, image("../figures/image172.svg", width: 76.7mm))
@@ -180,8 +172,8 @@
     $T lr(( 0 )) = "9,7" ";" T lr(( frac(π, 2) )) = 11 ";" T lr(( frac(π, 3) ))$ $= "11,8" .$
 
     Vậy thời gian chậm nhất khoảng 11,8 phút.
-  ]),
-  "tu-luyen-1": flow-solution([
+  ],
+  "tu-luyen-1": [
     Gọi $x ( "cm" )$ là độ dài cạnh của các hình vuông nhỏ được cắt ở bốn góc của tấm bìa. Điều kiện: $0 < x < 30$. Khi cắt bỏ bốn hình vuông nhỏ có cạnh $x ( "cm" )$ ở bốn góc và gập lên thì ta được một chiếc hộp chữ nhật không có nắp, có đáy là hình vuông với độ dài cạnh bằng $( 60 - 2 x ) ( "cm" )$ và chiều cao bằng $x ( "cm" )$. Thể tích của chiếc hộp này là
 
     $V ( x ) = ( 60 - 2 x )^(2) ⋅ x = 4 x^(3) - 240 x^(2) + 3600 x lr(( "cm"^(3) ))$
@@ -193,8 +185,8 @@
     #align(center, variation(($0$, $10$, $30$), ($0$, $16000$, $0$), (0, 1, 0), ((0.5, $+$), (1.5, $-$)), (1,), variable: $x$, function: $V(x)$, derivative: $V'(x)$, width: 110mm))
 
     Vậy để thể tích của chiếc hộp là lớn nhất thì độ dài cạnh của các hình vuông nhỏ phải cắt là $10 "cm"$.
-  ]),
-  "tu-luyen-2": flow-solution([
+  ],
+  "tu-luyen-2": [
     Thể tích chiếc hộp là: $V ( x ) = x ( 30 - 2 x ) ( 80 - 2 x ) = 2400 x - 220 x^(2) + 4 x^(3)$ với $5 ≤ x ≤ 10$.
 
     Ta có: $V ' ( x ) = 12 x^(2) - 440 x + 2400$;
@@ -206,8 +198,8 @@
     Do đó $max_([ 5 ";" 10 ]) V ( x ) = frac(200000, 27)$ khi $x = frac(20, 3)$.
 
     Vậy để thể tích chiếc hộp là lớn nhất thì $x = frac(20, 3) "cm"$.
-  ]),
-  "tu-luyen-3": flow-solution([
+  ],
+  "tu-luyen-3": [
     Chọn C
 
     #align(center, image("../figures/hinh-hop-146.svg", width: 68.0mm))
@@ -235,8 +227,8 @@
     BBT
 
     #align(center, variation(($0$, $6$, $+infinity$), ($+infinity$, $108 thin 000 thin 000$, $+infinity$), (1, 0, 1), ((0.5, $-$), (1.5, $+$)), (1,), variable: $x$, function: $y$, derivative: $y'$))
-  ]),
-  "tu-luyen-4": flow-solution([
+  ],
+  "tu-luyen-4": [
     Chọn C
 
     Gọi $R$ và $h$ lần lượt là bán kính và chiều cao của bể chứa nước.
@@ -256,8 +248,8 @@
     #align(center, variation(($0$, $root(3,frac(1,2 π))$, $+infinity$), ([], $f(root(3,frac(1,2 π)))$, []), (1, 0, 1), ((0.5, $-$), (1.5, $+$)), (1,), variable: $R$, function: $f(R)$, derivative: $f'(R)$, width: 110mm))
 
     Dựa vào bảng biến thiên, ta thấy chi phí làm bể chứa nước thấp nhất khi $R = root(3, frac(1, 2 π))$.
-  ]),
-  "tu-luyen-5": flow-solution([
+  ],
+  "tu-luyen-5": [
     Chọn C
 
     #align(center, image("../figures/image280.svg", width: 70.1mm))
@@ -285,8 +277,8 @@
     Dựa vào bảng biến thiên $T lr(( x ))$ đạt giá trị nhỏ nhất tại $x = root(3, frac(11, 2))$.
 
     Vậy chi phí ít nhất bằng $T = 150 root(3, frac(11, 2))^(2) + frac(1650, root(3, frac(11, 2)))$ $≈ "1.402,127"$ nghìn đồng. Làm tròn đến hàng nghìn được 1.402.000 đồng.
-  ]),
-  "tu-luyen-6": flow-solution([
+  ],
+  "tu-luyen-6": [
     Chọn A
 
     Gọi $x "," 2 x "," h$ lần lượt là chiều rộng, dài, cao của bể cá.
@@ -298,8 +290,8 @@
     $V' = frac(1, 3) ( "5,5" - 6 x^(2) )$. $V' = 0 ⇒ x = sqrt(frac("5,5", 6))$.
 
     Lập BBT suy ra $V_("max") = frac(11 sqrt(33), 54) ≈ "1,17" m^(3)$.
-  ]),
-  "tu-luyen-7": flow-solution([
+  ],
+  "tu-luyen-7": [
     Đáp án $41$.
 
     #align(center, image("../figures/schema-318.svg", width: 150.0mm))
@@ -318,14 +310,15 @@
 
     Ta có bảng biến thiên:
 
-    #align(center, variation(($0$, $frac(4 sqrt(2),5)$, $sqrt(2)$), ($0$, [], $0$), (0, 1, 0), ((0.5, $+$), (1.5, $-$)), (1,), variable: $x$, function: $f(x)$, derivative: $f'(x)$, width: 110mm))
-
-    Ta thấy thể tích của mô hình lớn nhất khi cạnh đáy của mô hình là $x = frac(4 sqrt(2), 5) ⇒ a = 4 "," b = 5 ⇒ a^(2) + b^(2)$ $= 41$.
-  ]),
-  "tu-luyen-8": flow-solution([
+    #grid(columns: (88mm, 1fr), gutter: 5mm, align: horizon,
+      variation(($0$, $frac(4 sqrt(2),5)$, $sqrt(2)$), ($0$, [], $0$), (0, 1, 0), ((0.5, $+$), (1.5, $-$)), (1,), variable: $x$, function: $f(x)$, derivative: $f'(x)$, width: 88mm),
+      [Ta thấy thể tích của mô hình lớn nhất khi cạnh đáy của mô hình là $x = frac(4 sqrt(2), 5) ⇒ a = 4 "," b = 5 ⇒ a^(2) + b^(2)$ $= 41$.],
+    )
+  ],
+  "tu-luyen-8": [
     Chọn C
 
-    #align(center, image("../figures/image335.svg", width: 55.6mm))
+    #align(center, image("../figures/image335.svg", width: 40mm))
 
     Đặt $A M = x lr(( 0 < x < 4 )) ⇒ M E = 4 - 2 x$.
 
@@ -342,8 +335,8 @@
     #align(center, variation(($0$, $frac(4,3)$, $4$), ([], $frac(16,3)$, []), (1, 0, 1), ((0.5, $-$), (1.5, $+$)), (1,), variable: $x$, function: $S$, derivative: $S'$, width: 110mm))
 
     Vậy $S_(min) = frac(16, 3)$
-  ]),
-  "tu-luyen-9": flow-solution([
+  ],
+  "tu-luyen-9": [
     Chọn A
 
     Có $F H = 30 - 2 x$. Để tồn tại tam giác $F C H$ thì $cases(display(x + x > 30 - 2 x), display(x + lr(( 30 - 2 x )) > x))$ $⇔ frac(15, 2) < x < 15$.
@@ -369,8 +362,8 @@
     Dựa vào bảng biến thiên ta thấy $limits(max)_(lr(( frac(15, 2) ";" 15 ))) S lr(( x ))$ $= 25 sqrt(3)$ khi $x = 10$.
 
     Vậy thể tích khối lăng trụ lớn nhất khi $x = 10 lr(( "cm" ))$.
-  ]),
-  "tu-luyen-10": flow-solution([
+  ],
+  "tu-luyen-10": [
     Chọn A
 
     Gọi $r_(t)$, $h_(t)$ lần lượt là bán kính và chiều cao của khối trụ.
@@ -394,8 +387,8 @@
     Cách 2: $V = π r_(t)^(2) dot h_(t) = π r_(t)^(2) lr(( 6 - 3 r_(t) ))$ $= 12 π frac(r_(t), 2) frac(r_(t), 2) lr(( 2 - r_(t) ))$. Áp dụng BĐT Co-si, V max khi
 
     $frac(r_(t), 2) = 2 - r_(t) ⇔ r_(t) = frac(4, 3)$.
-  ]),
-  "tu-luyen-11": flow-solution([
+  ],
+  "tu-luyen-11": [
     Chọn B
 
     Gọi $x lr(( 0 < x < 60 ))$ là chiều dài của đoạn thứ hai, suy ra $60 - x$ là độ dài đoạn thứ nhất.
@@ -411,8 +404,8 @@
     Cho $f ' lr(( x )) = 0 ⇒ x = frac(15, frac(1, π) + frac(1, 4))$. Suy ra tổng diện tích hai hình nhỏ nhất khi $x = frac(60 π, 4 + π)$.
 
     Khi đó chiều dài đoạn dây uốn thành hình vuông là $60 - frac(60 π, 4 + π) ≈ "33,61"$.
-  ]),
-  "tu-luyen-12": flow-solution([
+  ],
+  "tu-luyen-12": [
     Chọn C
 
     Ta có $2 lr(( h + r )) + π r = 4$ $⇒ h = frac(4 - 2 r - π r, 2)$.
@@ -430,11 +423,11 @@
     #align(center, variation(($0$, $frac(4,π+4)$, $frac(4,π+2)$), ([], $frac(8,π+4)$, []), (0, 1, 0), ((0.5, $+$), (1.5, $-$)), (1,), variable: $r$, function: $S$, derivative: $S'$, width: 110mm))
 
     $⇒ S lr(( r ))$ đạt giá trị lớn nhất $⇔ r = frac(4, π + 4)$.
-  ]),
-  "tu-luyen-13": flow-solution([
+  ],
+  "tu-luyen-13": [
     Chọn D
 
-    #align(center, image("../figures/schema-439.svg", width: 148.7mm))
+    #align(center, image("../figures/schema-439.svg", width: 68mm))
 
     Gọi $x lr(( m ))$ là cạnh của tam giác đều, $lr(( 0 < x < frac(20, 3) ))$.
 
@@ -453,8 +446,8 @@
     #align(center, variation(($0$, $frac(60,9+4 sqrt(3))$, $frac(20,3)$), ([], [], []), (1, 0, 1), ((0.5, $-$), (1.5, $+$)), (1,), variable: $x$, function: $S(x)$, derivative: $S'(x)$, width: 110mm))
 
     Dựa vào bảng biến thiên, $S$ đạt giá trị nhỏ nhất tại $x = frac(60, 9 + 4 sqrt(3)) m$.
-  ]),
-  "tu-luyen-14": flow-solution([
+  ],
+  "tu-luyen-14": [
     Đặt $H C = x > 0$. Suy ra $B C = x + "0,5"$.
 
     Áp dụng định lí Thales, ta có $frac(H C, B C) = frac(M H, A B) = frac(x, x + "0,5") .$
@@ -482,29 +475,28 @@
     Dựa vào bảng biến thiên, ta có $min_(x > 0) f ( x ) = f ( 2 ) = frac(125, 4) .$
 
     Do đó, ta có $min A C = sqrt(frac(125, 4)) = frac(5 sqrt(5), 2) ≈ "5,5902"$.
-  ]),
-  "tu-luyen-15": flow-solution([
-    Chọn A
+  ],
+  "tu-luyen-15": [
+    Chọn A.
 
-    #align(center, image("../figures/schema-475.svg", width: 92.1mm))
+    #align(center, image("../figures/schema-475.svg", width: 58mm))
 
-    Đặt $O P = x lr(( 0 < x < 4 )) ⇒ B P = 4 - x ";" A P = sqrt(4 + x^(2))$.
+    Gọi $P$ là điểm anh Ba lên bờ. Đặt $O P = x$ (km), với $0 < x < 4$.
+    Quãng đường chèo thuyền là $A P = sqrt(4 + x^2)$ km, quãng đường chạy bộ là $P B = 4 - x$ km.
 
-    Khoảng thời gian để anh Ba từ vị trí xuất phát đến được điểm B là:
+    Tổng thời gian chèo thuyền và chạy bộ (tính bằng giờ) là
+    $ t(x) = frac(sqrt(4 + x^2), 6) + frac(4 - x, 10). $
 
-    $t_(lr(( x ))) = t_(A P) + t_(P B) = frac(sqrt(4 + x^(2)), 6) + frac(4 - x, 10) lr(( h )) dot$ $⇒ t'_(lr(( x )))$ $= frac(x, 6 sqrt(4 + x^(2))) - frac(1, 10)$.
+    Ta có $t'(x) = frac(x, 6 sqrt(4 + x^2)) - frac(1, 10)$. Vì $x > 0$, suy ra
+    $ t'(x) = 0 ⇔ 5x = 3 sqrt(4 + x^2) ⇔ 4x^2 = 9 ⇔ x = frac(3, 2). $
 
-    $t'_(lr(( x ))) = 0 ⇔ frac(x, 6 sqrt(4 + x^(2))) - frac(1, 10)$ $= 0$ $⇔ 3 sqrt(4 + x^(2))$ $= 5 x$ $⇔ cases(display(0 < x < 4), display(4 x^(2) = 9))$ $⇔ x$ $= frac(3, 2) .$
-
-    BBT:
+    Bảng biến thiên
 
     #align(center, variation(($0$, $frac(3,2)$, $4$), ([], $frac(2,3)$, []), (1, 0, 1), ((0.5, $-$), (1.5, $+$)), (1,), variable: $x$, function: $t(x)$, derivative: $t'(x)$, width: 110mm))
 
-    Từ BBT suy ra khoảng thời gian ngắn nhất để anh Ba từ vị trí xuất phát đến được điểm B là:
-
-    $t_(min) = frac(2, 3) lr(( h )) = frac(2, 3) dot 60 lr(( "phút" ))$ $= 40 "phút" .$
-  ]),
-  "tu-luyen-16": flow-solution([
+    Vậy thời gian ngắn nhất là $t(3/2) = frac(2, 3)$ giờ, tức *40 phút*.
+  ],
+  "tu-luyen-16": [
     Chọn B
 
     Đặt $A D = x "km"$, $x ∈ lr([ 0 ";" 40 ])$ $⇒ B D = 40 - x$ $⇒ C D = sqrt(lr(( 40 - x ))^(2) + 10^(2))$.
@@ -520,8 +512,8 @@
     Bảng biến thiên
 
     #align(center, variation(($0$, $frac(65,2)$, $40$), ([], [], []), (1, 0, 1), ((0.5, $-$), (1.5, $+$)), (1,), variable: $x$, function: $f(x)$, derivative: $f'(x)$, width: 110mm))
-  ]),
-  "tu-luyen-17": flow-solution([
+  ],
+  "tu-luyen-17": [
     Tại thời điểm $t$, sau khi xuất phát, khoảng cách giữa hai tàu là $d$. Khi đó tàu $A$ đang ở vị trí $A_(1)$ và tàu $B$ đang ở vị trí $B_(1)$ như hình vẽ trên.
 
     Ta có $d^(2) = A B_(1)^(2) + A A_(1)^(2) = lr(( 5 - B B_(1) ))^(2) + A A_(1)^(2)$ $= ( 5 - 7 t )^(2) + ( 6 t )^(2) .$
@@ -543,8 +535,8 @@
     #align(center, variation(($0$, $frac(7,17)$, $+infinity$), ([], $frac(6 sqrt(85),17)$, []), (1, 0, 1), ((0.5, $-$), (1.5, $+$)), (1,), variable: $t$, function: $f(t)$, derivative: $f'(t)$, width: 110mm))
 
     Từ bảng biến thiên, ta có $min_(t ≥ 0) f(t) = f lr(( frac(7, 17) ))$ $= frac(6 sqrt(85), 17)$ $≈ "3,254"$ (hải lí). Khoảng cách nhỏ nhất sau $frac(7, 17)$ giờ.
-  ]),
-  "tu-luyen-18": flow-solution([
+  ],
+  "tu-luyen-18": [
     Đáp án: 2,16.
 
     Đặt $O A = x ( "m" )$. Ta có:
@@ -564,8 +556,8 @@
     Ta thấy $hat(B O C)$ lớn nhất khi và chỉ khi $sin hat(B O C)$ lớn nhất hay $y$ lớn nhất.
 
     Vậy $x = O A = "2,16" .$
-  ]),
-  "tu-luyen-19": flow-solution([
+  ],
+  "tu-luyen-19": [
     Đáp số: $"1,4"$ phút.
 
     #align(center, image("../figures/schema-560.svg", width: 71.7mm))
@@ -589,8 +581,8 @@
     Lập bảng biến thiên của hàm số $f lr(( α ))$ trên khoảng $lr(( 0 ";" frac(π, 2) )) ","$ ta có $limits(max)_(α ∈ lr(( 0 ";" frac(π, 2) ))) f lr(( α ))$ $= f lr(( frac(π, 6) )) .$
 
     Vậy $T_(max) = frac(3 sqrt(25^(2) + "15,5"^(2)), 2) + frac(15, 2) lr(( sqrt(3) + frac(π, 6) )) + frac(3 lr(( 15 + "15,5" )), 4) ≈ "83,9"$ giây $≈ "1,4"$ phút.
-  ]),
-  "tu-luyen-20": flow-solution([
+  ],
+  "tu-luyen-20": [
     Chọn A
 
     #align(center, image("../figures/schema-583.svg", width: 58.2mm))
@@ -604,8 +596,8 @@
     $V = π r^(2) h = 2 π x^(2) lr(( R - x )) =$ $8 π dot frac(x, 2) dot frac(x, 2) lr(( R - x )) ≤$ $8 π lr(( frac(frac(x, 2) + frac(x, 2) + R - x, 3) ))^(3)$ $= frac(8 π R^(3), 27)$.
 
     Dấu bằng xảy ra khi $frac(x, 2) = R - x ⇔ x = frac(2 R, 3) .$
-  ]),
-  "tu-luyen-21": flow-solution([
+  ],
+  "tu-luyen-21": [
     Chọn D
 
     #align(center, image("../figures/image606.svg", width: 54.0mm))
@@ -629,8 +621,8 @@
     Dấu bằng xảy ra khi $x = frac(R, 3)$.
 
     Khi đó $frac(V_(1), V_(2)) = frac(V, V - V_(1)) - 1$ $= frac(frac(4, 3) π R^(3), frac(4, 3) π R^(3) - frac(32, 81) π R^(3)) - 1$ $= frac(8, 19)$.
-  ]),
-  "tu-luyen-22": flow-solution([
+  ],
+  "tu-luyen-22": [
     Gọi $H "," K "," C "," D$ là các điểm như trong hình vẽ.
 
     Gọi $H C = x ( 0 < x < 70 )$ và $D K = y ( 0 < y < 70 )$.
@@ -664,15 +656,15 @@
     Do đó, ta có $T ( x ";" y ) = f ( x ) + f ( y ) ≥ frac(29, 30) + frac(29, 30)$ $= frac(29, 15)$ $≈ "1,93"$ giờ.
 
     Dấu "=" xảy ra khi và chỉ khi $x = y = frac(15, 2) ( "km" )$.
-  ]),
-  "tu-luyen-23": flow-solution([
-    Đáp án: 6
+  ],
+  "tu-luyen-23": [
+    #grid(columns: (1fr, 46mm), gutter: 4mm, align: (left + top, center + horizon), [
+      Đáp án: 6
 
-    #align(center, image("../figures/image670.svg", width: 46.8mm))
+      Tam giác $A E F$ vuông tại $E$ có $E F = A E dot tan 30^(0) = frac(x sqrt(3), 3)$.
 
-    Tam giác $A E F$ vuông tại $E$ có $E F = A E dot tan 30^(0) = frac(x sqrt(3), 3)$.
-
-    $E F$ cũng là đường cao của hình lăng trụ tam giác đều được tạo thành.
+      $E F$ cũng là đường cao của hình lăng trụ tam giác đều được tạo thành.
+    ], image("../figures/image670.svg", width: 100%))
 
     Lại có, đáy của hình lăng trụ được tạo thành là tam giác đều có cạnh bằng $a - 2 x$.
 
@@ -687,8 +679,8 @@
     #align(center, variation(($0$, $frac(a,6)$, $frac(a,2)$), ($0$, $frac(a^3,54)$, $0$), (0, 1, 0), ((0.5, $+$), (1.5, $-$)), (1,), variable: $x$, function: $V$, derivative: $V'$, width: 110mm))
 
     Vậy, thể tích khối lăng trụ lớn nhất khi $x = frac(a, 6)$. Nên $b = 6$.
-  ]),
-  "tu-luyen-24": flow-solution([
+  ],
+  "tu-luyen-24": [
     Đáp án: $"98,8"$.
 
     #align(center, image("../figures/schema-690.svg", width: 74.3mm))
@@ -710,8 +702,8 @@
     Lập bảng giá trị của $V ( x )$ với $x ∈ lr(( 0 ";" frac(sqrt(3), 3) ))$ ta thấy $V ( x )$ đạt giá trị lớn nhất bằng $frac(8, 81)$ tại $x = frac(sqrt(3), 9)$.
 
     Vậy thể tích lớn nhất của khối lăng trụ lục giác đều là $frac(8, 81) ( m^(3) ) ≃ "98,8" ( "dm"^(3) )$.
-  ]),
-  "tu-luyen-25": flow-solution([
+  ],
+  "tu-luyen-25": [
     Đáp án: $16$.
 
     #align(center, image("../figures/schema-723.svg", width: 42.9mm))
@@ -745,8 +737,8 @@
     Từ abnrg biến thiên suy ra $limits(min)_(lr(( 0 ";" + ∞ ))) f lr(( x )) = f lr(( 16 ))$.
 
     Vậy sau $16$ giây thì khoảng cách giữa hai điểm sáng là nhỏ nhất.
-  ]),
-  "tu-luyen-26": flow-solution([
+  ],
+  "tu-luyen-26": [
     Đáp án: $"4,23"$.
 
     #align(center, image("../figures/schema-752.svg", width: 81.8mm))
@@ -764,8 +756,8 @@
     #align(center, variation(($0$, $frac(30-10 sqrt(3),3)$, $10$), ([], [], []), (0, 1, 0), ((0.5, $+$), (1.5, $-$)), (1,), variable: $x$, function: $f(x)$, derivative: $f'(x)$, width: 110mm))
 
     Dựa vào bảng biến thiên ta có thể tích lớn nhất của hình hộp bằng $V = f lr(( frac(30 - 10 sqrt(3), 3) ))$ khi cắt bỏ đi $x = frac(30 - 10 sqrt(3), 3) ≈ "4,23"$.
-  ]),
-  "tu-luyen-27": flow-solution([
+  ],
+  "tu-luyen-27": [
     Chọn D
 
     Gọi $a "," b "," c lr(( a > 0 "," b > 0 "," c > 0 ))$ là 3 kích thước của hình hộp chữ nhật. Không mất tính tổng quát $0 < c ≤ b ≤ a .$
@@ -785,5 +777,5 @@
     #align(center, variation(($0$, $1$, $sqrt(6)$), ($0$, $4$, $15 sqrt(6) - 36$), (0, 1, 0), ((0.5, $+$), (1.5, $-$)), (1,), variable: $c$, function: $h(c)$, derivative: $h'(c)$))
 
     Thể tích lớn nhất bằng $4 "dm"^(3)$ khi $c = 1 "," a = 4 "," b = 1 .$
-  ]),
+  ],
 )

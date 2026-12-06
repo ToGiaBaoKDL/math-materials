@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="6584.956 5443.956 3718.088 2597.088">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6520 5360 3960 2740">
 <path d="M6912 7740V6300L7420 5760H9972V7222L9464 7740Z M6912 6300H9464L9972 5760 M9464 6300V7740" fill="none" stroke="#b00026" stroke-width="22.044"/>
 <line x1="7419" x2="7419" y1="5760" y2="7200" stroke="#b00026" stroke-width="22.044" stroke-dasharray="88.176 66.132"/>
 <line x1="7452" x2="6912" y1="7211" y2="7751" stroke="#b00026" stroke-width="22.044" stroke-dasharray="88.176 66.132"/>
@@ -7,11 +7,11 @@
 <text x="7158" y="7223.58" font-family="Liberation Serif" font-style="italic" font-size="234.0">B</text>
 <text x="7272" y="5669.58" font-family="Liberation Serif" font-style="italic" font-size="234.0">B′</text>
 <text x="6607" y="6323.58" font-family="Liberation Serif" font-style="italic" font-size="234.0">A′</text>
-<text x="9972" y="7238.457" font-family="Liberation Serif" font-style="italic" font-size="251.1">C</text>
-<text x="9432" y="7943.58" font-family="Liberation Serif" font-style="italic" font-size="234.0">D</text>
-<text x="9454" y="6400.58" font-family="Liberation Serif" font-style="italic" font-size="234.0">D′</text>
-<text x="9980" y="5801.457" font-family="Liberation Serif" font-style="italic" font-size="251.1">C′</text>
+<text x="10042" y="7320" font-family="Liberation Serif" font-style="italic" font-size="251.1">C</text>
+<text x="9444" y="8000" font-family="Liberation Serif" font-style="italic" font-size="234.0">D</text>
+<text x="9540" y="6535" font-family="Liberation Serif" font-style="italic" font-size="234.0">D′</text>
+<text x="10042" y="5730" font-family="Liberation Serif" font-style="italic" font-size="251.1">C′</text>
 <text x="7992" y="7958.457" font-family="Liberation Serif" font-style="italic" font-size="251.1">2x</text>
-<text x="9755" y="7585.26" font-family="Liberation Serif" font-style="italic" font-size="198.0">x</text>
+<text x="9825" y="7660" font-family="Liberation Serif" font-style="italic" font-size="198.0">x</text>
 <text x="9252" y="6977.457" font-family="Liberation Serif" font-style="italic" font-size="251.1">h</text>
 </svg>

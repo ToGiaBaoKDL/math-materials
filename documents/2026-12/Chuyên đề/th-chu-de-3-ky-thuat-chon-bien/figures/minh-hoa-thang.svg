@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="182" viewBox="0 0 360 182">
+  <!-- Side elevation of the ladder resting against the wall and the post. -->
+  <rect x="49" y="9" width="13" height="125" fill="#dfaba7" stroke="#965653" stroke-width="1.5"/>
+  <rect x="36" y="134" width="310" height="11" fill="#c9d9bb" stroke="#647b57" stroke-width="1.5"/>
+  <path d="M94 52L100 54.5V134H94Z" fill="#e5b371" stroke="#8c5c38" stroke-width="1.4"/>
+  <g transform="translate(66 29) rotate(23)">
+    <path d="M0 1H245V9H0Z" fill="#fff2d9"/>
+    <path d="M5 1V9 M21 1V9 M37 1V9 M53 1V9 M69 1V9 M85 1V9 M101 1V9 M117 1V9 M133 1V9 M149 1V9 M165 1V9 M181 1V9 M197 1V9 M213 1V9 M229 1V9 M245 1V9" stroke="#ad783a" stroke-width="4"/>
+    <path d="M0 0H245 M0 10H245" fill="none" stroke="#b00026" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g font-family="Liberation Serif" font-size="14" fill="#282326">
+    <text x="45" y="73" text-anchor="end">Tường</text>
+    <text x="105" y="95">Cột đỡ</text>
+    <text x="106" y="111">4 m</text>
+    <text x="204" y="76">Thang</text>
+    <text x="342" y="126" text-anchor="end">Mặt đất</text>
+    <text x="79" y="177" text-anchor="middle">0,5 m</text>
+  </g>
+  <path d="M62 148v13 M97 148v13 M62 157h35" fill="none" stroke="#655a55" stroke-width="1.2"/>
+</svg>

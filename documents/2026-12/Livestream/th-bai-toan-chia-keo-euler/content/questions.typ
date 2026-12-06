@@ -1,8 +1,8 @@
-#import "/templates/lesson.typ": course-exercise, lesson-section
+#import "/templates/lesson.typ": exercise, lesson-section
 
 #let questions(variant) = {
-  let item = course-exercise.with(
-    variant: variant, keep-together: false, flow-stem: true,
+  let item = exercise.with(
+    variant: variant, course-label: false, keep-together: false, flow-stem: true,
     writing-flow-prompt: true, writing-keep-together: true,
     writing-fill-page-end: true, writing-line-gap: 8mm,
     solution-leading: 0.78em,

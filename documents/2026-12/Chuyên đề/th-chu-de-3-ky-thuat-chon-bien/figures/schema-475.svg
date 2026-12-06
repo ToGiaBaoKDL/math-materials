@@ -3,10 +3,10 @@
 <path d="M30.00,125.00 L221.00,125.00" fill="none" stroke="#b00026" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M30.00,20.00 L108.00,125.00" fill="none" stroke="#b00026" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
 <polygon points="30.00,117.00 38.00,117.00 38.00,125.00 30.00,125.00" fill="none" stroke="#252125" stroke-width="1.6" stroke-linejoin="round"/>
-<text x="22" y="17" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">A</text>
+<text x="7" y="17" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">A</text>
 <text x="20" y="140" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">O</text>
 <text x="108" y="141" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">P</text>
-<text x="227" y="130" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">B</text>
+<text x="225" y="141" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">B</text>
 <text x="15" y="78" fill="#252125" font-size="12" text-anchor="middle" font-style="italic" font-family="Liberation Serif">2 km</text>
 <path d="M30.00,155.00 L221.00,155.00" fill="none" stroke="#252125" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
 <text x="124" y="172" fill="#252125" font-size="13" text-anchor="middle" font-style="italic" font-family="Liberation Serif">4 km</text>
@@ -17,5 +17,6 @@
 <polygon points="216.00,113.00 221.00,113.00 221.00,123.00 216.00,123.00" fill="#ffffff" stroke="#252125" stroke-width="1.6" stroke-linejoin="round"/>
 <text x="66" y="119" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">x</text>
 <text x="164" y="118" fill="#252125" font-size="16" text-anchor="middle" font-style="italic" font-family="Liberation Serif">4 − x</text>
-<text x="90" y="69" fill="#252125" font-size="15" text-anchor="middle" font-style="italic" font-family="Liberation Serif">√(4 + x²)</text>
+<path d="M72 53l3 -2 3 6 5 -16h37" fill="none" stroke="#252125" stroke-width="1.2"/>
+<text x="85" y="55" fill="#252125" font-size="15" font-style="italic" font-family="Liberation Serif">4 + x²</text>
 </svg>
