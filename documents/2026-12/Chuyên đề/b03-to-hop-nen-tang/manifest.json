@@ -510,20 +510,20 @@
     "de": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b03-to-hop-nen-tang/B03 - TỔ HỢP NỀN TẢNG - ĐỀ.pdf",
       "pages": 5,
-      "bytes": 146309,
-      "sha256": "1b6e9a130aeebd21515d51e7647b8bd28eee13fdd0462b1390d0634754a1401d"
+      "bytes": 146314,
+      "sha256": "0fbb286e22fc7d6c3de1c83095f93599f1f3e886199632a2616326c6a9f1896d"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b03-to-hop-nen-tang/B03 - TỔ HỢP NỀN TẢNG - ĐỀ CÁCH.pdf",
       "pages": 13,
-      "bytes": 178210,
-      "sha256": "6bb3d7ae76cfaaef76d4148499cc8e66c6badd201c183e8ee4c701b0ac7bd07d"
+      "bytes": 178223,
+      "sha256": "a3fc304412ac2398ba65108bb2f79abadcf8ca71839b4692aaa762c3750bd065"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b03-to-hop-nen-tang/B03 - TỔ HỢP NỀN TẢNG (ĐA).pdf",
       "pages": 12,
-      "bytes": 294582,
-      "sha256": "0507dbc94264dd04386923587692cb7db3884288782603a7e30c8f58d8ba81b4"
+      "bytes": 294592,
+      "sha256": "6f2a659c4593f340e1a03fb339c08bc928b967fa79597e0866c2d07f3f9e8702"
     }
   },
   "qa": {
@@ -533,6 +533,7 @@
       "429 công thức đối chiếu với preview WMF; checksum nguồn khớp.",
       "Đủ số câu 1–13 và 1–14 trong cả ba PDF, không phát hiện chữ vượt lề; đối chiếu 2 hình với Word."
     ],
-    "writing_layout": "27 câu có số dòng riêng theo lời giải. Trang đầu chứa đầy đủ Câu 1 và Câu 2. Hai gạch đầu dòng và phạm vi in đậm của phần lý thuyết đối chiếu theo từng run trong Word."
+    "writing_layout": "27 câu có số dòng riêng theo lời giải. Trang đầu chứa đầy đủ Câu 1 và Câu 2. Hai gạch đầu dòng và phạm vi in đậm của phần lý thuyết đối chiếu theo từng run trong Word.",
+    "header_alignment": "Căn phải, mép chữ cuối cách mép giấy 4 mm trên mọi trang của ba bản."
   }
 }

@@ -6,7 +6,7 @@
 #let variant = sys.inputs.at("variant", default: "de")
 #show: lesson.with(
   title, variant: variant,
-  branding: lesson-style.branding + (accent: palette.heading, solid-logo: true),
+  branding: lesson-style.branding + (accent: palette.heading, solid-logo: true, header-align: right),
   heading-content: lesson-heading(
     [CHUYÊN ĐỀ XÁC SUẤT CHUYÊN SÂU], title, title-size: 29pt, title-tracking: 0.2pt,
     author-color: palette.heading,
