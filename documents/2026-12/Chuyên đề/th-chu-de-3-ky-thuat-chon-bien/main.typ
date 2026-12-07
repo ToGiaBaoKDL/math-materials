@@ -7,7 +7,7 @@
 #show: lesson.with(
   [CHỦ ĐỀ 3: KỸ THUẬT CHỌN BIẾN THIẾT LẬP HÀM],
   variant: variant,
-  branding: course-branding + (header-align: right, accent: palette.heading, solid-logo: true, match-footer-diagonal: true),
+  branding: course-branding + (header-align: right, accent: palette.heading, solid-logo: true),
   heading-content: lesson-heading(
     text(font: fonts.lesson-title-long, top-edge: "bounds", bottom-edge: "bounds")[TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ],
     "BUỔI 3: KỸ THUẬT CHỌN BIẾN THIẾT LẬP HÀM",
