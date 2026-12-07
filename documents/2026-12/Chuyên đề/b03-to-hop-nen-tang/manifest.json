@@ -510,25 +510,25 @@
     "de": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b03-to-hop-nen-tang/B03 - TỔ HỢP NỀN TẢNG - ĐỀ.pdf",
       "pages": 5,
-      "bytes": 146314,
-      "sha256": "0fbb286e22fc7d6c3de1c83095f93599f1f3e886199632a2616326c6a9f1896d"
+      "bytes": 150147,
+      "sha256": "42c7f6a91da9f5f17b3b2eec4568ab54a8a14123da66b4ff87e56dd7972d33ec"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b03-to-hop-nen-tang/B03 - TỔ HỢP NỀN TẢNG - ĐỀ CÁCH.pdf",
       "pages": 13,
-      "bytes": 178223,
-      "sha256": "a3fc304412ac2398ba65108bb2f79abadcf8ca71839b4692aaa762c3750bd065"
+      "bytes": 182082,
+      "sha256": "6b91672aeb332afc34087e188eb7ff6aa12f723cbf0acaa22e20af49d758b784"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b03-to-hop-nen-tang/B03 - TỔ HỢP NỀN TẢNG (ĐA).pdf",
       "pages": 12,
-      "bytes": 294592,
-      "sha256": "6f2a659c4593f340e1a03fb339c08bc928b967fa79597e0866c2d07f3f9e8702"
+      "bytes": 298420,
+      "sha256": "464c2e1b02a8546690b7e0a5a4400633732c2199bbd724eeaf596ca43e5c367f"
     }
   },
   "qa": {
     "compile": "passed",
-    "review_status": "reviewed",
+    "review_status": "pending",
     "checks": [
       "429 công thức đối chiếu với preview WMF; checksum nguồn khớp.",
       "Đủ số câu 1–13 và 1–14 trong cả ba PDF, không phát hiện chữ vượt lề; đối chiếu 2 hình với Word."

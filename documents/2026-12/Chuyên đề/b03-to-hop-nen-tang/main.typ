@@ -1,14 +1,14 @@
 #import "/templates/lesson.typ": lesson, lesson-heading, exercise
 #import "/templates/components.typ": end-mark
-#import "/templates/theme.typ": palette, lesson-style
+#import "/templates/theme.typ": palette, course-branding, fonts
 
 #let title = "BUỔI 3: TỔ HỢP NỀN TẢNG"
 #let variant = sys.inputs.at("variant", default: "de")
 #show: lesson.with(
   title, variant: variant,
-  branding: lesson-style.branding + (accent: palette.heading, solid-logo: true, header-align: right),
+  branding: course-branding + (accent: palette.heading, solid-logo: true, header-align: right),
   heading-content: lesson-heading(
-    [CHUYÊN ĐỀ XÁC SUẤT CHUYÊN SÂU], title, title-size: 29pt, title-tracking: 0.2pt,
+    text(font: fonts.lesson-title-long)[CHUYÊN ĐỀ XÁC SUẤT CHUYÊN SÂU], title, title-size: 29pt, title-tracking: 0.2pt,
     author-color: palette.heading,
   ),
 )

@@ -166,6 +166,11 @@
   ),
 )
 
+#let course-branding = lesson-style.branding + (
+  footer: [KHOÁ HỌC CHUYÊN SÂU TOÁN THỰC TẾ & XÁC SUẤT IB ZOLA: 0833.281.128],
+  footer-rule: false,
+)
+
 #let exam-style = (
   margin: (x: 12mm, top: 18mm, bottom: 16mm),
   body-size: 13pt,

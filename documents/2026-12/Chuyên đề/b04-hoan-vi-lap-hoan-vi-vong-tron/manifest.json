@@ -403,25 +403,25 @@
     "de": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b04-hoan-vi-lap-hoan-vi-vong-tron/B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN - ĐỀ.pdf",
       "pages": 3,
-      "bytes": 98472,
-      "sha256": "9f26061ad1b86dcd145275c04f30cfb2bfed11657311e61d6a2a8e303bb26646"
+      "bytes": 102282,
+      "sha256": "14ac79817465421aec548a547f8099f87cc8dd4af40850690f5657a033da1574"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b04-hoan-vi-lap-hoan-vi-vong-tron/B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN - ĐỀ CÁCH.pdf",
       "pages": 7,
-      "bytes": 116727,
-      "sha256": "30028a3302ef189b9d6f2c0104d2c3304e70d34be1f447d3717a62e7b5c883f7"
+      "bytes": 120534,
+      "sha256": "b89ea72dac9260fdca03f300e78eb2ab3388ca68a4fd06102fc8cb8fa59b9e6b"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b04-hoan-vi-lap-hoan-vi-vong-tron/B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN (ĐA).pdf",
       "pages": 15,
-      "bytes": 270004,
-      "sha256": "e2fae135df39edbcada966ffe790caca0f42402b652cd4c581917e6e2229e9ae"
+      "bytes": 273826,
+      "sha256": "daeeb6216052e5e4c395199157b64af26d9acbc63635991a82782767b77324a1"
     }
   },
   "qa": {
     "compile": "passed",
-    "review_status": "reviewed",
+    "review_status": "pending",
     "checks": [
       "Cả ba PDF đủ thứ tự 6 câu trên lớp và 14 câu về nhà.",
       "Đã kiểm tra thứ tự 20 câu và giãn dòng trong lời giải Câu 5 trên PDF đã dàn lại.",

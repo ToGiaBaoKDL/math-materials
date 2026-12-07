@@ -488,20 +488,20 @@
     "de": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ - ĐỀ.pdf",
       "pages": 12,
-      "bytes": 3315593,
-      "sha256": "79a6020827303eb999185ebee0b52aaa21603e075231ae457f48f78e3a37cde0"
+      "bytes": 3319469,
+      "sha256": "867d5606e7f6d48f3c9cc6a79f7c5e26857671448f0a782142d9fb5ed1c678f0"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ - ĐỀ CÁCH.pdf",
       "pages": 23,
-      "bytes": 3362749,
-      "sha256": "fb148c521039596ae5577b1471b2007b21a0908569c760a3b781b7484b723e76"
+      "bytes": 3366664,
+      "sha256": "7a2e9465589b0f104df7287f2c883d0f12ceddbe481b49afdf125153ab031fe6"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-3-ky-thuat-chon-bien/TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ - ĐÁP ÁN.pdf",
       "pages": 39,
-      "bytes": 3798214,
-      "sha256": "76627f52fc8904805a3b0a21289433e2e0ebf7deea50f043843dce84fbdd021d"
+      "bytes": 3802261,
+      "sha256": "c61530f960144274cb01102802dd93896ae77badc71e9634aeaf83d71ce97a6b"
     }
   },
   "qa": {
