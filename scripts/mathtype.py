@@ -252,6 +252,8 @@ def render(n):
             return "integral_(" + cs[1] + ")^(" + cs[2] + ") " + cs[0]
         if s == 21 and v == 48 and len(cs) == 4 and cs[3] == "|":
             return cs[0] + " bar.v_(" + cs[1] + ")^(" + cs[2] + ")"
+        if s == 21 and v == 48 and len(cs) == 4 and not cs[0] and cs[3] == "A":
+            return "A_(" + cs[1] + ")^(" + cs[2] + ")"
         if s == 13:
             return "overline(" + cs[0] + ")"
         if s == 10:

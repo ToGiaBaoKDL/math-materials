@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "id": "b04-hoan-vi-lap-hoan-vi-vong-tron",
+  "kind": "tinh-hoa",
+  "received_date": "2026-12-06",
+  "status": "implemented",
+  "metadata": {
+    "title": "BUỔI 4: HOÁN VỊ LẶP – HOÁN VỊ VÒNG TRÒN",
+    "lesson": 4,
+    "topic": "TỔ HỢP – XÁC SUẤT",
+    "branch": "Xác suất"
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Chuyên đề/b04-hoan-vi-lap-hoan-vi-vong-tron/source.docx",
+      "original_name": "B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN (ĐA).docx",
+      "bytes": 429526,
+      "sha256": "e0a17304f6082a21aa0883ba9fbc91cab08eb82d3c190b99dc084a3d8415eb60"
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true,
+    "questions": 20,
+    "worked_examples": 6,
+    "practice_questions": 14
+  },
+  "variants": {
+    "de": {
+      "filename": "B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN - ĐỀ.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN - ĐỀ CÁCH.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    },
+    "dap-an": {
+      "filename": "B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN (ĐA).pdf",
+      "inputs": {
+        "variant": "dap-an"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Chuyên đề",
+    "filenames": {
+      "de": "B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN - ĐỀ.pdf",
+      "de-cach": "B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN - ĐỀ CÁCH.pdf",
+      "dap-an": "B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN (ĐA).pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "ly-thuyet-1",
+      "role": "source",
+      "source": {
+        "body_block": 1,
+        "end_block_exclusive": 4
+      }
+    },
+    {
+      "id": "bai-1",
+      "role": "question",
+      "source": {
+        "body_block": 4,
+        "end_block_exclusive": 5
+      }
+    },
+    {
+      "id": "bai-1-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 5,
+        "end_block_exclusive": 7
+      }
+    },
+    {
+      "id": "bai-2",
+      "role": "question",
+      "source": {
+        "body_block": 7,
+        "end_block_exclusive": 10
+      }
+    },
+    {
+      "id": "bai-2-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 10,
+        "end_block_exclusive": 19
+      }
+    },
+    {
+      "id": "ly-thuyet-20",
+      "role": "source",
+      "source": {
+        "body_block": 20,
+        "end_block_exclusive": 22
+      }
+    },
+    {
+      "id": "bai-3",
+      "role": "question",
+      "source": {
+        "body_block": 22,
+        "end_block_exclusive": 24
+      }
+    },
+    {
+      "id": "bai-3-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 24,
+        "end_block_exclusive": 31
+      }
+    },
+    {
+      "id": "bai-4",
+      "role": "question",
+      "source": {
+        "body_block": 31,
+        "end_block_exclusive": 32
+      }
+    },
+    {
+      "id": "bai-4-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 32,
+        "end_block_exclusive": 46
+      }
+    },
+    {
+      "id": "bai-5",
+      "role": "question",
+      "source": {
+        "body_block": 46,
+        "end_block_exclusive": 47
+      }
+    },
+    {
+      "id": "bai-5-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 47,
+        "end_block_exclusive": 79
+      }
+    },
+    {
+      "id": "bai-6",
+      "role": "question",
+      "source": {
+        "body_block": 79,
+        "end_block_exclusive": 80
+      }
+    },
+    {
+      "id": "bai-6-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 80,
+        "end_block_exclusive": 101
+      }
+    },
+    {
+      "id": "bai-tap-ve-nha",
+      "role": "source",
+      "source": {
+        "body_block": 103,
+        "end_block_exclusive": 104
+      }
+    },
+    {
+      "id": "ve-nha-1",
+      "role": "question",
+      "source": {
+        "body_block": 104,
+        "end_block_exclusive": 105
+      }
+    },
+    {
+      "id": "ve-nha-1-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 105,
+        "end_block_exclusive": 107
+      }
+    },
+    {
+      "id": "ve-nha-2",
+      "role": "question",
+      "source": {
+        "body_block": 107,
+        "end_block_exclusive": 108
+      }
+    },
+    {
+      "id": "ve-nha-2-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 108,
+        "end_block_exclusive": 110
+      }
+    },
+    {
+      "id": "ve-nha-3",
+      "role": "question",
+      "source": {
+        "body_block": 110,
+        "end_block_exclusive": 111
+      }
+    },
+    {
+      "id": "ve-nha-3-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 111,
+        "end_block_exclusive": 116
+      }
+    },
+    {
+      "id": "ve-nha-4",
+      "role": "question",
+      "source": {
+        "body_block": 116,
+        "end_block_exclusive": 118
+      }
+    },
+    {
+      "id": "ve-nha-4-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 118,
+        "end_block_exclusive": 123
+      }
+    },
+    {
+      "id": "ve-nha-5",
+      "role": "question",
+      "source": {
+        "body_block": 123,
+        "end_block_exclusive": 125
+      }
+    },
+    {
+      "id": "ve-nha-5-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 125,
+        "end_block_exclusive": 133
+      }
+    },
+    {
+      "id": "ve-nha-6",
+      "role": "question",
+      "source": {
+        "body_block": 133,
+        "end_block_exclusive": 135
+      }
+    },
+    {
+      "id": "ve-nha-6-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 135,
+        "end_block_exclusive": 147
+      }
+    },
+    {
+      "id": "ve-nha-7",
+      "role": "question",
+      "source": {
+        "body_block": 147,
+        "end_block_exclusive": 148
+      }
+    },
+    {
+      "id": "ve-nha-7-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 148,
+        "end_block_exclusive": 165
+      }
+    },
+    {
+      "id": "ve-nha-8",
+      "role": "question",
+      "source": {
+        "body_block": 165,
+        "end_block_exclusive": 166
+      }
+    },
+    {
+      "id": "ve-nha-8-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 166,
+        "end_block_exclusive": 170
+      }
+    },
+    {
+      "id": "ve-nha-9",
+      "role": "question",
+      "source": {
+        "body_block": 170,
+        "end_block_exclusive": 171
+      }
+    },
+    {
+      "id": "ve-nha-9-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 171,
+        "end_block_exclusive": 187
+      }
+    },
+    {
+      "id": "ve-nha-10",
+      "role": "question",
+      "source": {
+        "body_block": 187,
+        "end_block_exclusive": 190
+      }
+    },
+    {
+      "id": "ve-nha-10-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 190,
+        "end_block_exclusive": 224
+      }
+    },
+    {
+      "id": "ve-nha-11",
+      "role": "question",
+      "source": {
+        "body_block": 224,
+        "end_block_exclusive": 225
+      }
+    },
+    {
+      "id": "ve-nha-11-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 225,
+        "end_block_exclusive": 237
+      }
+    },
+    {
+      "id": "ve-nha-12",
+      "role": "question",
+      "source": {
+        "body_block": 237,
+        "end_block_exclusive": 238
+      }
+    },
+    {
+      "id": "ve-nha-12-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 238,
+        "end_block_exclusive": 249
+      }
+    },
+    {
+      "id": "ve-nha-13",
+      "role": "question",
+      "source": {
+        "body_block": 249,
+        "end_block_exclusive": 250
+      }
+    },
+    {
+      "id": "ve-nha-13-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 250,
+        "end_block_exclusive": 269
+      }
+    },
+    {
+      "id": "ve-nha-14",
+      "role": "question",
+      "source": {
+        "body_block": 269,
+        "end_block_exclusive": 272
+      }
+    },
+    {
+      "id": "ve-nha-14-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 272,
+        "end_block_exclusive": 290
+      }
+    }
+  ],
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/b04-hoan-vi-lap-hoan-vi-vong-tron/B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN - ĐỀ.pdf",
+      "pages": 3,
+      "bytes": 98472,
+      "sha256": "9f26061ad1b86dcd145275c04f30cfb2bfed11657311e61d6a2a8e303bb26646"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/b04-hoan-vi-lap-hoan-vi-vong-tron/B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN - ĐỀ CÁCH.pdf",
+      "pages": 7,
+      "bytes": 116727,
+      "sha256": "30028a3302ef189b9d6f2c0104d2c3304e70d34be1f447d3717a62e7b5c883f7"
+    },
+    "dap-an": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/b04-hoan-vi-lap-hoan-vi-vong-tron/B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN (ĐA).pdf",
+      "pages": 15,
+      "bytes": 270004,
+      "sha256": "e2fae135df39edbcada966ffe790caca0f42402b652cd4c581917e6e2229e9ae"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "reviewed",
+    "checks": [
+      "Cả ba PDF đủ thứ tự 6 câu trên lớp và 14 câu về nhà.",
+      "Đã kiểm tra thứ tự 20 câu và giãn dòng trong lời giải Câu 5 trên PDF đã dàn lại.",
+      "Bản đáp án đủ 20 câu, kết quả Câu 14b và chữ HẾT cùng nằm ở trang 15."
+    ]
+  },
+  "provenance": {
+    "mathtype_preview_pairs": 271,
+    "corrections": [
+      "Lý thuyết II: bỏ dấu giai thừa thừa trong mẫu số.",
+      "Câu 4: chọn hai vị trí cho hai chữ số 3 bằng tổ hợp.",
+      "Câu 6: sửa chỉ số ba vị trí cuối và phép trừ thành 9000 − 9 − 315 = 8676.",
+      "Bài tập về nhà 10b: trình bày đủ chín ô theo số chữ số.",
+      "Bài tập về nhà 12: bổ sung bước đếm khi chữ số 0 đứng đầu."
+    ]
+  }
+}
