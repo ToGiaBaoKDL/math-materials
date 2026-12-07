@@ -510,20 +510,20 @@
     "de": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b03-to-hop-nen-tang/B03 - TỔ HỢP NỀN TẢNG - ĐỀ.pdf",
       "pages": 5,
-      "bytes": 150147,
-      "sha256": "42c7f6a91da9f5f17b3b2eec4568ab54a8a14123da66b4ff87e56dd7972d33ec"
+      "bytes": 150890,
+      "sha256": "aed4415afed143b603831d18c999b4c7358dda17819064de8aaaa865df828754"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b03-to-hop-nen-tang/B03 - TỔ HỢP NỀN TẢNG - ĐỀ CÁCH.pdf",
       "pages": 13,
-      "bytes": 182082,
-      "sha256": "6b91672aeb332afc34087e188eb7ff6aa12f723cbf0acaa22e20af49d758b784"
+      "bytes": 182732,
+      "sha256": "b386c74b0e15e6ebf59cc01e60b0160d641774086765cd2bf29e813722b3a22e"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b03-to-hop-nen-tang/B03 - TỔ HỢP NỀN TẢNG (ĐA).pdf",
       "pages": 12,
-      "bytes": 298420,
-      "sha256": "464c2e1b02a8546690b7e0a5a4400633732c2199bbd724eeaf596ca43e5c367f"
+      "bytes": 299078,
+      "sha256": "3c027912f0f0e0e9100cd3ca7c215db7c5501f311988be7b743bb0b7eddee7d5"
     }
   },
   "qa": {

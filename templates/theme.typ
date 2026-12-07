@@ -168,8 +168,6 @@
 
 #let course-branding = lesson-style.branding + (
   match-footer-diagonal: true,
-  footer: [KHOÁ HỌC CHUYÊN SÂU TOÁN THỰC TẾ & XÁC SUẤT IB ZOLA: 0833.281.128],
-  footer-rule: false,
 )
 
 #let exam-style = (
