@@ -98,11 +98,11 @@ Trong không gian với hệ tọa độ $O x y z$, cho hai điểm $A lr(( 1 ";
 
   q(1, [
 Cho hàm số $y = f lr(( x )) = frac(- x ^(2) + 2 x - 1, x + 2) lr(( C ))$.
-], statements: ([Hàm số đồng biến trên khoảng $lr(( - 5 ";" 1 ))$.], [Đồ thị hàm số có điểm cực tiểu là $lr(( - 5 ";" 12 ))$.], [Đồ thị hàm số có 1 đường tiệm cận xiên có dạng $y = a x + b$ trong đó $a > b .$], [Gọi $M$ là điểm bất kì thuộc đồ thị $lr(( C ))$. Tích khoảng cách từ điểm $M$ đến hai tiệm cận của đồ thị $lr(( C ))$ bằng $frac(9 sqrt(2), 2) .$]), writing-lines: 7)
+], statements: ([Hàm số đồng biến trên khoảng $lr(( - 5 ";" 1 ))$.], [Đồ thị hàm số có điểm cực tiểu là $lr(( - 5 ";" 12 ))$.], [Đồ thị hàm số có 1 đường tiệm cận xiên có dạng $y = a x + b$ trong đó $a > b .$], [Gọi $M$ là điểm bất kì thuộc đồ thị $lr(( C ))$. Tích khoảng cách từ điểm $M$ đến hai tiệm cận của đồ thị $lr(( C ))$ bằng $frac(9 sqrt(2), 2) .$]), writing-lines: 13)
 
   q(2, [
 Tại một cơ sở sản xuất nước tinh khiết, nhân viên phụ trách sản xuất cho biết, nếu mỗi ngày cơ sở này sản xuất $x lr(( m ^(3) ))$ nước tinh khiết thì phải chi phí các khoản sau: 5 triệu đồng chi phí cố định; $"0,15"$ triệu đồng cho mỗi mét khối sản phẩm; $"0,0005" x ^(2)$ chi phí bảo dưỡng máy móc. Biết công suất tối đa mỗi ngày của cơ sở này là $200 m ^(3)$. Gọi $C lr(( x ))$ là chi phí sản suất $x lr(( m ^(3) ))$ sản phẩm mỗi ngày và $overline(C) lr(( x ))$ là chi phí trung bình mỗi mét khối sản phẩm. Khi đó:
-], statements: ([$C lr(( x )) = "0,0005" x ^(2) + "0,15" x + 5$.], [Chi phí sản suất $100 m ^(3)$ nước tinh khiết là 20 triệu đồng.], [$overline(C) lr(( x )) = "0,0005" x + "0,15" + frac(5, x)$.], [Chi phí trung bình giảm xuống khi sản lượng nước tính khiết trong ngày không vượt quá 100 $"m" ^(3)$.]), writing-lines: 12)
+], statements: ([$C lr(( x )) = "0,0005" x ^(2) + "0,15" x + 5$.], [Chi phí sản suất $100 m ^(3)$ nước tinh khiết là 20 triệu đồng.], [$overline(C) lr(( x )) = "0,0005" x + "0,15" + frac(5, x)$.], [Chi phí trung bình giảm xuống khi sản lượng nước tính khiết trong ngày không vượt quá 100 $"m" ^(3)$.]), writing-lines: 22)
 
   q(3, [
 Trong một căn phòng dạng hình hộp chữ nhật với chiều dài $10$ $m$ và cao $4 m$, giả sử người ta muốn treo 3 cái đèn chao $A "," B "," C$ thẳng hàng tại 3 điểm treo $M "," N "," P$ trên thanh đỡ $d$ song song và cách bức tường phía sau 2 $m$ (bức tường có 2 cửa đi trong hình). Chọn hệ trục tọa độ như hình vẽ sau (đơn vị: mét). Biết độ dài dây điện treo của đèn chao $A "," C$ lần lượt là $M A = "0,7" m$ và $P C = "0,5" m$. Khoảng cách giữa các điểm treo là: $M N = "1,5" m$; $N P = 1 m$ và điểm treo $M$ cách tường có cửa sổ $lr(( O x z ))$ 4 $m$.
@@ -128,7 +128,7 @@ Một công ty du lịch tổ chức tua du lịch với giá mỗi tua là 5 tr
 
   q(2, [
 Có ba lực cùng tác động vào một vật. Hai trong ba lực này hợp với nhau một góc $100 ^(∘)$ và có độ lớn lần lượt là $25$ N và $12$ N. Lực thứ ba vuông góc với mặt phẳng tạo bởi hai lực đã cho và có độ lớn $4$ N. Tính độ lớn của hợp lực của ba lực trên (làm tròn đến hàng phần chục).
-], writing-lines: 4)
+], writing-lines: 6)
 
   q(3, [
 Một công ty xây dựng muốn làm một đường ống dẫn từ một điểm A trên bờ đến một điểm B trên một hòn đảo (như hình vẽ).
@@ -136,7 +136,7 @@ Một công ty xây dựng muốn làm một đường ống dẫn từ một đ
 #align(center, image("figures/duong-ong.svg", width: if variant == "de-cach" { 72mm } else { 77mm }))
 
 Hòn đảo cách bờ biển 6km. Giá để xây đường ống trên bờ là 50.000USD mỗi km, và 130.000USD mỗi km để xây dưới nước. B’ là điểm trên bờ biển sao cho BB’ vuông góc với bờ biển. Khoảng cách từ A đến B’ là 9km. Vị trí C trên đoạn AB’ sao cho khi nối ống theo ACB thì số tiền ít nhất. Khi đó C cách A một đoạn bằng bao nhiêu?
-], writing-lines: 9)
+], writing-lines: 12)
 
   q(4, [
 Một doanh nghiệp vận tải muốn đóng các thùng gỗ để chứa hàng hóa trong quá trình vận chuyển. Mỗi thùng được thiết kế theo dạng hình hộp chữ nhật không có nắp đậy có thể tích $1 lr(( m ^(3) ))$. Để đảm bảo phù hợp với thiết bị xếp dỡ, thùng được thiết kế sao cho chiều dài của đáy gấp $"1,5"$ lần chiều rộng. Biết chi phí vật liệu làm mặt đáy là $240 000$ đồng/m², chi phí vật liệu làm mặt bên là $180 000$ đồng/m² (bỏ qua các chi phí khác như công lắp ráp, vận chuyển, hao hụt vật liệu, …). Hỏi với $200$ triệu đồng, doanh nghiệp có thể sản xuất tối đa bao nhiêu thùng gỗ?
@@ -148,7 +148,7 @@ Một doanh nghiệp vận tải muốn đóng các thùng gỗ để chứa hà
 Trong không gian với hệ toạ độ $O x y z$, cho hình hộp $A B C D . A' B' C' D'$ có $A lr(( 0 ";" 0 ";" 0 ))$, $B lr(( 3 ";" 0 ";" 0 ))$, $D lr(( 0 ";" 3 ";" 0 ))$, $D' lr(( 0 ";" 3 ";" - 3 ))$. Toạ độ trọng tâm tam giác $A' B' C$ là điểm $G lr(( a ";" b ";" c ))$. Tính tổng $a - b + c$.
 
 
-], figure: image("figures/hinh-hop.svg", width: if variant == "de-cach" { 40mm } else { 49mm }), writing-lines: 5)
+], figure: image("figures/hinh-hop.svg", width: if variant == "de-cach" { 40mm } else { 49mm }), writing-lines: 8)
 
   q(6, [
 Một chiếc đèn trang trí (gồm các bóng đèn gắn vào một giá hình tròn) như hình bên dưới. Đèn được treo song song với mặt phẳng nằm ngang bởi ba sợi dây không dãn xuất phát từ điểm $O$ trên trần nhà và lần lượt buộc vào ba điểm $A "," B "," C$ trên giá sao cho tam giác $A B C$ đều. Độ dài của ba đoạn dây $O A "," O B "," O C$ đều bằng $L$, trọng lượng của chiếc đèn là $27 N$, bán kính của giá hình tròn là $"0,5" m$.
