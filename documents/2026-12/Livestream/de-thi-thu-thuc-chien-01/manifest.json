@@ -226,14 +226,14 @@
     "de": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-01/ĐỀ THI THỬ THỰC CHIẾN 01 - ĐỀ.pdf",
       "pages": 5,
-      "bytes": 3051160,
-      "sha256": "860fc85c81acc9779f2f1d39346e39bc7465a6e1e183e7a2b28bb661ee1ba7a9"
+      "bytes": 3059821,
+      "sha256": "621513719df67dc3128e45a25f08bf3af7aa210acf4ce80ba1cb81cfaa0ce426"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-01/ĐỀ THI THỬ THỰC CHIẾN 01 - ĐỀ CÁCH.pdf",
       "pages": 10,
-      "bytes": 3077958,
-      "sha256": "7b702a557c2d3fdb5a263a1f4a46e4f4bbf41bfb2cddb46045009817e16a3239"
+      "bytes": 3086607,
+      "sha256": "6aa046067e0eb95755ac68983c5a46f1f463f36ab09e1803c89885674cae107b"
     }
   },
   "qa": {

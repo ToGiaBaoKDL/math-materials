@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 223 160">
+<defs><marker id="tip" viewBox="0 0 8 6" refX="7" refY="3" markerWidth="7" markerHeight="6" orient="auto"><path d="M0 0 8 3 0 6z" fill="#28232a"/></marker><marker id="accent-tip" viewBox="0 0 5 5" refX="4" refY="2.5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0 5 2.5 0 5z" fill="#28232a"/></marker></defs>
+<polyline points="88,101 88,145" fill="none" stroke="#28232a" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="88,101 40,101" fill="none" stroke="#28232a" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="88,101 140,74" fill="none" stroke="#28232a" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="88,101 14,142" fill="none" stroke="#28232a" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="88,101 207,101" fill="none" stroke="#28232a" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="88,101 88,10" fill="none" stroke="#28232a" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="88,101 73,109" fill="none" stroke="#28232a" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="88,101 109,101" fill="none" stroke="#28232a" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="88,101 88,83" fill="none" stroke="#28232a" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="11" y="155" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">x</text>
+<text x="210" y="116" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">y</text>
+<text x="78" y="14" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">z</text>
+<text x="94" y="115" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">O</text>
+<text x="70" y="130" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">i</text>
+<polyline points="67,118 74,118" fill="none" stroke="#28232a" stroke-width="0.9" stroke-linejoin="round" marker-end="url(#accent-tip)"/>
+<text x="108" y="120" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">j</text>
+<polyline points="105,108 112,108" fill="none" stroke="#28232a" stroke-width="0.9" stroke-linejoin="round" marker-end="url(#accent-tip)"/>
+<text x="76" y="88" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">k</text>
+<polyline points="73,76 80,76" fill="none" stroke="#28232a" stroke-width="0.9" stroke-linejoin="round" marker-end="url(#accent-tip)"/>
+</svg>

@@ -6,19 +6,19 @@
 
 #let title = "ĐỀ THI THỬ THỰC CHIẾN - ĐỀ 01"
 #let variant = sys.inputs.at("variant", default: "de")
-#let heading-size = 26pt
 #let heading = table(
   columns: (1fr,), align: center + horizon, stroke: 0.7pt + black,
   inset: (x: 3mm, y: 1.25mm),
-  table.cell(fill: palette.primary, text(font: fonts.lesson-title-long, size: heading-size, top-edge: "bounds", bottom-edge: "bounds", weight: "bold", fill: white)[SERIE ÔN THI HK1 TOÁN 12 | THẦY DXT]),
-  [
-    #text(font: fonts.lesson-title, size: heading-size, top-edge: "bounds", bottom-edge: "bounds", weight: "bold", fill: black, title)
-    #v(1mm)
-    #text(font: "Liberation Serif", size: 12pt, fill: black)[Biên soạn và Giảng dạy: Thầy Đỗ Xuân Thắng DXT]
+  table.cell(fill: palette.primary, text(font: fonts.course, size: 18pt, top-edge: "bounds", bottom-edge: "bounds", weight: "bold", fill: white)[SERIE ÔN THI HK1 TOÁN 12 | THẦY DXT]),
+  table.cell(inset: (x: 3mm, top: 1.25mm, bottom: 3.5mm))[
+    #grid(columns: (1fr,), align: center, row-gutter: 2mm,
+      text(font: fonts.lesson-title, size: 31pt, top-edge: "bounds", bottom-edge: "bounds", weight: "bold", fill: black, title),
+      text(font: "Liberation Serif", size: 12pt, top-edge: "bounds", bottom-edge: "bounds", fill: black)[Biên soạn và Giảng dạy: Thầy Đỗ Xuân Thắng DXT],
+    )
   ],
 )
 #show: lesson.with(title, variant: variant, heading-content: heading,
-  margin: if variant == "de-cach" { (x: 12mm, top: 19mm, bottom: 17mm) } else { lesson-style.margin },
+  margin: if variant == "de-cach" { (x: 12mm, top: 19mm, bottom: 17mm) } else { lesson-style.margin + (top: 22mm) },
   branding: lesson-style.branding + (
     header: [THẦY ĐỖ XUÂN THẮNG DXT - CHUYÊN LUYỆN THI 8+ 9+ MÔN TOÁN TỐT NGHIỆP THPT, HSA, TSA],
     header-align: right, accent: palette.heading, solid-logo: true,

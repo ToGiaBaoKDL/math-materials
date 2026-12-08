@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 183">
+<defs><marker id="tip" viewBox="0 0 8 6" refX="7" refY="3" markerWidth="7" markerHeight="6" orient="auto"><path d="M0 0 8 3 0 6z" fill="#28232a"/></marker></defs>
+<polygon points="23,61 81,17 163,17 105,61" fill="#ffedf0"/>
+<polygon points="23,61 105,61 105,149 23,149" fill="#fff2f4"/>
+<polygon points="105,61 163,17 163,105 105,149" fill="#ffdae1"/>
+<polyline points="23,61 81,17 163,17 105,61 23,61 23,149 105,149 105,61" fill="none" stroke="#b00012" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="163,17 163,105 105,149" fill="none" stroke="#b00012" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="23,61 163,17" fill="none" stroke="#b00012" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="81,105 23,149" fill="none" stroke="#b00012" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="81,105 81,17" fill="none" stroke="#b00012" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="81,105 163,105" fill="none" stroke="#b00012" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="23,61 163,105" fill="none" stroke="#b00012" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="23" cy="61" r="1.55" fill="#b00012"/>
+<text x="15" y="63" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">A</text>
+<circle cx="81" cy="17" r="1.55" fill="#b00012"/>
+<text x="81" y="13" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">B</text>
+<circle cx="163" cy="17" r="1.55" fill="#b00012"/>
+<text x="172" y="16" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">C</text>
+<circle cx="105" cy="61" r="1.55" fill="#b00012"/>
+<text x="113" y="71" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">D</text>
+<circle cx="23" cy="149" r="1.55" fill="#b00012"/>
+<text x="15" y="161" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">A′</text>
+<circle cx="81" cy="105" r="1.55" fill="#b00012"/>
+<text x="71" y="102" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">B′</text>
+<circle cx="163" cy="105" r="1.55" fill="#b00012"/>
+<text x="174" y="109" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">C′</text>
+<circle cx="105" cy="149" r="1.55" fill="#b00012"/>
+<text x="107" y="162" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">D′</text>
+</svg>

@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "id": "de-thi-thu-thuc-chien-02",
+  "kind": "livestream",
+  "received_date": "2026-12-09",
+  "status": "implemented",
+  "metadata": {
+    "title": "ĐỀ THI THỬ THỰC CHIẾN - ĐỀ 02",
+    "subject": "Toán 12",
+    "exam_code": "02",
+    "duration_minutes": 90
+  },
+  "scope": {
+    "has_questions": true,
+    "has_solutions": false,
+    "questions": 22
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Livestream/de-thi-thu-thuc-chien-02/source.docx",
+      "original_name": "ĐỀ 02 - ĐỀ THI THỬ HỌC KỲ 1 TOÁN 12.docx",
+      "bytes": 504143,
+      "sha256": "f34f93cabd8cb8b96d261fa4f61977744893f9c7a2c795316d7bdd1b3aa2b0e1"
+    }
+  ],
+  "content_mapping": [
+    {
+      "id": "I-1",
+      "role": "question",
+      "source": {
+        "body_block": 5,
+        "end_block_exclusive": 8
+      }
+    },
+    {
+      "id": "I-2",
+      "role": "question",
+      "source": {
+        "body_block": 8,
+        "end_block_exclusive": 10
+      }
+    },
+    {
+      "id": "I-3",
+      "role": "question",
+      "source": {
+        "body_block": 10,
+        "end_block_exclusive": 13
+      }
+    },
+    {
+      "id": "I-4",
+      "role": "question",
+      "source": {
+        "body_block": 13,
+        "end_block_exclusive": 16
+      }
+    },
+    {
+      "id": "I-5",
+      "role": "question",
+      "source": {
+        "body_block": 16,
+        "end_block_exclusive": 20
+      }
+    },
+    {
+      "id": "I-6",
+      "role": "question",
+      "source": {
+        "body_block": 20,
+        "end_block_exclusive": 23
+      }
+    },
+    {
+      "id": "I-7",
+      "role": "question",
+      "source": {
+        "body_block": 23,
+        "end_block_exclusive": 26
+      }
+    },
+    {
+      "id": "I-8",
+      "role": "question",
+      "source": {
+        "body_block": 26,
+        "end_block_exclusive": 29
+      }
+    },
+    {
+      "id": "I-9",
+      "role": "question",
+      "source": {
+        "body_block": 29,
+        "end_block_exclusive": 31
+      }
+    },
+    {
+      "id": "I-10",
+      "role": "question",
+      "source": {
+        "body_block": 31,
+        "end_block_exclusive": 34
+      }
+    },
+    {
+      "id": "I-11",
+      "role": "question",
+      "source": {
+        "body_block": 34,
+        "end_block_exclusive": 38
+      }
+    },
+    {
+      "id": "I-12",
+      "role": "question",
+      "source": {
+        "body_block": 38,
+        "end_block_exclusive": 45
+      }
+    },
+    {
+      "id": "II-1",
+      "role": "question",
+      "source": {
+        "body_block": 46,
+        "end_block_exclusive": 51
+      }
+    },
+    {
+      "id": "II-2",
+      "role": "question",
+      "source": {
+        "body_block": 51,
+        "end_block_exclusive": 59
+      }
+    },
+    {
+      "id": "II-3",
+      "role": "question",
+      "source": {
+        "body_block": 59,
+        "end_block_exclusive": 65
+      }
+    },
+    {
+      "id": "II-4",
+      "role": "question",
+      "source": {
+        "body_block": 65,
+        "end_block_exclusive": 71
+      }
+    },
+    {
+      "id": "III-1",
+      "role": "question",
+      "source": {
+        "body_block": 72,
+        "end_block_exclusive": 73
+      }
+    },
+    {
+      "id": "III-2",
+      "role": "question",
+      "source": {
+        "body_block": 73,
+        "end_block_exclusive": 75
+      }
+    },
+    {
+      "id": "III-3",
+      "role": "question",
+      "source": {
+        "body_block": 75,
+        "end_block_exclusive": 76
+      }
+    },
+    {
+      "id": "III-4",
+      "role": "question",
+      "source": {
+        "body_block": 76,
+        "end_block_exclusive": 79
+      }
+    },
+    {
+      "id": "III-5",
+      "role": "question",
+      "source": {
+        "body_block": 79,
+        "end_block_exclusive": 81
+      }
+    },
+    {
+      "id": "III-6",
+      "role": "question",
+      "source": {
+        "body_block": 81,
+        "end_block_exclusive": 83
+      }
+    }
+  ],
+  "variants": {
+    "de": {
+      "filename": "ĐỀ THI THỬ THỰC CHIẾN 02 - ĐỀ.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "ĐỀ THI THỬ THỰC CHIẾN 02 - ĐỀ CÁCH.pdf",
+      "inputs": {
+        "variant": "de-cach",
+        "min-writing-lines": "2"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Livestream",
+    "filenames": {
+      "de": "ĐỀ THI THỬ THỰC CHIẾN 02 - ĐỀ.pdf",
+      "de-cach": "ĐỀ THI THỬ THỰC CHIẾN 02 - ĐỀ CÁCH.pdf"
+    }
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-02/ĐỀ THI THỬ THỰC CHIẾN 02 - ĐỀ.pdf",
+      "pages": 5,
+      "bytes": 297815,
+      "sha256": "58fe7d6bfaff43df898015f2ab6d5019da5d2aeaf66ececb2f2b5241b90d7bdd"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-02/ĐỀ THI THỬ THỰC CHIẾN 02 - ĐỀ CÁCH.pdf",
+      "pages": 10,
+      "bytes": 323010,
+      "sha256": "c72e794cdc8a373df4e969b41f95b06aebc121480ab02010c6c345fb76518580"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "reviewed",
+    "checks": [
+      "Đã đối chiếu 12 câu nhiều lựa chọn, 4 câu đúng/sai và 6 câu trả lời ngắn với nguồn Word. Kiểm tra thứ tự số câu và số nhãn phương án, mệnh đề ở cả hai bản.",
+      "Đã kiểm tra tiêu đề, dòng tác giả, mã đề và số trang, dòng HẾT và thông tin xem lại.",
+      "Đối chiếu nhãn Lời giải và số dòng kẻ với từng nhóm câu trên từng trang của bản cách. Đã rà khoảng trắng với ngưỡng 25 mm.",
+      "Bản cách 10 trang: trang 3 có đồ thị dưới đề câu I-12 và hai dòng kẻ. Kiểm tra trang 4–7, mỗi trang đủ một câu đúng–sai, bốn ý và phần kẻ. Phần III bắt đầu ở trang 8."
+    ]
+  },
+  "provenance": {
+    "formula_review": "Đối chiếu riêng năm công thức MathType 3 của I-9 với bản xem trước WMF. Tám nhãn nhúng trong hình I-3 được dùng để dựng lại đồ thị."
+  }
+}

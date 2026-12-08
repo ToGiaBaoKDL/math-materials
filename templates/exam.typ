@@ -186,6 +186,7 @@
   question-gap: none,
   statement-gap: exam-style.statement-gap,
   answer-gap: none,
+  answer-above: 3mm,
   figure: none,
   figure-gap: 5mm,
   figure-align: top,
@@ -206,7 +207,7 @@
     }
   } else { none }
   let answers-block = if answers.len() > 0 {
-    [#v(3mm) #choices(answers, columns: columns, label-color: palette.exam-blue, row-gap: answer-gap)]
+    [#v(answer-above) #choices(answers, columns: columns, label-color: palette.exam-blue, row-gap: answer-gap)]
   } else { none }
   let question-body = [
     #if keep-body {

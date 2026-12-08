@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 140">
+  <rect x="24" y="22" width="324" height="108" fill="#fff7f8"/>
+  <rect x="24" y="22" width="84" height="108" fill="#ffeff2"/>
+  <path d="M24 22H348V130H24Z M108 22V130 M188 22V130 M268 22V130 M268 76H348"
+        fill="none" stroke="#b00012" stroke-width="2.2" stroke-linejoin="round"/>
+  <g fill="#b00012">
+    <circle cx="24" cy="22" r="2.1"/><circle cx="24" cy="130" r="2.1"/>
+    <circle cx="108" cy="22" r="2.1"/><circle cx="108" cy="130" r="2.1"/>
+    <circle cx="188" cy="22" r="2.1"/><circle cx="188" cy="130" r="2.1"/>
+    <circle cx="268" cy="22" r="2.1"/><circle cx="268" cy="76" r="2.1"/><circle cx="268" cy="130" r="2.1"/>
+    <circle cx="348" cy="22" r="2.1"/><circle cx="348" cy="76" r="2.1"/><circle cx="348" cy="130" r="2.1"/>
+  </g>
+  <g font-family="Liberation Serif, serif" font-style="italic" text-anchor="middle" font-size="13" fill="#28232a">
+    <text x="66" y="15">a</text><text x="148" y="15">x</text><text x="228" y="15">x</text><text x="308" y="15">x</text>
+    <text x="12" y="80">b</text>
+    <text x="66" y="80">Mặt đáy</text><text x="148" y="80">Mặt bên</text><text x="228" y="80">Mặt bên</text>
+    <text x="308" y="53">Mặt bên</text><text x="308" y="107">Mặt bên</text>
+  </g>
+</svg>

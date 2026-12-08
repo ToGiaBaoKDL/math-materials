@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 195 175">
+<polygon points="108,15 11,150 119,150" fill="#ffedf0"/>
+<polygon points="108,15 119,150 175,102" fill="#ffd9e0"/>
+<g fill="none" stroke="#b00012" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M108 15L11 150H119L175 102Z M108 15L119 150"/>
+  <path d="M108 15L67 102H175 M119 150L67 102L11 150L175 102" stroke-dasharray="4.5 3.5"/>
+</g>
+<circle cx="108" cy="15" r="1.55" fill="#b00012"/>
+<text x="112" y="11" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">S</text>
+<circle cx="67" cy="102" r="1.55" fill="#b00012"/>
+<text x="59" y="98" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">A</text>
+<circle cx="175" cy="102" r="1.55" fill="#b00012"/>
+<text x="184" y="106" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">B</text>
+<circle cx="119" cy="150" r="1.55" fill="#b00012"/>
+<text x="125" y="161" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">C</text>
+<circle cx="11" cy="150" r="1.55" fill="#b00012"/>
+<text x="8" y="162" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">D</text>
+<circle cx="93" cy="126" r="1.7" fill="#b00012"/>
+<text x="90" y="120" text-anchor="middle" font-family="Liberation Serif, serif" font-size="13" font-style="italic" fill="#28232a">O</text>
+<text x="71" y="169" text-anchor="middle" font-family="Liberation Serif, serif" font-size="11" font-style="italic" fill="#28232a">Hình 3</text>
+</svg>
