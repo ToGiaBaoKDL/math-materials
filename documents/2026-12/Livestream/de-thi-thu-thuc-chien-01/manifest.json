@@ -5,7 +5,7 @@
   "received_date": "2026-12-08",
   "status": "implemented",
   "metadata": {
-    "title": "ĐỀ THI THỬ THỰC CHIẾN 01",
+    "title": "ĐỀ THI THỬ THỰC CHIẾN - ĐỀ 01",
     "subject": "Toán 12",
     "exam_code": "01"
   },
@@ -226,14 +226,14 @@
     "de": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-01/ĐỀ THI THỬ THỰC CHIẾN 01 - ĐỀ.pdf",
       "pages": 5,
-      "bytes": 3000025,
-      "sha256": "70f18578eb0d11999cbbe65a4e6a42866bf3a6bd4ad028000dc581f0a04a08b7"
+      "bytes": 3051160,
+      "sha256": "860fc85c81acc9779f2f1d39346e39bc7465a6e1e183e7a2b28bb661ee1ba7a9"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-01/ĐỀ THI THỬ THỰC CHIẾN 01 - ĐỀ CÁCH.pdf",
       "pages": 10,
-      "bytes": 3024002,
-      "sha256": "655d1331c757ec80440f30238f3e7f95226202f43c863808cd5018a3ee96230c"
+      "bytes": 3077958,
+      "sha256": "7b702a557c2d3fdb5a263a1f4a46e4f4bbf41bfb2cddb46045009817e16a3239"
     }
   },
   "qa": {
@@ -241,7 +241,8 @@
     "review_status": "reviewed",
     "checks": [
       "Đã đối chiếu thứ tự 12/4/6 câu, header, footer trên mọi trang và đoạn xem lại record ở trang cuối của cả hai bản.",
-      "Đối chiếu bảng biến thiên và bốn đồ thị phần I với hình trong Word; kiểm tra lại 144 dòng viết trên bản đề cách sau khi vẽ lại."
+      "Đối chiếu bảng biến thiên và bốn đồ thị phần I với hình trong Word; kiểm tra lại 144 dòng viết trên bản đề cách sau khi vẽ lại.",
+      "Đã kiểm tra tiêu đề mới, dòng tác giả căn giữa và tiêu đề in hoa của ba phần trên cả hai PDF. Bản đề cách có đủ 22 nhãn “Lời giải” và 144 dòng kẻ; đã kiểm tra chữ “ờ” trên ảnh render."
     ],
     "writing_layout": "22 câu trên 10 trang. Mỗi câu đi cùng toàn bộ các dòng viết cách nhau 8 mm. Câu I.10 có 3 dòng trên trang 3; câu II.1 có 13 dòng trên trang 4 và câu II.2 có 22 dòng trên trang 5. Đã kiểm tra số dòng thực tế từng trang khớp với tổng của các câu trên trang đó. Trang 3 có các câu I.8–I.11 với lần lượt 3, 4, 3 và 2 dòng. Trang 8 có 6 dòng ở câu III.2 và 12 dòng ở câu III.3. Câu III.5 có 8 dòng trên trang 9."
   }

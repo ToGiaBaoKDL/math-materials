@@ -18,7 +18,7 @@
     }
   }
 
-  exam-section("I", [Câu trắc nghiệm nhiều phương án lựa chọn], instruction: [Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án])
+  exam-section("I", [CÂU TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN], instruction: [Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án])
 
   q(1, [
 Cho hàm số $f lr(( x ))$ có bảng biến thiên như sau:
@@ -94,7 +94,7 @@ Tiệm cận xiên của đồ thị hàm số $y = frac(x ^(2) - 16, x + 5)$ l�
 Trong không gian với hệ tọa độ $O x y z$, cho hai điểm $A lr(( 1 ";" 1 ";" 0 ))$ ; $B lr(( 2 ";" - 1 ";" 3 ))$. Tìm tọa độ điểm $C$ trên trục $O y$ để tam giác $A B C$ vuông tại $A .$
 ], answers: ([$lr(( 0 ";" 0 ";" frac(1, 2) ))$.], [$lr(( 0 ";" 2 ";" 0 ))$.], [$lr(( frac(1, 2) ";" 0 ";" 0 ))$.], [$lr(( 0 ";" frac(1, 2) ";" 0 ))$.]), writing-lines: 3)
 
-  exam-section("II", [Câu trắc nghiệm đúng sai], instruction: [Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng (Đ) hoặc sai (S).])
+  exam-section("II", [CÂU TRẮC NGHIỆM ĐÚNG – SAI], instruction: [Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng (Đ) hoặc sai (S).])
 
   q(1, [
 Cho hàm số $y = f lr(( x )) = frac(- x ^(2) + 2 x - 1, x + 2) lr(( C ))$.
@@ -120,7 +120,7 @@ Thống kê tổng số giờ nắng trong tháng 6 tại một trạm quan tr�
 ))
 ], statements: ([Giá trị đại diện của nhóm $lr([ 110 ";" 120 ))$ là 115.], [Số trung bình của mẫu số liệu ghép nhóm là 120.], [Độ lệch chuẩn của mẫu số liệu ghép nhóm là $"14,31"$.], [Tứ phân vị thứ ba của mẫu số liệu ghép nhóm là $131$. (Kết quả các phép tính làm tròn đến hàng phần trăm.)]), writing-lines: 10)
 
-  exam-section("III", [Câu trắc nghiệm trả lời ngắn], instruction: [Thí sinh trả lời từ câu 1 đến câu 6.])
+  exam-section("III", [CÂU TRẮC NGHIỆM TRẢ LỜI NGẮN], instruction: [Thí sinh trả lời từ câu 1 đến câu 6.])
 
   q(1, [
 Một công ty du lịch tổ chức tua du lịch với giá mỗi tua là 5 triệu đồng một khách cho 30 khách. Từ khách thứ 31, cứ thêm một khách, giá của tua lại được giảm $a$ nghìn ($a$ là số nguyên dương). Số khách thêm của tua không quá 15 người. Biết rằng nếu nhận thêm từ 1 đến 8 khách thì doanh thu tăng dần theo số khách nhận thêm. Tìm giá trị lớn nhất của $a$.

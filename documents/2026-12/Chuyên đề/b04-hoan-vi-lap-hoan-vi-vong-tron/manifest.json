@@ -403,20 +403,20 @@
     "de": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b04-hoan-vi-lap-hoan-vi-vong-tron/B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN - ĐỀ.pdf",
       "pages": 3,
-      "bytes": 103057,
-      "sha256": "5b2fcdee39dccc9c49e3004caef591188815ee5584348146c638a6e5d6f076da"
+      "bytes": 145988,
+      "sha256": "f5e098c09882e8934a1b900853d83c65061d92d5a2677eab9ae3f1fee4b9887c"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b04-hoan-vi-lap-hoan-vi-vong-tron/B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN - ĐỀ CÁCH.pdf",
       "pages": 7,
-      "bytes": 121244,
-      "sha256": "bac8df6b14a719cf1f55d2e8d9bb4cc1718d374b619d750e644407a8f30103c7"
+      "bytes": 171651,
+      "sha256": "42c596f6d6bf60a976335b09d40cd39475a31aa97b119f5a2ea7f6a8baac5298"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-12/Chuyên đề/b04-hoan-vi-lap-hoan-vi-vong-tron/B04 - HOÁN VỊ LẶP - HOÁN VỊ VÒNG TRÒN (ĐA).pdf",
       "pages": 15,
-      "bytes": 274417,
-      "sha256": "8844fbfd68e19f3c7a0161893e4ace4037a68fd57f5fcc2d0ec6c50327f20a65"
+      "bytes": 328958,
+      "sha256": "7df9db6cbb6f6dda9004e912b9deaa421cfcd8fc771c9da42109838644eb9e9c"
     }
   },
   "qa": {

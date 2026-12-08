@@ -6,7 +6,10 @@
 #let variant = sys.inputs.at("variant", default: "de")
 #show: lesson.with(
   title, variant: variant,
-  branding: course-branding + (accent: palette.heading, solid-logo: true, header-align: right),
+  branding: course-branding + (
+    header: [THẦY ĐỖ XUÂN THẮNG DXT - CHUYÊN LUYỆN THI 8+ 9+ MÔN TOÁN TỐT NGHIỆP THPT, HSA, TSA],
+    accent: palette.heading, solid-logo: true, header-align: right,
+  ),
   heading-content: lesson-heading(
     text(font: fonts.lesson-title-long)[CHUYÊN ĐỀ XÁC SUẤT CHUYÊN SÂU], title, title-size: 23pt, title-tracking: 0.2pt,
     author-color: palette.heading,
