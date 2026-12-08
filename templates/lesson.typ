@@ -1,5 +1,5 @@
 #import "writing.typ": final-writing-space, writing-space
-#import "theme.typ": document-style, fonts, lesson-style, line-style, palette, rhythm, writing-style
+#import "theme.typ": document-style, fonts, footer-style, lesson-style, line-style, palette, rhythm, writing-style
 #import "branding.typ": running-foot, running-head
 #import "components.typ": choices, solution-heading
 
@@ -71,6 +71,7 @@
   body,
   variant: "de",
   branding: lesson-style.branding,
+  margin: lesson-style.margin,
   heading-image: none,
   heading-content: none,
   heading-top-trim: lesson-style.heading-top-trim,
@@ -86,15 +87,19 @@
   set math.cases(gap: 0.8em)
   set par(justify: true, leading: lesson-style.leading, spacing: lesson-style.paragraph-gap)
   let running-palette = palette + (accent: branding.at("accent", default: palette.accent))
-  set page(paper: document-style.paper, margin: lesson-style.margin, fill: palette.paper, background: context {
+  set page(paper: document-style.paper, margin: margin, fill: palette.paper, background: context {
     let number = counter(page).get().first()
     let total = counter(page).final().first()
-    place(top + left, running-head(branding.badge, branding.header, branded: true, margin: lesson-style.margin,
+    let exam-code = branding.at("exam-code", default: none)
+    place(top + left, running-head(branding.badge, branding.header, branded: true, margin: margin,
       palette: running-palette, solid-logo: branding.at("solid-logo", default: false),
       title-align: branding.at("header-align", default: left),
       title-offset: branding.at("header-offset", default: 0mm),
       title-x-offset: branding.at("header-x-offset", default: 0mm)))
-    place(bottom + left, running-foot(branding.footer, number, total, margin: lesson-style.margin,
+    place(bottom + left, running-foot(branding.footer, number, total, margin: margin,
+      folio: if exam-code != none { [Mã đề #exam-code – Trang #number/#total] },
+      folio-width: if exam-code != none { 48mm } else { footer-style.folio-width },
+      folio-right-inset: if exam-code != none { 6mm },
       palette: running-palette,
       match-diagonal: branding.at("match-footer-diagonal", default: false),
       caption-align: branding.at("footer-align", default: left),

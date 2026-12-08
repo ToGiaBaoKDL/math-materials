@@ -9,6 +9,7 @@
   yrange: (-4, 4),
   width: plot-style.width,
   height: plot-style.height,
+  pad: 6mm,
   breaks: (),
   domain: auto,
   points: (),
@@ -24,7 +25,6 @@
   x-label-offsets: (:),
   name: none,
 ) = {
-  let pad = 6mm
   let p(x, y) = (
     pad + (x - xrange.first()) / (xrange.last() - xrange.first()) * (width - 2 * pad),
     pad + (yrange.last() - y) / (yrange.last() - yrange.first()) * (height - 2 * pad),

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 293 358">
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#242424"/></marker></defs>
+<path d="M20 282 V232 H71" stroke="#67727A" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+<path d="M71 332 H162 V282" stroke="#67727A" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+<path d="M71 81 H197 V282" stroke="#67727A" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+<path d="M0 282 H284" stroke="#242424" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+<path d="M71 354 V6" stroke="#242424" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+<path d="M0 308 L2 303 L4 296 L6 290 L8 279.5 L10 272 L12 265 L14 257 L16 249 L18 244 L20 232 L22 220 L24 216.5 L26 209 L28 201 L30 193.5 L32 186 L34 179 L36 172 L38 165.5 L40 159 L42 153.5 L44 147.5 L46 142.5 L48 137.5 L50 133 L52 128.5 L54 125 L56 122 L58 118.5 L60 116 L62 114.5 L64 112.5 L66 114 L71 111 L76 115.5 L78 115 L80 117 L82 119.5 L84 123 L86 126.5 L88 130 L90 134 L92 138.5 L94 144 L96 149.5 L98 154.5 L100 161 L102 167.5 L104 173.5 L106 180 L108 187.5 L110 194.5 L112 201.5 L114 209.5 L116 217 L118 225 L120 232.5 L122 240 L124 248 L126 256 L128 263.5 L130 270.5 L132 276 L134 286.5 L136 291.5 L138 297.5 L140 304 L142 309.5 L144 314.5 L146 319 L148 323.5 L150 327 L152 329.5 L154 330 L156 335 L162 332 L164 325.5 L166 323.5 L168 320 L170 314 L172 306.5 L174 297.5 L176 289 L178 274 L180 262 L182 247.5 L184 230.5 L186 212 L188 192 L190 169 L192 144.5 L194 118.5 L196 72.5 L197 81 L198 51 L200 32 L202 0" stroke="#C00000" stroke-width="3.1" fill="none"/>
+<circle cx="20" cy="282" r="3.4" fill="#A80F2D"/>
+<circle cx="20" cy="232" r="3.4" fill="#A80F2D"/>
+<circle cx="71" cy="232" r="3.4" fill="#A80F2D"/>
+<circle cx="71" cy="182" r="3.4" fill="#A80F2D"/>
+<circle cx="71" cy="111" r="3.4" fill="#A80F2D"/>
+<circle cx="71" cy="81" r="3.4" fill="#A80F2D"/>
+<circle cx="197" cy="81" r="3.4" fill="#A80F2D"/>
+<circle cx="197" cy="282" r="3.4" fill="#A80F2D"/>
+<circle cx="162" cy="282" r="3.4" fill="#A80F2D"/>
+<circle cx="162" cy="332" r="3.4" fill="#A80F2D"/>
+<circle cx="71" cy="332" r="3.4" fill="#A80F2D"/>
+<text x="270" y="306" font-family="Liberation Serif,serif" text-anchor="middle" font-size="24" font-style="italic">x</text>
+<text x="54" y="19" font-family="Liberation Serif,serif" text-anchor="middle" font-size="24" font-style="italic">y</text>
+<text x="86" y="275" font-family="Liberation Serif,serif" text-anchor="middle" font-size="21" font-style="italic">O</text>
+<text x="19" y="306" font-family="Liberation Serif,serif" text-anchor="middle" font-size="22" font-style="normal">−1</text>
+<text x="53" y="224" font-family="Liberation Serif,serif" text-anchor="middle" font-size="22" font-style="normal">1</text>
+<text x="53" y="188" font-family="Liberation Serif,serif" text-anchor="middle" font-size="22" font-style="normal">2</text>
+<text x="53" y="87" font-family="Liberation Serif,serif" text-anchor="middle" font-size="22" font-style="normal">4</text>
+<text x="47" y="338" font-family="Liberation Serif,serif" text-anchor="middle" font-size="22" font-style="normal">−1</text>
+<text x="201" y="307" font-family="Liberation Serif,serif" text-anchor="middle" font-size="19" font-style="normal">5</text><path d="M193 311h16" stroke="#222" stroke-width="1" fill="none"/><text x="201" y="327" font-family="Liberation Serif,serif" text-anchor="middle" font-size="19" font-style="normal">2</text>
+</svg>

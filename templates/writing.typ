@@ -1,10 +1,10 @@
 #import "components.typ": solution-heading
 #import "theme.typ": palette, writing-style
 
-#let writing-space(lines, gap: writing-style.ruled-gap, heading-gap: 3mm) = block(
+#let writing-space(lines, gap: writing-style.ruled-gap, heading-gap: 3mm, above: writing-style.solution-gap) = block(
   width: 100%,
   breakable: true,
-  above: writing-style.solution-gap,
+  above: above,
   below: 0pt,
 )[
   #solution-heading(below: heading-gap)

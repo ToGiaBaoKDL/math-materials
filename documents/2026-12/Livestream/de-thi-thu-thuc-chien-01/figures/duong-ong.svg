@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 201">
+  <path fill="#f0f7fa" d="M8 5h320v138H8z"/>
+  <path fill="#f7eee4" d="M8 143h320v26H8z"/>
+  <path d="M30 32l7-15 17-5 19 6 10 18-6 14-15 8-24-3-10-9z" fill="#d7e6cf" stroke="#62806a" stroke-width="1.4"/>
+  <path d="M8 143h320" fill="none" stroke="#6f7168" stroke-width="1.6"/>
+  <path d="M66 54v89m0-9h9v9" fill="none" stroke="#586775" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <path d="M300 143H124L66 54" fill="none" stroke="#c00000" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M66 179h234m-234-4v8m234-8v8" stroke="#586775" fill="none"/>
+  <g fill="#a80f2d"><circle cx="66" cy="54" r="3.3"/><circle cx="66" cy="143" r="3.3"/><circle cx="124" cy="143" r="3.3"/><circle cx="300" cy="143" r="3.3"/></g>
+  <g font-family="Liberation Serif,serif" text-anchor="middle" fill="#202020">
+    <g font-size="17" font-style="italic"><text x="81" y="54">B</text><text x="66" y="162">B′</text><text x="124" y="162">C</text><text x="300" y="162">A</text></g>
+    <g font-size="15"><text x="53" y="37">đảo</text><text x="212" y="78">biển</text><text x="217" y="161">bờ biển</text><text x="45" y="108">6 km</text><text x="183" y="197">9 km</text></g>
+  </g>
+</svg>

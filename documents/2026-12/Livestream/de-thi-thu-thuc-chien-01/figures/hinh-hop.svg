@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 192">
+  <g stroke-linejoin="round" stroke-width="1.8">
+    <path fill="#fff3f3" d="M24 165h125l13-96H37z"/>
+    <path fill="#f5d9df" d="M149 165l58-48 13-96-58 48z"/>
+    <path fill="#fbe9ed" d="M37 69l58-48h125l-58 48z"/>
+    <path d="M24 165l58-48h125m-125 0l13-96" fill="none" stroke="#9b606b" stroke-dasharray="5 4"/>
+    <path d="M24 165h125l58-48 13-96H95L37 69zm13-96h125l58-48m-58 48l-13 96" fill="none" stroke="#a80f2d"/>
+  </g>
+  <g fill="#75132a"><circle cx="24" cy="165" r="2.3"/><circle cx="149" cy="165" r="2.3"/><circle cx="207" cy="117" r="2.3"/><circle cx="82" cy="117" r="2.3"/><circle cx="37" cy="69" r="2.3"/><circle cx="162" cy="69" r="2.3"/><circle cx="220" cy="21" r="2.3"/><circle cx="95" cy="21" r="2.3"/></g>
+  <g font-family="Liberation Serif,serif" font-style="italic" font-size="18" fill="#222"><text x="10" y="181">A</text><text x="152" y="182">B</text><text x="213" y="125">C</text><text x="65" y="111">D</text><text x="15" y="67">A′</text><text x="168" y="82">B′</text><text x="226" y="27">C′</text><text x="78" y="15">D′</text></g>
+</svg>
