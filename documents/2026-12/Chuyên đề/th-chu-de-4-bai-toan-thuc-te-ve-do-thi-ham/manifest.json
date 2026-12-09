@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "id": "th-chu-de-4-bai-toan-thuc-te-ve-do-thi-ham",
+  "kind": "tinh-hoa",
+  "received_date": "2026-12-09",
+  "status": "implemented",
+  "metadata": {
+    "title": "CHỦ ĐỀ 4: BÀI TOÁN THỰC TẾ VỀ ĐỒ THỊ HÀM",
+    "lesson": 4,
+    "topic": "TOÁN THỰC TẾ HÀM SỐ",
+    "homework": true
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Chuyên đề/th-chu-de-4-bai-toan-thuc-te-ve-do-thi-ham/source.docx",
+      "original_name": "CHỦ ĐỀ 4 - BÀI TOÁN THỰC TẾ ĐỒ THỊ HÀM.docx",
+      "bytes": 3825708,
+      "sha256": "b2b9b8922cb88588a6d791575a309448ae161ae6eae3e6c66991db6c85ee8546",
+      "word_reported_pages": 17
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true,
+    "questions": 16,
+    "worked_examples": 6,
+    "practice_questions": 10
+  },
+  "variants": {
+    "de": {
+      "filename": "CHỦ ĐỀ 4 - BÀI TOÁN THỰC TẾ ĐỒ THỊ HÀM - ĐỀ.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "CHỦ ĐỀ 4 - BÀI TOÁN THỰC TẾ ĐỒ THỊ HÀM - ĐỀ CÁCH.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    },
+    "dap-an": {
+      "filename": "CHỦ ĐỀ 4 - BÀI TOÁN THỰC TẾ ĐỒ THỊ HÀM - ĐÁP ÁN.pdf",
+      "inputs": {
+        "variant": "dap-an"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Chuyên đề",
+    "filenames": {
+      "de": "CHỦ ĐỀ 4 - BÀI TOÁN THỰC TẾ ĐỒ THỊ HÀM - ĐỀ.pdf",
+      "de-cach": "CHỦ ĐỀ 4 - BÀI TOÁN THỰC TẾ ĐỒ THỊ HÀM - ĐỀ CÁCH.pdf",
+      "dap-an": "CHỦ ĐỀ 4 - BÀI TOÁN THỰC TẾ ĐỒ THỊ HÀM - ĐÁP ÁN.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "bai-hoc-1",
+      "role": "question",
+      "source": {
+        "body_block": 2,
+        "solution_block": 4,
+        "end_block_exclusive": 14,
+        "figures": [
+          "image6.png",
+          "image7.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-2",
+      "role": "question",
+      "source": {
+        "body_block": 14,
+        "solution_block": 16,
+        "end_block_exclusive": 30,
+        "figures": [
+          "image28.jpeg"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-3",
+      "role": "question",
+      "source": {
+        "body_block": 30,
+        "solution_block": 31,
+        "end_block_exclusive": 43,
+        "figures": [
+          "image43.png",
+          "image63.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-4",
+      "role": "question",
+      "source": {
+        "body_block": 43,
+        "solution_block": 45,
+        "end_block_exclusive": 57,
+        "figures": [
+          "image76.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-5",
+      "role": "question",
+      "source": {
+        "body_block": 57,
+        "solution_block": 58,
+        "end_block_exclusive": 67,
+        "figures": [
+          "image94.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-6",
+      "role": "question",
+      "source": {
+        "body_block": 67,
+        "solution_block": 69,
+        "end_block_exclusive": 82,
+        "figures": [
+          "image115.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-1",
+      "role": "question",
+      "source": {
+        "body_block": 83,
+        "solution_block": 85,
+        "end_block_exclusive": 98,
+        "figures": [
+          "image131.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-2",
+      "role": "question",
+      "source": {
+        "body_block": 98,
+        "solution_block": 100,
+        "end_block_exclusive": 105,
+        "figures": [
+          "image154.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-3",
+      "role": "question",
+      "source": {
+        "body_block": 105,
+        "solution_block": 106,
+        "end_block_exclusive": 114,
+        "figures": [
+          "image159.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-4",
+      "role": "question",
+      "source": {
+        "body_block": 114,
+        "solution_block": 116,
+        "end_block_exclusive": 120,
+        "figures": [
+          "image184.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-5",
+      "role": "question",
+      "source": {
+        "body_block": 120,
+        "solution_block": 125,
+        "end_block_exclusive": 148,
+        "figures": [
+          "image187.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-6",
+      "role": "question",
+      "source": {
+        "body_block": 148,
+        "solution_block": 150,
+        "end_block_exclusive": 162,
+        "figures": [
+          "image221.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-7",
+      "role": "question",
+      "source": {
+        "body_block": 162,
+        "solution_block": 163,
+        "end_block_exclusive": 174,
+        "figures": [
+          "image245.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-8",
+      "role": "question",
+      "source": {
+        "body_block": 174,
+        "solution_block": 176,
+        "end_block_exclusive": 187,
+        "figures": [
+          "image280.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-9",
+      "role": "question",
+      "source": {
+        "body_block": 187,
+        "solution_block": 190,
+        "end_block_exclusive": 207,
+        "figures": [
+          "image313.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-10",
+      "role": "question",
+      "source": {
+        "body_block": 207,
+        "solution_block": 210,
+        "end_block_exclusive": 220,
+        "figures": [
+          "image334.png",
+          "image335.png",
+          "image346.png"
+        ]
+      }
+    }
+  ],
+  "provenance": {
+    "mathtype_objects": 372,
+    "source_figures": 20,
+    "source_discrepancies": {
+      "bai-hoc-3": "Biểu thức (√39/2 − 1) × 100 trong lời giải cho khoảng 212, nhưng nguồn ghi 25 sản phẩm.",
+      "tu-luyen-2": "Tử số của đường bao ghi −x² + 1 ở đề, nhưng x₀² + 1 trong lời giải. Kết quả 2,2 km theo lời giải nguồn.",
+      "tu-luyen-5": "Ý d ghi tung độ M là 49/8, sau đó thay 49/9 trong phép tính khoảng cách.",
+      "tu-luyen-6": "Trong biệt thức nguồn ghi 6a thay vì 6m.",
+      "tu-luyen-8": "Đề yêu cầu làm tròn đến hàng chục, lời giải ghi 49,5 m. Sau khi lấy điểm đối xứng, nguồn gọi điểm đó là N lần nữa.",
+      "tu-luyen-9": "Đề cho đường thẳng 2x+y−20=0 và đơn vị trục 100 m. Công thức khoảng cách trong lời giải lại dùng hệ số 5 của x và mẫu √26. Giữ kết quả 40946 USD của nguồn."
+    },
+    "mathtype_preview_pairs_matching": 370,
+    "manual_equations": {
+      "oleObject35": "Giới hạn tại +∞, đối chiếu trực tiếp WMF.",
+      "oleObject89": "AIB theo WMF hiển thị trong Word.",
+      "oleObject91": "IA = IB theo WMF hiển thị trong Word.",
+      "oleObject104": "Bước bất đẳng thức AM–GM thứ nhất, đối chiếu WMF.",
+      "oleObject105": "Bước bất đẳng thức AM–GM thứ hai, đối chiếu WMF."
+    }
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-4-bai-toan-thuc-te-ve-do-thi-ham/CHỦ ĐỀ 4 - BÀI TOÁN THỰC TẾ ĐỒ THỊ HÀM - ĐỀ.pdf",
+      "pages": 8,
+      "bytes": 7899227,
+      "sha256": "7b10f43a8491b8972ba59e4ce8f82b35a18a2bd486974ccd6f4fa4093fcd5490"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-4-bai-toan-thuc-te-ve-do-thi-ham/CHỦ ĐỀ 4 - BÀI TOÁN THỰC TẾ ĐỒ THỊ HÀM - ĐỀ CÁCH.pdf",
+      "pages": 15,
+      "bytes": 7942378,
+      "sha256": "a34a14fc309996c554b08d558982468976f9d42ab5f3891e3397f51d000a863c"
+    },
+    "dap-an": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-4-bai-toan-thuc-te-ve-do-thi-ham/CHỦ ĐỀ 4 - BÀI TOÁN THỰC TẾ ĐỒ THỊ HÀM - ĐÁP ÁN.pdf",
+      "pages": 17,
+      "bytes": 8129026,
+      "sha256": "11bb1000a701e60187693ca28faf71732f816f4c32fcd39ba7b5214299e7ab95"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "reviewed",
+    "content_review": "Đã đối chiếu văn bản của 6 câu bài học, 10 câu về nhà và 16 lời giải với các đoạn tương ứng trong Word. Đã rà các cụm đậm, nghiêng, dấu câu, tiêu đề, chú thích hình và 372 công thức MathType. Đã kiểm tra định dạng xuất ra PDF, gồm bốn kết luận Đúng/Sai và phạm vi in đậm của các dòng đáp án. Các điểm mâu thuẫn của nguồn được giữ nguyên và ghi ở provenance.source_discrepancies.",
+    "figure_review": "Đã đối chiếu 20 hình với Word. Ảnh tàu lượn được phục hồi từ image6.png, ảnh tàu cá được tăng nét từ image159.png để giữ các ký tự gốc. Đồ thị quầy vé có biểu tượng quầy và ba mũi tên. Vùng cây trong đồ thị BTVN 7 lấy từ image245.png; trục, đường biên và các phương trình được vẽ lại dạng vector.",
+    "layout_review": "Đề 8 trang, đề cách 15 trang, đáp án 17 trang. Đã kiểm tra biên chữ, thứ tự 16 câu và 16 lời giải, font nhúng và khoảng trắng ngang trên 25 mm. Bản đáp án căn đều phần đề và lời giải, cỡ chữ thân bài 13,5 pt. Ở câu 9 BTVN trang 15, cột hình rộng 64 mm, đoạn hỏi tiếp theo trải hết chiều ngang. Chuỗi AB² của câu 5 căn theo dấu bằng và chữ “vì” của câu 7 BTVN đi cùng hệ điều kiện. Hình câu 2 BTVN ở dưới đề, câu 5–6 phần bài học của đề cách lần lượt nằm riêng trên trang 5–6."
+  }
+}
