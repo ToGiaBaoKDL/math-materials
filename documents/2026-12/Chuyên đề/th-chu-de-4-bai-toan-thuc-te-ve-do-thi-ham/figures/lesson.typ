@@ -16,11 +16,13 @@
   for x in (20, 200/3) { (g.dot)(x, f(x)) }
 })
 
-#let flight = plot((-0.8, 12.5), (-1.2, 8), g => {
-  (g.line)((2,-1.2),(2,8),stroke: auxiliary)
-  (g.line)((2.5,8),(11.7,-1.2),stroke: auxiliary)
+#let flight = plot((-1, 12.6), (-2.2, 9.5), g => {
+  let slant(x) = 10.5 - x
+  let dashed = (paint: ink, thickness: 0.75pt, dash: "dashed")
+  (g.line)((2,-2.2),(2,9.5),stroke: dashed)
+  (g.line)((1,slant(1)),(12.6,slant(12.6)),stroke: dashed)
   (g.axes)()
-  (g.fn)(x => -x + 10.5 - 4/(x - 2), 2.44, 11.2)
+  (g.fn)(x => slant(x) - 4/(x - 2), 2.39, 12.3)
   for (x,y,name,dx,dy) in ((2.5,0,$A$,2.4mm,2.5mm),(4,4.5,$B$,0mm,-2.6mm),
       (10,0,$C$,-2mm,2.5mm),(10.5,0,$G$,1.8mm,-2.6mm)) {
     (g.dot)(x,y)

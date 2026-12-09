@@ -26,7 +26,7 @@
     [$limits(min)_(lr([ - 1 ";" 2 ])) f lr(( x )) = 1 .$],
   ), writing-lines: 2)
 
-  q(3, [Cho hàm số $y = f lr(( x ))$ có đồ thị như Hình 1. Đồ thị hàm số đã cho có đường tiệm cận đứng là], figure: align(center)[#slant(46mm) #block(above: 0pt, below: 0pt, text(size: 9pt, style: "italic")[Hình 1])], answers: (
+  q(3, [Cho hàm số $y = f lr(( x ))$ có đồ thị như Hình 1. Đồ thị hàm số đã cho có đường tiệm cận đứng là], figure: image("figures/tiem-can-xien.svg", width: 46mm, height: 37mm, fit: "contain"), answers: (
     [$x = 0 .$],
     [$y = 0 .$],
     [$x = y .$],
@@ -34,10 +34,7 @@
   ), writing-lines: 2)
 
   q(4, [Trong các hàm số liệt kê ở các phương án A, B, C, D dưới đây, hàm số nào có đồ thị là hình vẽ Hình 2?
-    #align(center, block(breakable: false)[
-      #hyperbola(58mm)
-      #align(center, text(size: 9pt, style: "italic")[Hình 2])
-    ])
+    #align(center, image("figures/tiem-can-dung-ngang.svg", width: 58mm, height: 44mm, fit: "contain"))
   ], answers: (
     [$y = frac(2 x + 1, x - 1) .$],
     [$y = frac(2 x - 1, x - 1) .$],

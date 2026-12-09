@@ -226,24 +226,27 @@
     "de": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-03/ĐỀ THI THỬ THỰC CHIẾN 03 - ĐỀ.pdf",
       "pages": 5,
-      "bytes": 329373,
-      "sha256": "bc95852cb010de1518adcc4ca2d6931648edf6231f7cf38f5227b2ecc3e7caa4"
+      "bytes": 307459,
+      "sha256": "3c3c655d3e0be14a96eedd431c17f691497a63635860ee4cb64b7d123233e207"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-03/ĐỀ THI THỬ THỰC CHIẾN 03 - ĐỀ CÁCH.pdf",
       "pages": 10,
-      "bytes": 356423,
-      "sha256": "197b86bde9c82fbc44764e0c74e21d66c2ef5a8f02c6c4751098342158523d7a"
+      "bytes": 332182,
+      "sha256": "fcbafdae6175660174f9d1a18146c914b4dadc8a431546af3138392e20af3b84"
     }
   },
   "qa": {
     "compile": "passed",
     "review_status": "reviewed",
     "checks": [
+      "Đã đo khung đỏ ở cả hai PDF: rộng 194 mm, chữ 20 pt, chiều cao giảm 1 mm so với lần build trước. Đã đối chiếu thứ tự câu trên từng trang.",
+      "Đối chiếu với Hình 1 và Hình 2 trong Word: câu 3 có tiệm cận xiên liền và đường dóng đứt, câu 4 có hai tiệm cận liền.",
       "Đã đối chiếu 12 câu nhiều lựa chọn, 4 câu đúng/sai và 6 câu trả lời ngắn với nguồn Word. Kiểm tra thứ tự số câu và số nhãn phương án, mệnh đề ở cả hai bản.",
       "Đã kiểm tra tiêu đề, dòng tác giả, mã đề và số trang, dòng HẾT và thông tin xem lại.",
       "Đối chiếu nhãn Lời giải và số dòng kẻ với từng nhóm câu trên từng trang của bản cách. Đã rà khoảng trắng với ngưỡng 25 mm.",
-      "Bản cách có 10 trang. Đã kiểm tra bảng xét dấu dưới đề I-1, hình hộp trước các ý II-2 và mỗi trang 4–7 có trọn một câu đúng–sai cùng phần kẻ."
+      "Bản cách có 10 trang. Đã kiểm tra bảng xét dấu dưới đề I-1, hình hộp trước các ý II-2 và mỗi trang 4–7 có trọn một câu đúng–sai cùng phần kẻ.",
+      "Đã kiểm tra footer livestream và số điện thoại 0833.281.128 trên từng trang của bản đề và bản cách."
     ]
   },
   "provenance": {

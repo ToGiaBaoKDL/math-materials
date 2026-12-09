@@ -226,23 +226,25 @@
     "de": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-01/ĐỀ THI THỬ THỰC CHIẾN 01 - ĐỀ.pdf",
       "pages": 5,
-      "bytes": 3059821,
-      "sha256": "621513719df67dc3128e45a25f08bf3af7aa210acf4ce80ba1cb81cfaa0ce426"
+      "bytes": 3055569,
+      "sha256": "eb85e9b770b0e4750091fe04322190fbb1eab6bb5570852ecee201770c17a63f"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-01/ĐỀ THI THỬ THỰC CHIẾN 01 - ĐỀ CÁCH.pdf",
       "pages": 10,
-      "bytes": 3086607,
-      "sha256": "6aa046067e0eb95755ac68983c5a46f1f463f36ab09e1803c89885674cae107b"
+      "bytes": 3080266,
+      "sha256": "3dd429fe29a9515fc5e60f473136a35ec631d6f24b0a12a3664b78364ff80d3c"
     }
   },
   "qa": {
     "compile": "passed",
     "review_status": "reviewed",
     "checks": [
+      "Đã đo khung đỏ ở cả hai PDF: rộng 194 mm, chữ 20 pt, chiều cao giảm 1 mm so với lần build trước. Đã đối chiếu thứ tự câu trên từng trang.",
       "Đã đối chiếu thứ tự 12/4/6 câu, header, footer trên mọi trang và đoạn xem lại record ở trang cuối của cả hai bản.",
       "Đối chiếu bảng biến thiên và bốn đồ thị phần I với hình trong Word; kiểm tra lại 144 dòng viết trên bản đề cách sau khi vẽ lại.",
-      "Đã kiểm tra tiêu đề mới, dòng tác giả căn giữa và tiêu đề in hoa của ba phần trên cả hai PDF. Bản đề cách có đủ 22 nhãn “Lời giải” và 144 dòng kẻ; đã kiểm tra chữ “ờ” trên ảnh render."
+      "Đã kiểm tra tiêu đề mới, dòng tác giả căn giữa và tiêu đề in hoa của ba phần trên cả hai PDF. Bản đề cách có đủ 22 nhãn “Lời giải” và 144 dòng kẻ; đã kiểm tra chữ “ờ” trên ảnh render.",
+      "Đã kiểm tra footer livestream và số điện thoại 0833.281.128 trên từng trang của bản đề và bản cách."
     ],
     "writing_layout": "22 câu trên 10 trang. Mỗi câu đi cùng toàn bộ các dòng viết cách nhau 8 mm. Câu I.10 có 3 dòng trên trang 3; câu II.1 có 13 dòng trên trang 4 và câu II.2 có 22 dòng trên trang 5. Đã kiểm tra số dòng thực tế từng trang khớp với tổng của các câu trên trang đó. Trang 3 có các câu I.8–I.11 với lần lượt 3, 4, 3 và 2 dòng. Trang 8 có 6 dòng ở câu III.2 và 12 dòng ở câu III.3. Câu III.5 có 8 dòng trên trang 9."
   }

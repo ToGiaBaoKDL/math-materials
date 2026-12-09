@@ -227,24 +227,27 @@
     "de": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-02/ĐỀ THI THỬ THỰC CHIẾN 02 - ĐỀ.pdf",
       "pages": 5,
-      "bytes": 297815,
-      "sha256": "58fe7d6bfaff43df898015f2ab6d5019da5d2aeaf66ececb2f2b5241b90d7bdd"
+      "bytes": 279290,
+      "sha256": "c18d55e95ac9368f00db1915f5fd2fc50a4e1e472eb15bf4ad8a1e351eef2a83"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-02/ĐỀ THI THỬ THỰC CHIẾN 02 - ĐỀ CÁCH.pdf",
       "pages": 10,
-      "bytes": 323010,
-      "sha256": "c72e794cdc8a373df4e969b41f95b06aebc121480ab02010c6c345fb76518580"
+      "bytes": 301878,
+      "sha256": "9f7d65b8e77d1e2512d7aeb01f4109777239d15faeaede245d1b509d6eaabe34"
     }
   },
   "qa": {
     "compile": "passed",
     "review_status": "reviewed",
     "checks": [
+      "Đã đo khung đỏ ở cả hai PDF: rộng 194 mm, chữ 20 pt, chiều cao giảm 1 mm so với lần build trước. Đã đối chiếu thứ tự câu trên từng trang.",
+      "Đối chiếu với hình Word phần I: hai tiệm cận ở câu 6 là nét liền, đường xiên ở câu 12 là nét đứt. Đã kiểm tra hai nhánh hypebol màu đỏ #C00000 ở trang 1 bản đề và trang 2 bản cách.",
       "Đã đối chiếu 12 câu nhiều lựa chọn, 4 câu đúng/sai và 6 câu trả lời ngắn với nguồn Word. Kiểm tra thứ tự số câu và số nhãn phương án, mệnh đề ở cả hai bản.",
       "Đã kiểm tra tiêu đề, dòng tác giả, mã đề và số trang, dòng HẾT và thông tin xem lại.",
       "Đối chiếu nhãn Lời giải và số dòng kẻ với từng nhóm câu trên từng trang của bản cách. Đã rà khoảng trắng với ngưỡng 25 mm.",
-      "Bản cách 10 trang: trang 3 có đồ thị dưới đề câu I-12 và hai dòng kẻ. Kiểm tra trang 4–7, mỗi trang đủ một câu đúng–sai, bốn ý và phần kẻ. Phần III bắt đầu ở trang 8."
+      "Bản cách 10 trang: trang 3 có đồ thị dưới đề câu I-12 và hai dòng kẻ. Kiểm tra trang 4–7, mỗi trang đủ một câu đúng–sai, bốn ý và phần kẻ. Phần III bắt đầu ở trang 8.",
+      "Đã kiểm tra footer livestream và số điện thoại 0833.281.128 trên từng trang của bản đề và bản cách."
     ]
   },
   "provenance": {

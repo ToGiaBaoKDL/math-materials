@@ -10,8 +10,8 @@
   #let variant = sys.inputs.at("variant", default: "de")
   #let heading = table(
     columns: (1fr,), align: center + horizon, stroke: 0.7pt + black,
-    inset: (x: 3mm, y: 1.25mm),
-    table.cell(fill: palette.primary, text(font: fonts.course, size: 18pt, top-edge: "bounds", bottom-edge: "bounds", weight: "bold", fill: white)[SERIE ÔN THI HK1 TOÁN 12 | THẦY DXT]),
+    inset: (x: 3mm, y: 2mm),
+    table.cell(fill: palette.primary, text(font: fonts.course, size: 20pt, top-edge: "bounds", bottom-edge: "bounds", weight: "bold", fill: white)[SERIE ÔN THI HK1 TOÁN 12 | THẦY DXT]),
     table.cell(inset: (x: 3mm, top: 1.25mm, bottom: 3.5mm))[
       #grid(columns: (1fr,), align: center, row-gutter: 2mm,
         text(font: fonts.lesson-title, size: 31pt, top-edge: "bounds", bottom-edge: "bounds", weight: "bold", fill: black, title),
@@ -19,13 +19,14 @@
       )
     ],
   )
-  #show: lesson.with(title, variant: variant, heading-content: heading,
+  #show: lesson.with(title, variant: variant, heading-content: pad(x: -4mm, top: -2mm, heading),
     margin: if variant == "de-cach" { (x: 12mm, top: 19mm, bottom: 17mm) } else { lesson-style.margin + (top: 22mm) },
     branding: lesson-style.branding + (
       header: [THẦY ĐỖ XUÂN THẮNG DXT - CHUYÊN LUYỆN THI 8+ 9+ MÔN TOÁN TỐT NGHIỆP THPT, HSA, TSA],
       header-align: right, accent: palette.heading, solid-logo: true,
       match-footer-diagonal: true, exam-code: code,
-      footer: contact-links(color: white, tracking: 0.35pt, text-offset: 0.4mm),
+      footer: [KHOÁ HỌC CHUYÊN SÂU TOÁN THỰC TẾ & XÁC SUẤT IB ZOLA: 0833.281.128],
+      footer-rule: false,
     ),
   )
   #set text(size: 13pt)

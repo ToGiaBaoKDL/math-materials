@@ -4,8 +4,9 @@
 #import "content/questions.typ": questions
 
 #let variant = sys.inputs.at("variant", default: "de")
+#let title = [CHỦ ĐỀ 4: BÀI TOÁN THỰC TẾ VỀ ĐỒ THỊ HÀM]
 #show: lesson.with(
-  [CHỦ ĐỀ 4: BÀI TOÁN THỰC TẾ VỀ ĐỒ THỊ HÀM],
+  title,
   variant: variant,
   branding: course-branding + (
     header: [THẦY ĐỖ XUÂN THẮNG DXT - CHUYÊN LUYỆN THI 8+ 9+ MÔN TOÁN TỐT NGHIỆP THPT, HSA, TSA],
@@ -13,9 +14,8 @@
   ),
   heading-content: lesson-heading(
     text(font: fonts.lesson-title-long, top-edge: "bounds", bottom-edge: "bounds")[TOÁN THỰC TẾ - CHUYÊN ĐỀ HÀM SỐ],
-    "CHỦ ĐỀ 4: BÀI TOÁN THỰC TẾ VỀ ĐỒ THỊ HÀM",
-    title-stretch: true,
-    title-size: 28pt,
+    scale(x: 79%, y: 100%, reflow: true, text(font: fonts.lesson-title, spacing: 80%, title)),
+    title-size: 31pt,
     horizontal-inset: 3mm,
   ),
 )

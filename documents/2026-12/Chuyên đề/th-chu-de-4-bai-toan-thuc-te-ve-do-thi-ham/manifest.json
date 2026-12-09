@@ -276,27 +276,27 @@
     "de": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-4-bai-toan-thuc-te-ve-do-thi-ham/CHỦ ĐỀ 4 - BÀI TOÁN THỰC TẾ ĐỒ THỊ HÀM - ĐỀ.pdf",
       "pages": 8,
-      "bytes": 7899227,
-      "sha256": "7b10f43a8491b8972ba59e4ce8f82b35a18a2bd486974ccd6f4fa4093fcd5490"
+      "bytes": 7895417,
+      "sha256": "34b5b33c63f6e3b4014b0f53195c7e494d29fdf32f0642d2b3ea4e6a6f18c9cb"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-4-bai-toan-thuc-te-ve-do-thi-ham/CHỦ ĐỀ 4 - BÀI TOÁN THỰC TẾ ĐỒ THỊ HÀM - ĐỀ CÁCH.pdf",
       "pages": 15,
-      "bytes": 7942378,
-      "sha256": "a34a14fc309996c554b08d558982468976f9d42ab5f3891e3397f51d000a863c"
+      "bytes": 7938556,
+      "sha256": "218166ccb1ae3cce5315871834510d51d111be63833ad48d63adb17f9085f723"
     },
     "dap-an": {
       "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-4-bai-toan-thuc-te-ve-do-thi-ham/CHỦ ĐỀ 4 - BÀI TOÁN THỰC TẾ ĐỒ THỊ HÀM - ĐÁP ÁN.pdf",
       "pages": 17,
-      "bytes": 8129026,
-      "sha256": "11bb1000a701e60187693ca28faf71732f816f4c32fcd39ba7b5214299e7ab95"
+      "bytes": 8125174,
+      "sha256": "efad3287af60797d01c8da32f3fbb8a32a42d2868ee701dd9d8c363aad18666a"
     }
   },
   "qa": {
     "compile": "passed",
     "review_status": "reviewed",
     "content_review": "Đã đối chiếu văn bản của 6 câu bài học, 10 câu về nhà và 16 lời giải với các đoạn tương ứng trong Word. Đã rà các cụm đậm, nghiêng, dấu câu, tiêu đề, chú thích hình và 372 công thức MathType. Đã kiểm tra định dạng xuất ra PDF, gồm bốn kết luận Đúng/Sai và phạm vi in đậm của các dòng đáp án. Các điểm mâu thuẫn của nguồn được giữ nguyên và ghi ở provenance.source_discrepancies.",
-    "figure_review": "Đã đối chiếu 20 hình với Word. Ảnh tàu lượn được phục hồi từ image6.png, ảnh tàu cá được tăng nét từ image159.png để giữ các ký tự gốc. Đồ thị quầy vé có biểu tượng quầy và ba mũi tên. Vùng cây trong đồ thị BTVN 7 lấy từ image245.png; trục, đường biên và các phương trình được vẽ lại dạng vector.",
-    "layout_review": "Đề 8 trang, đề cách 15 trang, đáp án 17 trang. Đã kiểm tra biên chữ, thứ tự 16 câu và 16 lời giải, font nhúng và khoảng trắng ngang trên 25 mm. Bản đáp án căn đều phần đề và lời giải, cỡ chữ thân bài 13,5 pt. Ở câu 9 BTVN trang 15, cột hình rộng 64 mm, đoạn hỏi tiếp theo trải hết chiều ngang. Chuỗi AB² của câu 5 căn theo dấu bằng và chữ “vì” của câu 7 BTVN đi cùng hệ điều kiện. Hình câu 2 BTVN ở dưới đề, câu 5–6 phần bài học của đề cách lần lượt nằm riêng trên trang 5–6."
+    "figure_review": "Đã đối chiếu 20 hình với Word. Ảnh tàu lượn được phục hồi từ image6.png, ảnh tàu cá được tăng nét từ image159.png để giữ các ký tự gốc. Đồ thị quầy vé có biểu tượng quầy và ba mũi tên. Vùng cây trong đồ thị BTVN 7 lấy từ image245.png; trục, đường biên và các phương trình được vẽ lại dạng vector. Ở câu 2 bài học, hai tiệm cận nét đứt cắt nhau tại (2; 8,5) trong cả ba PDF, đối chiếu image28.jpeg. Đường bay dùng màu xanh dương #005FE6.",
+    "layout_review": "Đề 8 trang, đề cách 15 trang, đáp án 17 trang. Đã kiểm tra biên chữ, thứ tự 16 câu và 16 lời giải, font nhúng và khoảng trắng ngang trên 25 mm. Bản đáp án căn đều phần đề và lời giải, cỡ chữ thân bài 13,5 pt. Ở câu 9 BTVN trang 15, cột hình rộng 64 mm, đoạn hỏi tiếp theo trải hết chiều ngang. Chuỗi AB² của câu 5 căn theo dấu bằng và chữ “vì” của câu 7 BTVN đi cùng hệ điều kiện. Hình câu 2 BTVN ở dưới đề, câu 5–6 phần bài học của đề cách lần lượt nằm riêng trên trang 5–6. Cả ba bản PDF có tiêu đề đỏ 31 pt trên một dòng, đã đối chiếu font nhúng với tiêu đề đen của Đề thi thử thực chiến 01."
   }
 }

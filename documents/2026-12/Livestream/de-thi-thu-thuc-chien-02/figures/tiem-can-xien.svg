@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="23 35 367 360">
+  <title>Đồ thị với tiệm cận xiên y = x + 1</title>
+  <path d="M 30,376 L 354,49" fill="none" stroke="#181818" stroke-width="2.4" stroke-dasharray="10 7"/>
+  <path d="M 32,371 C 81,320 120,280 151,236 C 179,197 189,152 189,66
+           M 201,388 C 201,320 203,275 217,236 C 235,186 288,124 358,50" fill="none" stroke="#a72229" stroke-width="2.4"/>
+  <path d="M 33,235 H 382 M 194,388 V 47" fill="none" stroke="#181818" stroke-width="2.2"/>
+  <path d="M 382,235 l -20,5.0 v -10.0 Z M 194,47 l 5.0,20 h -10.0 Z" fill="#181818"/>
+  <g font-family="Liberation Serif, serif" font-size="29" font-style="italic">
+    <text x="362" y="270">x</text>
+    <text x="165" y="70">y</text>
+    <text x="173" y="261">O</text>
+    <text x="202" y="229" font-style="normal">1</text>
+    <text x="145" y="278" font-style="normal">−1</text>
+  </g>
+</svg>

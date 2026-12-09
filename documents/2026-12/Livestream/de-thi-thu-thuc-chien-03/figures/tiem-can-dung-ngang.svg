@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 -2 250 218">
+  <title>Hình 2. Đồ thị với hai tiệm cận x = 1 và y = 2</title>
+  <path d="M 141,1 V 209 M 11,84 H 249" fill="none" stroke="#393939" stroke-width="2.5"/>
+  <path d="M 11.00,100.20
+         C 21.00,101.45 31.00,102.95 41.00,105.06
+         C 51.00,107.17 61.00,109.79 71.00,114.09
+         C 78.33,117.24 85.67,121.17 93.00,127.88
+         C 97.67,132.14 102.33,137.44 107.00,145.94
+         C 110.33,152.01 113.67,159.56 117.00,171.75
+         C 119.38,180.47 121.77,191.31 124.15,209.00
+         M 166.37,1.00
+         C 168.58,8.23 170.79,13.64 173.00,18.19
+         C 177.00,26.41 181.00,31.79 185.00,36.14
+         C 190.67,42.30 196.33,46.27 202.00,49.48
+         C 210.00,54.00 218.00,56.89 226.00,59.22
+         C 233.67,61.46 241.33,63.12 249.00,64.50" fill="none" stroke="#363636" stroke-width="1.8"/>
+  <path d="M 11,137.5 H 249 M 114.5,209 V 2" fill="none" stroke="#181818" stroke-width="1.4"/>
+  <path d="M 249,137.5 l -17,4.25 v -8.5 Z M 114.5,2 l 4.25,17 h -8.5 Z" fill="#181818"/>
+  <g font-family="Liberation Serif, serif" font-size="20" font-style="italic">
+    <text x="230" y="160">x</text>
+    <text x="95" y="17">y</text>
+    <text x="118" y="153">O</text>
+    <text x="146" y="157" font-style="normal">1</text>
+    <text x="100" y="78" font-style="normal">2</text>
+  </g>
+  <text x="157" y="205" font-family="Liberation Serif, serif" font-size="18" font-style="italic" font-weight="bold">Hình 2</text>
+</svg>

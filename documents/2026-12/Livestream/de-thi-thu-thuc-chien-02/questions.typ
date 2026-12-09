@@ -46,7 +46,7 @@
     [$lr(( 0 ";" 4 ";" - 5 ))$.],
   ), writing-lines: 2)
 
-  q(6, [Cho hàm số $y = f ( x )$ có đồ thị như hình vẽ. Tâm đối xứng của đồ thị hàm số là điểm], figure: hyperbola(57mm), answers: (
+  q(6, [Cho hàm số $y = f ( x )$ có đồ thị như hình vẽ. Tâm đối xứng của đồ thị hàm số là điểm], figure: image("figures/tiem-can-dung-ngang.svg", width: 57mm, height: 34.2mm, fit: "contain"), answers: (
     [$P lr(( 1 ";" 1 ))$],
     [$M lr(( 1 ";" - 1 ))$],
     [$M lr(( - 1 ";" 1 ))$],
@@ -91,8 +91,8 @@
   ), writing-lines: 2)
 
   q(12, [Cho hàm số $y = f lr(( x ))$ có đồ thị như hình vẽ bên dưới. Chọn mệnh đề đúng.
-    #if workbook { align(center, oblique(68mm)) }
-  ], figure: if not workbook { oblique(53mm) }, answers: (
+    #if workbook { align(center, image("figures/tiem-can-xien.svg", width: 68mm, height: 57.12mm, fit: "contain")) }
+  ], figure: if not workbook { image("figures/tiem-can-xien.svg", width: 53mm, height: 44.52mm, fit: "contain") }, answers: (
     [Đồ thị hàm số $y = f lr(( x ))$ có đường tiệm cận xiên là đường thẳng $y = x + 1$.],
     [Đồ thị hàm số $y = f lr(( x ))$ có đường tiệm cận đứng là $x = 1$.],
     [Đồ thị hàm số $y = f lr(( x ))$ có đường tiệm ngang là $y = 0$.],

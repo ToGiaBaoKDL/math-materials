@@ -17,14 +17,6 @@
 #let trend-max(w) = variation(($-infinity$, $-2$, $2$, $+infinity$), ($+infinity$, $-1$, $3$, $-infinity$),
   (1, 0.15, 0.88, 0), ((0.5, $-$), (1.5, $+$), (2.5, $-$)), (1, 2), width: w)
 
-#let slant(w) = plot(x => x + 1/x, width: w, height: w * 0.70, breaks: (0,), origin-offset: (0.6mm, 0.8mm),
-  xrange: (-4,4), yrange: (-4.5,4.5), guides: ((-1,-2),(1,2)), asymptotes: (((-4,-4),(4,4)),))
-
-#let hyperbola(w) = plot(x => 2 + 3 / (x - 1), width: w, height: w * 0.68, breaks: (1,), origin-offset: (0.8mm, 0.45mm),
-  y-label-offsets: ("2": (-1.3mm, -2.0mm)),
-  xrange: (-4,5), yrange: (-2.8,5), xticks: (1,), yticks: (2,), x-label-offsets: ("1": (2mm, 0.6mm)),
-  asymptotes: (((1,-2.8),(1,5)), ((-4,2),(5,2))))
-
 #let cubic(w) = plot(x => -x*x*x + 3*x*x - 4, width: w, height: w * 0.83,
   xrange: (-2,3.6), yrange: (-5,1.4), xticks: (-1,2), yticks: (-4,), origin-offset: (0.5mm, -0.4mm),
   x-label-offsets: ("-1": (-2mm, 0.2mm), "2": (0.7mm,-0.6mm)), y-label-side: left)
