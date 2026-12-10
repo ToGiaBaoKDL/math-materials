@@ -227,19 +227,19 @@
     "de": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-02/ĐỀ THI THỬ THỰC CHIẾN 02 - ĐỀ.pdf",
       "pages": 5,
-      "bytes": 279290,
-      "sha256": "c18d55e95ac9368f00db1915f5fd2fc50a4e1e472eb15bf4ad8a1e351eef2a83"
+      "bytes": 223377,
+      "sha256": "904194f9b6b15c81ba892dd1738397de101fac17696a2183ed76db813120ab69"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-02/ĐỀ THI THỬ THỰC CHIẾN 02 - ĐỀ CÁCH.pdf",
       "pages": 10,
-      "bytes": 301878,
-      "sha256": "9f7d65b8e77d1e2512d7aeb01f4109777239d15faeaede245d1b509d6eaabe34"
+      "bytes": 246729,
+      "sha256": "1e6612b6e73221656048ec9e63f223a974da383126def1b82e0e4205168b39e1"
     }
   },
   "qa": {
     "compile": "passed",
-    "review_status": "reviewed",
+    "review_status": "pending",
     "checks": [
       "Đã đo khung đỏ ở cả hai PDF: rộng 194 mm, chữ 20 pt, chiều cao giảm 1 mm so với lần build trước. Đã đối chiếu thứ tự câu trên từng trang.",
       "Đối chiếu với hình Word phần I: hai tiệm cận ở câu 6 là nét liền, đường xiên ở câu 12 là nét đứt. Đã kiểm tra hai nhánh hypebol màu đỏ #C00000 ở trang 1 bản đề và trang 2 bản cách.",

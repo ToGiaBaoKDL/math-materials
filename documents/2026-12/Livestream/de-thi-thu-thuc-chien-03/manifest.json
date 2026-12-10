@@ -226,19 +226,19 @@
     "de": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-03/ĐỀ THI THỬ THỰC CHIẾN 03 - ĐỀ.pdf",
       "pages": 5,
-      "bytes": 307459,
-      "sha256": "3c3c655d3e0be14a96eedd431c17f691497a63635860ee4cb64b7d123233e207"
+      "bytes": 235539,
+      "sha256": "af67a00871ed32db99f53e95557bf76b94a13a15e05c3721cbd020160ffbdd99"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-03/ĐỀ THI THỬ THỰC CHIẾN 03 - ĐỀ CÁCH.pdf",
       "pages": 10,
-      "bytes": 332182,
-      "sha256": "fcbafdae6175660174f9d1a18146c914b4dadc8a431546af3138392e20af3b84"
+      "bytes": 256029,
+      "sha256": "05a4146a716132614769026a1e990393c8aefad674c9cb6f812095db6efe0ffb"
     }
   },
   "qa": {
     "compile": "passed",
-    "review_status": "reviewed",
+    "review_status": "pending",
     "checks": [
       "Đã đo khung đỏ ở cả hai PDF: rộng 194 mm, chữ 20 pt, chiều cao giảm 1 mm so với lần build trước. Đã đối chiếu thứ tự câu trên từng trang.",
       "Đối chiếu với Hình 1 và Hình 2 trong Word: câu 3 có tiệm cận xiên liền và đường dóng đứt, câu 4 có hai tiệm cận liền.",

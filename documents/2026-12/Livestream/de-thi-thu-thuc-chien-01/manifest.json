@@ -226,19 +226,19 @@
     "de": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-01/ĐỀ THI THỬ THỰC CHIẾN 01 - ĐỀ.pdf",
       "pages": 5,
-      "bytes": 3055569,
-      "sha256": "eb85e9b770b0e4750091fe04322190fbb1eab6bb5570852ecee201770c17a63f"
+      "bytes": 2998537,
+      "sha256": "eebf85797a886aac4f01f8bb843d3378b0f36af9e0778863c8700cc0cf7bcc98"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-01/ĐỀ THI THỬ THỰC CHIẾN 01 - ĐỀ CÁCH.pdf",
       "pages": 10,
-      "bytes": 3080266,
-      "sha256": "3dd429fe29a9515fc5e60f473136a35ec631d6f24b0a12a3664b78364ff80d3c"
+      "bytes": 3023805,
+      "sha256": "6da43e630c938d3f5ba11c0231cd38e70f7cf3ec4fd214f6c084c76133da0d6f"
     }
   },
   "qa": {
     "compile": "passed",
-    "review_status": "reviewed",
+    "review_status": "pending",
     "checks": [
       "Đã đo khung đỏ ở cả hai PDF: rộng 194 mm, chữ 20 pt, chiều cao giảm 1 mm so với lần build trước. Đã đối chiếu thứ tự câu trên từng trang.",
       "Đã đối chiếu thứ tự 12/4/6 câu, header, footer trên mọi trang và đoạn xem lại record ở trang cuối của cả hai bản.",
