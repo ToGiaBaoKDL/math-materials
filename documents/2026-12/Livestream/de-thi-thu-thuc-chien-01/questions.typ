@@ -2,6 +2,7 @@
 #import "/templates/exam.typ": exam-question, exam-section, exam-table
 
 #import "/templates/writing.typ": writing-space
+#import "/templates/thuc-chien.typ": solution-top-gap
 
 #let questions(variant) = {
 
@@ -11,7 +12,7 @@
     if variant == "de-cach" {
       block(width: 100%, breakable: false, above: 2mm)[
         #block(width: 100%, prompt(number, body, ..args))
-        #writing-space(writing-lines, gap: 8mm, heading-gap: 1.5mm, above: if number < 8 and writing-lines <= 3 { 6mm } else { 2mm })
+        #writing-space(writing-lines, gap: 8mm, first-gap: 5mm, heading-gap: 1.5mm, above: solution-top-gap)
       ]
     } else {
       prompt(number, body, ..args)

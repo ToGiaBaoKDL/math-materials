@@ -1,15 +1,15 @@
 #import "components.typ": solution-heading
 #import "theme.typ": palette, writing-style
 
-#let writing-space(lines, gap: writing-style.ruled-gap, heading-gap: 3mm, above: writing-style.solution-gap) = block(
+#let writing-space(lines, gap: writing-style.ruled-gap, first-gap: auto, heading-gap: 3mm, above: writing-style.solution-gap) = block(
   width: 100%,
   breakable: true,
   above: above,
   below: 0pt,
 )[
   #solution-heading(below: heading-gap)
-  #for _ in range(calc.max(lines, int(sys.inputs.at("min-writing-lines", default: "0")))) {
-    block(width: 100%, height: gap, above: 0pt, below: 0pt, align(bottom, line(
+  #for i in range(calc.max(lines, int(sys.inputs.at("min-writing-lines", default: "0")))) {
+    block(width: 100%, height: if i == 0 and first-gap != auto { first-gap } else { gap }, above: 0pt, below: 0pt, align(bottom, line(
       length: 100%,
       stroke: writing-style.ruled-width + palette.ink.transparentize(100% - writing-style.ruled-opacity),
     )))

@@ -147,9 +147,11 @@
   folio-width: footer-style.folio-width,
   folio-right-inset: none,
   folio-size: footer-style.folio-size,
+  folio-offset: 0pt,
   match-diagonal: false,
   strip-height: footer-style.strip-height,
   caption-align: left,
+  caption-gap: 2 * footer-style.rule-gap,
   caption-page-center: false,
   caption-offset: 0mm,
   caption-x-offset: 0mm,
@@ -163,7 +165,7 @@
   let strip-height = if match-diagonal { bar-top } else { strip-height }
   let right-inset = if folio-right-inset == none { inset.right } else { folio-right-inset }
   let folio-left = size.width - right-inset - folio-width
-  let caption-width = folio-left - foot.caption-left - 2 * foot.rule-gap
+  let caption-width = folio-left - foot.caption-left - caption-gap
   let caption-label = fitted-label(caption, caption-width, foot.caption-size)
   let text-x = if caption-page-center { (size.width - caption-width) / 2 } else { foot.caption-left }
   let rule-left = text-x + measure(caption-label).width + foot.rule-gap
@@ -197,7 +199,7 @@
         height: foot.rule-height,
       ))
     }
-    #place(top + right, dx: -right-inset, dy: bar-top + caption-offset, block(width: folio-width, height: foot.bar-height, align(
+    #place(top + right, dx: -right-inset, dy: bar-top + caption-offset + folio-offset, block(width: folio-width, height: foot.bar-height, align(
       right + horizon,
       text(size: folio-size, top-edge: "bounds", bottom-edge: "bounds", if folio == none {
         [Trang #number/#total]

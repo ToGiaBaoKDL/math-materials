@@ -3,7 +3,7 @@
   <defs><clipPath id="plot"><rect width="294" height="308"/></clipPath></defs>
   <g clip-path="url(#plot)">
     <path d="M 101.25,157.5 V 224 H 134.5 M 134.5,91 H 167.75 V 157.5" fill="none" stroke="#424242" stroke-width="2" stroke-dasharray="6 4"/>
-    <path d="M 0,292 L 292,0" fill="none" stroke="#353535" stroke-width="2.3"/>
+    <path d="M 0,292 L 292,0" fill="none" stroke="#C00000" stroke-width="1.65" stroke-dasharray="7 5"/>
   <path d="M 0.00,300.22
          C 11.33,289.58 22.67,279.09 34.00,269.00
          C 45.00,259.20 56.00,249.71 67.00,241.38
@@ -25,7 +25,7 @@
          C 189.00,83.02 195.00,78.88 201.00,74.38
          C 212.33,65.88 223.67,56.09 235.00,46.00
          C 245.00,37.09 255.00,27.88 265.00,18.53
-         C 271.67,12.29 278.33,6.00 285.00,-0.35" fill="none" stroke="#363636" stroke-width="2.3"/>
+         C 271.67,12.29 278.33,6.00 285.00,-0.35" fill="none" stroke="#C00000" stroke-width="3.4"/>
   </g>
   <path d="M 0,157.5 H 294 M 134.5,308 V 0" fill="none" stroke="#181818" stroke-width="1.8"/>
   <path d="M 294,157.5 l -19,4.75 v -9.5 Z M 134.5,0 l 4.75,19 h -9.5 Z" fill="#181818"/>

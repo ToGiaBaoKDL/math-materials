@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "id": "de-thi-thu-thuc-chien-04",
+  "kind": "livestream",
+  "received_date": "2026-12-10",
+  "status": "implemented",
+  "metadata": {
+    "title": "ĐỀ THI THỬ THỰC CHIẾN - ĐỀ 04",
+    "subject": "Toán 12",
+    "exam_code": "04",
+    "school": "THPT Nhữ Văn Lan – Hải Phòng"
+  },
+  "scope": {
+    "has_questions": true,
+    "has_solutions": false,
+    "questions": 22
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Livestream/de-thi-thu-thuc-chien-04/source.docx",
+      "original_name": "ĐỀ 04 - ĐỀ THI THỬ HK1 TOÁN 12.docx",
+      "bytes": 383436,
+      "sha256": "2aec81fb3d3ead316b70ff6b65b6334a0da58a92d48767150b9991708aead4ee"
+    }
+  ],
+  "content_mapping": [
+    {
+      "id": "I-1",
+      "role": "question",
+      "source": {
+        "body_block": 9,
+        "end_block_exclusive": 12
+      }
+    },
+    {
+      "id": "I-2",
+      "role": "question",
+      "source": {
+        "body_block": 12,
+        "end_block_exclusive": 14
+      }
+    },
+    {
+      "id": "I-3",
+      "role": "question",
+      "source": {
+        "body_block": 14,
+        "end_block_exclusive": 16
+      }
+    },
+    {
+      "id": "I-4",
+      "role": "question",
+      "source": {
+        "body_block": 16,
+        "end_block_exclusive": 18
+      }
+    },
+    {
+      "id": "I-5",
+      "role": "question",
+      "source": {
+        "body_block": 18,
+        "end_block_exclusive": 20
+      }
+    },
+    {
+      "id": "I-6",
+      "role": "question",
+      "source": {
+        "body_block": 20,
+        "end_block_exclusive": 24
+      }
+    },
+    {
+      "id": "I-7",
+      "role": "question",
+      "source": {
+        "body_block": 24,
+        "end_block_exclusive": 28
+      }
+    },
+    {
+      "id": "I-8",
+      "role": "question",
+      "source": {
+        "body_block": 28,
+        "end_block_exclusive": 30
+      }
+    },
+    {
+      "id": "I-9",
+      "role": "question",
+      "source": {
+        "body_block": 30,
+        "end_block_exclusive": 32
+      }
+    },
+    {
+      "id": "I-10",
+      "role": "question",
+      "source": {
+        "body_block": 32,
+        "end_block_exclusive": 35
+      }
+    },
+    {
+      "id": "I-11",
+      "role": "question",
+      "source": {
+        "body_block": 35,
+        "end_block_exclusive": 40
+      }
+    },
+    {
+      "id": "I-12",
+      "role": "question",
+      "source": {
+        "body_block": 40,
+        "end_block_exclusive": 44
+      }
+    },
+    {
+      "id": "II-1",
+      "role": "question",
+      "source": {
+        "body_block": 45,
+        "end_block_exclusive": 51
+      }
+    },
+    {
+      "id": "II-2",
+      "role": "question",
+      "source": {
+        "body_block": 51,
+        "end_block_exclusive": 58
+      }
+    },
+    {
+      "id": "II-3",
+      "role": "question",
+      "source": {
+        "body_block": 58,
+        "end_block_exclusive": 63
+      }
+    },
+    {
+      "id": "II-4",
+      "role": "question",
+      "source": {
+        "body_block": 63,
+        "end_block_exclusive": 69
+      }
+    },
+    {
+      "id": "III-1",
+      "role": "question",
+      "source": {
+        "body_block": 70,
+        "end_block_exclusive": 73
+      }
+    },
+    {
+      "id": "III-2",
+      "role": "question",
+      "source": {
+        "body_block": 73,
+        "end_block_exclusive": 76
+      }
+    },
+    {
+      "id": "III-3",
+      "role": "question",
+      "source": {
+        "body_block": 76,
+        "end_block_exclusive": 78
+      }
+    },
+    {
+      "id": "III-4",
+      "role": "question",
+      "source": {
+        "body_block": 78,
+        "end_block_exclusive": 79
+      }
+    },
+    {
+      "id": "III-5",
+      "role": "question",
+      "source": {
+        "body_block": 79,
+        "end_block_exclusive": 80
+      }
+    },
+    {
+      "id": "III-6",
+      "role": "question",
+      "source": {
+        "body_block": 80,
+        "end_block_exclusive": 82
+      }
+    }
+  ],
+  "variants": {
+    "de": {
+      "filename": "ĐỀ THI THỬ THỰC CHIẾN 04 - ĐỀ.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "ĐỀ THI THỬ THỰC CHIẾN 04 - ĐỀ CÁCH.pdf",
+      "inputs": {
+        "variant": "de-cach",
+        "min-writing-lines": "2"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Livestream",
+    "filenames": {
+      "de": "ĐỀ THI THỬ THỰC CHIẾN 04 - ĐỀ.pdf",
+      "de-cach": "ĐỀ THI THỬ THỰC CHIẾN 04 - ĐỀ CÁCH.pdf"
+    }
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-04/ĐỀ THI THỬ THỰC CHIẾN 04 - ĐỀ.pdf",
+      "pages": 5,
+      "bytes": 225420,
+      "sha256": "e5afb708845890c424c368d9ea982c09ce6822bc018140cda1ca696808029500"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-04/ĐỀ THI THỬ THỰC CHIẾN 04 - ĐỀ CÁCH.pdf",
+      "pages": 8,
+      "bytes": 244371,
+      "sha256": "c1c29083273400d5f9e627b476271b687554066fa3282aa62b9905ca52c286ba"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "pending"
+  },
+  "provenance": {
+    "formula_review": "I.4: công thức OLE AC không khớp hình hiển thị MathType; dùng biểu thức hiển thị (3x+1)/(x−1). I.3: đọc bảy công thức WMF độc lập."
+  }
+}
