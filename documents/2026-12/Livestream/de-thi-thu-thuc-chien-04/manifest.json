@@ -232,9 +232,9 @@
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Livestream/de-thi-thu-thuc-chien-04/ĐỀ THI THỬ THỰC CHIẾN 04 - ĐỀ CÁCH.pdf",
-      "pages": 8,
-      "bytes": 244371,
-      "sha256": "c1c29083273400d5f9e627b476271b687554066fa3282aa62b9905ca52c286ba"
+      "pages": 10,
+      "bytes": 250562,
+      "sha256": "fd3cba6d78d7755595ddcaf155a3ace00adafa633bca39b8d336d98be40349a8"
     }
   },
   "qa": {

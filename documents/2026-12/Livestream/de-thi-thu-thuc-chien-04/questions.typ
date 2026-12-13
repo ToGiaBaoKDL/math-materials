@@ -130,7 +130,8 @@ Khoảng biến thiên của mẫu số liệu ghép nhóm là], answers: (
     [Số trung bình của mẫu số liệu ghép nhóm là $145$.],
     [Khoảng tứ phân vị của mẫu số liệu ghép nhóm gần bằng $"79,17"$.],
     [Độ lệch chuẩn của mẫu số liệu ghép nhóm gần bằng $"55,68"$.],
-  ), writing-gap: 6mm, writing-lines: 5)
+  ), writing-lines: 5)
+  finish-page()
 
   {
     set par(justify: false)
@@ -143,7 +144,7 @@ Khoảng biến thiên của mẫu số liệu ghép nhóm là], answers: (
       [Đường thẳng đi qua hai điểm cực trị có phương trình là $y = 2 x + 1$.],
       [Hàm số nghịch biến trên khoảng $lr(( -2 ";" 2 ))$.],
       [Trong bốn giá trị $a "," b "," c "," d$ có đúng hai giá trị dương.],
-    ), writing-gap: 6mm, writing-lines: 5)
+    ), writing-lines: 5)
   }
   finish-page()
 
@@ -152,7 +153,8 @@ Khoảng biến thiên của mẫu số liệu ghép nhóm là], answers: (
     [Đồ thị $lr(( C ))$ có tiệm cận ngang là đường thẳng $x = - 1$.],
     [Đường thẳng $y = x + 1$ là tiệm cận xiên của đồ thị $lr(( C ))$.],
     [Hàm số nghịch biến trên khoảng $lr(( - 4 ";" - 1 ))$ và $lr(( - 1 ";" 2 ))$.],
-  ), writing-gap: 6mm, writing-lines: 7)
+  ), writing-lines: 7)
+  finish-page()
 
   q(4, [Biết hàm số $y = f lr(( x )) = frac(x + a, x + 1)$ ($a$ là số thực cho trước và $a ≠ 1$ ) có đồ thị như hình vẽ bên dưới.
 
@@ -162,7 +164,7 @@ Khoảng biến thiên của mẫu số liệu ghép nhóm là], answers: (
     [$limits(max)_([ 0 ";" 3 ]) f lr(( x )) = frac(1, 3)$ đạt được khi $x = 3$.],
     [Số đường thẳng cắt đồ thị $f lr(( x ))$ tại những điểm tọa độ nguyên là 6.],
     [$f' lr(( x )) > 0 "," ∀ x ≠ - 1$ và hàm số không có điểm cực trị],
-  ), writing-gap: 6mm, writing-lines: 7)
+  ), writing-lines: 7)
   finish-page()
 
   exam-section("III", [TRẮC NGHIỆM TRẢ LỜI NGẮN], instruction: [Thí sinh trả lời từ câu 1 đến câu 6.])
