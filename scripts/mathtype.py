@@ -177,6 +177,8 @@ def render(n):
             0xEF00: "",
             0xEF01: "",
             0xEF02: "",
+            0xEF04: "",
+            0xEF0A: "",
             0xEC07: "|",
             0xEC08: "|",
             0x2026: "dots.h",
@@ -250,6 +252,8 @@ def render(n):
             return "integral " + cs[0]
         if s == 15 and v in (49, 113) and len(cs) == 4 and cs[3] == "∫":
             return "integral_(" + cs[1] + ")^(" + cs[2] + ") " + cs[0]
+        if s == 16 and v == 112 and len(cs) == 4 and cs[3] == "∑":
+            return "sum_(" + cs[1] + ")^(" + cs[2] + ") " + cs[0]
         if s == 21 and v == 48 and len(cs) == 4 and cs[3] == "|":
             return cs[0] + " bar.v_(" + cs[1] + ")^(" + cs[2] + ")"
         if s == 21 and v == 48 and len(cs) == 4 and not cs[0] and cs[3] == "A":
