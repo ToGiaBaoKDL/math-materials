@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "id": "quang-ninh-12-ck1-ma-0101-26-27",
+  "kind": "exam",
+  "received_date": "2026-12-18",
+  "status": "implemented",
+  "metadata": {
+    "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I – SỞ GD&ĐT QUẢNG NINH – MÃ 0101",
+    "department": "Sở Giáo dục và Đào tạo Quảng Ninh",
+    "exam_code": "0101",
+    "subject": "Toán 12",
+    "school_year": "2026–2027",
+    "duration_minutes": 90
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-1.jpg",
+      "original_name": "page_1.jpg",
+      "page": 1,
+      "role": "question",
+      "bytes": 210776,
+      "sha256": "cc406df863b7e75d086f75eeb60af916f3df6d968e547f5003cd9edb3fcc2a14"
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-2.jpg",
+      "original_name": "page_2.jpg",
+      "page": 2,
+      "role": "question",
+      "bytes": 270846,
+      "sha256": "5f69eb039b9480d9c6170b6c9793b3579bd115c1d16f5dd319cada868df32a12"
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-3.jpg",
+      "original_name": "page_3.jpg",
+      "page": 3,
+      "role": "question",
+      "bytes": 292605,
+      "sha256": "ca0835321e9a343af3957a24ee61054303f407b4b6f6d52c3f47475f530076b0"
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-4.jpg",
+      "original_name": "page_4.jpg",
+      "page": 4,
+      "role": "question",
+      "bytes": 124650,
+      "sha256": "e06e5b763ccc018cf5445096397e69b39a6eb016487e3c8ed1efd69c0e4e38bb"
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/dap-an-1.jpg",
+      "original_name": "page_5.jpg",
+      "page": 1,
+      "role": "solution",
+      "bytes": 228521,
+      "sha256": "150f3309c84484d8804aab1d39b83aafc1a9f82d11353394bc131d6644e34f2e"
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/dap-an-2.jpg",
+      "original_name": "page_6.jpg",
+      "page": 2,
+      "role": "solution",
+      "bytes": 241834,
+      "sha256": "fa08a18fb237ed13334f4704003abf0631d2179d81472f7e0fc23bc6642529e7"
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/dap-an-3.jpg",
+      "original_name": "page_7.jpg",
+      "page": 3,
+      "role": "solution",
+      "bytes": 175417,
+      "sha256": "5ebf57960875d68353d6f72d8dda32b87c8f1f43ca42f35ba3adebb4c764eda1"
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/source.pdf",
+      "original_name": "source.pdf",
+      "pages": 5,
+      "bytes": 1267348,
+      "sha256": "9d8034e0a2fa80c1568fb5189de5921874e322439e4328bbfacaad508829c745",
+      "derivation": "Bốn trang ảnh đề gốc theo thứ tự in. Trang 5 ghép tiêu đề và riêng hàng 0101 cùng tiêu đề cột của ba phần từ dap-an-1.jpg đến dap-an-3.jpg."
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true,
+    "questions": 22,
+    "question_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "answer_key_only": true,
+    "answer_codes": [
+      "0101"
+    ]
+  },
+  "variants": {
+    "de-dap-an": {
+      "filename": "de-dap-an.pdf",
+      "inputs": {
+        "variant": "de-dap-an"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Đề thi",
+    "filenames": {
+      "de-dap-an": "QUANG-NINH-12-CK1-MA-0101-26-27 - ĐỀ + ĐÁP ÁN.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "I-1",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 1,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-1.jpg",
+        "has_figure": true,
+        "figure": "cubic"
+      }
+    },
+    {
+      "id": "I-2",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 2,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-1.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-3",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 3,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-1.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-4",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 4,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-1.jpg",
+        "has_figure": true,
+        "figure": "rational"
+      }
+    },
+    {
+      "id": "I-5",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 5,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-1.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-6",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 6,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-1.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-7",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 7,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-1.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-8",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 8,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-1.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-9",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 9,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-1.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-10",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 10,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-2.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-11",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 11,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-2.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-12",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 12,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-2.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-dap-an",
+      "role": "solution",
+      "source": {
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/dap-an-1.jpg",
+        "page": 1,
+        "section": "I",
+        "exam_code": "0101"
+      }
+    },
+    {
+      "id": "II-1",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 1,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-2.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "II-2",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 2,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-2.jpg",
+        "has_figure": true,
+        "figure": "classroom"
+      }
+    },
+    {
+      "id": "II-3",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 3,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-2.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "II-4",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 4,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-3.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "II-dap-an",
+      "role": "solution",
+      "source": {
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/dap-an-2.jpg",
+        "page": 2,
+        "section": "II",
+        "exam_code": "0101"
+      }
+    },
+    {
+      "id": "III-1",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 1,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-3.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-2",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 2,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-3.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-3",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 3,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-3.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-4",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 4,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-3.jpg",
+        "has_figure": true,
+        "figure": "tide"
+      }
+    },
+    {
+      "id": "III-5",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 5,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-3.jpg",
+        "has_figure": true,
+        "figure": "frame"
+      }
+    },
+    {
+      "id": "III-6",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 6,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-4.jpg",
+        "has_figure": true,
+        "figure": "drone"
+      }
+    },
+    {
+      "id": "III-dap-an",
+      "role": "solution",
+      "source": {
+        "path": "assets/sources/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/dap-an-3.jpg",
+        "page": 3,
+        "section": "III",
+        "exam_code": "0101"
+      }
+    }
+  ],
+  "provenance": {
+    "answer_key": {
+      "I": [
+        "B",
+        "C",
+        "A",
+        "D",
+        "B",
+        "A",
+        "C",
+        "D",
+        "A",
+        "C",
+        "B",
+        "D"
+      ],
+      "II": [
+        "SSĐĐ",
+        "ĐSĐS",
+        "ĐSĐS",
+        "ĐĐĐS"
+      ],
+      "III": [
+        "14,2",
+        "0,57",
+        "4,47",
+        "25",
+        "124",
+        "146"
+      ]
+    },
+    "selection": "Giữ nguyên mã 0101 in trên bốn trang đề. Chỉ lấy hàng 0101 trong ba bảng đáp án của 24 mã đề, không có lời giải chi tiết."
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "reviewed",
+    "content_review": "Đối chiếu bốn trang đề và riêng dòng 0101 trên cả ba bảng đáp án. Kiểm tra văn bản PDF theo thứ tự 12 phương án, 16 ý đúng sai và 6 đáp số. Mỗi đáp án cùng trang với câu hỏi.",
+    "figure_review": "Đã rà sáu hình vector, gồm hai đồ thị hàm số, phòng học, đồ thị mực nước, tứ diện và đường bay của drone. Ba bảng số liệu được dàn lại từ nguồn.",
+    "layout_review": "Đã xem đủ 6 trang A4, kiểm tra font nhúng, biên chữ, mã đề và số trang. Không có cảnh báo khoảng trắng từ 25 mm."
+  },
+  "outputs": {
+    "de-dap-an": {
+      "pdf": "assets/targets/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-dap-an.pdf",
+      "pages": 6,
+      "bytes": 303117,
+      "sha256": "7dd464218099b5ba985d3b80e885898c24055ddefbe06ce1e42db76c9b88c01d"
+    }
+  }
+}
