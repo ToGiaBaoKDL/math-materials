@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "id": "th-chu-de-5-ky-thuat-toa-do-hoa",
+  "kind": "tinh-hoa",
+  "received_date": "2026-12-18",
+  "status": "implemented",
+  "metadata": {
+    "title": "CHỦ ĐỀ 5: KỸ THUẬT TỌA ĐỘ HÓA",
+    "lesson": 5,
+    "topic": "TOÁN THỰC TẾ HÀM SỐ",
+    "homework": true
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Chuyên đề/th-chu-de-5-ky-thuat-toa-do-hoa/source.docx",
+      "original_name": "CHỦ ĐỀ 5 - KỸ THUẬT TỌA ĐỘ HÓA.docx",
+      "bytes": 2658644,
+      "sha256": "1209408e9ec2867c5b436e3feff1be7fd68ca854087ec18cdac82cf2d2046416",
+      "word_reported_pages": 18
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true,
+    "questions": 12,
+    "worked_examples": 5,
+    "practice_questions": 7
+  },
+  "variants": {
+    "de": {
+      "filename": "CHỦ ĐỀ 5 - KỸ THUẬT TỌA ĐỘ HÓA - ĐỀ.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "CHỦ ĐỀ 5 - KỸ THUẬT TỌA ĐỘ HÓA - ĐỀ CÁCH.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    },
+    "dap-an": {
+      "filename": "CHỦ ĐỀ 5 - KỸ THUẬT TỌA ĐỘ HÓA - ĐÁP ÁN.pdf",
+      "inputs": {
+        "variant": "dap-an"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Chuyên đề",
+    "filenames": {
+      "de": "CHỦ ĐỀ 5 - KỸ THUẬT TỌA ĐỘ HÓA - ĐỀ.pdf",
+      "de-cach": "CHỦ ĐỀ 5 - KỸ THUẬT TỌA ĐỘ HÓA - ĐỀ CÁCH.pdf",
+      "dap-an": "CHỦ ĐỀ 5 - KỸ THUẬT TỌA ĐỘ HÓA - ĐÁP ÁN.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "ly-thuyet-phuong-phap",
+      "role": "source",
+      "source": {
+        "body_block": 1,
+        "end_block_exclusive": 6
+      }
+    },
+    {
+      "id": "ly-thuyet-duong-thang",
+      "role": "source",
+      "source": {
+        "body_block": 6,
+        "end_block_exclusive": 34,
+        "figures": [
+          "image4.png",
+          "image20.png"
+        ]
+      }
+    },
+    {
+      "id": "ly-thuyet-duong-tron",
+      "role": "source",
+      "source": {
+        "body_block": 35,
+        "end_block_exclusive": 41,
+        "figures": [
+          "image48.png"
+        ]
+      }
+    },
+    {
+      "id": "ly-thuyet-elip",
+      "role": "source",
+      "source": {
+        "body_block": 41,
+        "end_block_exclusive": 53,
+        "figures": [
+          "image57.png"
+        ]
+      }
+    },
+    {
+      "id": "ly-thuyet-hypebol",
+      "role": "source",
+      "source": {
+        "body_block": 54,
+        "end_block_exclusive": 60,
+        "figures": [
+          "image81.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-1",
+      "role": "question",
+      "source": {
+        "body_block": 62,
+        "solution_block": 64,
+        "end_block_exclusive": 81,
+        "figures": [
+          "image110.emf",
+          "image111.emf"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-2",
+      "role": "question",
+      "source": {
+        "body_block": 81,
+        "solution_block": 83,
+        "end_block_exclusive": 99,
+        "figures": [
+          "image140.png",
+          "image155.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-3",
+      "role": "question",
+      "source": {
+        "body_block": 99,
+        "solution_block": 101,
+        "end_block_exclusive": 117,
+        "figures": [
+          "image159.png",
+          "image160.png",
+          "image161.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-4",
+      "role": "question",
+      "source": {
+        "body_block": 119,
+        "solution_block": 121,
+        "end_block_exclusive": 126,
+        "figures": [
+          "image178.jpeg"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-5",
+      "role": "question",
+      "source": {
+        "body_block": 126,
+        "solution_block": 128,
+        "end_block_exclusive": 136,
+        "figures": [
+          "image191.png",
+          "image192.png",
+          "image194.png",
+          "image205.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-1",
+      "role": "question",
+      "source": {
+        "body_block": 138,
+        "solution_block": 140,
+        "end_block_exclusive": 151,
+        "figures": [
+          "para139_vml",
+          "image247.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-2",
+      "role": "question",
+      "source": {
+        "body_block": 151,
+        "solution_block": 153,
+        "end_block_exclusive": 167,
+        "figures": [
+          "image260.jpeg",
+          "image261.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-3",
+      "role": "question",
+      "source": {
+        "body_block": 167,
+        "solution_block": 170,
+        "end_block_exclusive": 177,
+        "figures": [
+          "image274.png",
+          "image275.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-4",
+      "role": "question",
+      "source": {
+        "body_block": 177,
+        "solution_block": 181,
+        "end_block_exclusive": 202,
+        "figures": [
+          "image283.png",
+          "image284.png",
+          "image294.png",
+          "image315.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-5",
+      "role": "question",
+      "source": {
+        "body_block": 202,
+        "solution_block": 210,
+        "end_block_exclusive": 226,
+        "figures": [
+          "image320.png",
+          "image338.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-6",
+      "role": "question",
+      "source": {
+        "body_block": 226,
+        "solution_block": 228,
+        "end_block_exclusive": 245,
+        "figures": [
+          "image383.emf",
+          "image385.emf",
+          "image386.emf"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-7",
+      "role": "question",
+      "source": {
+        "body_block": 245,
+        "solution_block": 247,
+        "end_block_exclusive": 256,
+        "figures": [
+          "image405.png",
+          "image406.png",
+          "image409.png"
+        ]
+      }
+    }
+  ],
+  "provenance": {
+    "mathtype_objects": 400,
+    "mathtype_preview_pairs_matching": 392,
+    "wmf_dsmt_inline": {
+      "image337.wmf": "Ký hiệu độ dài l ở đoạn [209] câu 5 BTTL, giải mã trực tiếp MTEF trong WMF.",
+      "para139_vml": "Hình vẽ VML ở đoạn [139] câu 1 BTTL gồm các đoạn thẳng và 8 nhãn OLE/WMF K, A, C, B, P, Q, E, F."
+    },
+    "source_discrepancies": {
+      "ly-thuyet-elip": "Tiêu đề mục 3 trong nguồn ghi \"3. Phương trình Eip\" (thiếu chữ l).",
+      "bai-hoc-1": "Đề bài lặp từ \"hai hai bức tường\" và không có dấu chấm cuối câu.",
+      "bai-hoc-2": "Dòng \"Trả lời: 5,59\" đặt ngay trước \"Lời giải\" ở đoạn [83] trong nguồn được đưa lên đầu lời giải bản đáp án để không lộ đáp số ở bản đề/đề cách. Lời giải ghi \"Ra rút ra\" thay vì \"Ta rút ra\".",
+      "bai-hoc-4": "Tọa độ M(a; -3/25 x^2 + 48) ghi x^2 thay vì a^2.",
+      "bai-hoc-5": "Bảng biến thiên image205.png ghi dấu S'(a) là - 0 + nhưng chiều biến thiên S(a) đi lên tới S(2√6/3) rồi đi xuống.",
+      "tu-luyen-1": "Đề gọi T là chiều dài ngắn nhất của cây sào và hỏi T^2; lời giải viết T = PQ^2 rồi kết luận T^2 là 125.",
+      "tu-luyen-3": "Đề không có phương án trắc nghiệm nhưng đầu lời giải ghi \"Chọn B\".",
+      "tu-luyen-4": "Đoạn [194] thiếu dấu ngoặc đóng ở \"(đúng với mọi a ∈ (0; 5].\".",
+      "tu-luyen-5": "Nguồn ghi “bắc một câu cầu” và dùng ký hiệu >= gõ thường. Đã ghép dấu chấm ở đoạn [216] vào cuối câu trước.",
+      "tu-luyen-6": "Lời giải ghi \"Xét ta giác\" và \"Vậy khoảng đường chạy ngắn nhất là:\".",
+      "tu-luyen-7": "Hình image409.png đặt nhãn h dưới nửa trục từ O đến đáy phải.",
+      "bai-hoc-3": "Dòng biến đổi ở đoạn [115] thiếu hệ số 2 so với [114]. Giữ nguyên hai biểu thức và đáp án 67,3 của nguồn. Khung đáp án chỉ xuất hiện một lần dù XML chứa cả bản chính và bản dự phòng."
+    }
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-5-ky-thuat-toa-do-hoa/CHỦ ĐỀ 5 - KỸ THUẬT TỌA ĐỘ HÓA - ĐỀ.pdf",
+      "pages": 9,
+      "bytes": 1108954,
+      "sha256": "6c4a96cf7892837ed98ebd18e6abf10a080ea7dd8a36f20ae2c5cade2e1a0d3f"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-5-ky-thuat-toa-do-hoa/CHỦ ĐỀ 5 - KỸ THUẬT TỌA ĐỘ HÓA - ĐỀ CÁCH.pdf",
+      "pages": 15,
+      "bytes": 1138438,
+      "sha256": "7f9685c6759993190676635cd2c5247406c79079757f9fa0a8012d777f6e9cbe"
+    },
+    "dap-an": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-5-ky-thuat-toa-do-hoa/CHỦ ĐỀ 5 - KỸ THUẬT TỌA ĐỘ HÓA - ĐÁP ÁN.pdf",
+      "pages": 19,
+      "bytes": 1335134,
+      "sha256": "e41433d01e434ddda352153593e9b2ec039db1507adf8ea11445ef20fd8a8c50"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "reviewed",
+    "content_review": "Đã đối chiếu lý thuyết, 5 bài vận dụng, 7 bài tự luyện và lời giải với Word, gồm chữ đậm, chữ nghiêng, gạch đầu dòng và các công thức trích từ 400 đối tượng MathType. Đã chỉnh khoảng cách chữ và dấu câu. Các bất nhất về toán và cách dùng từ của nguồn được giữ lại và ghi trong provenance.source_discrepancies.",
+    "figure_review": "Đã rà 35 tham chiếu hình trong Word, gồm ảnh, sơ đồ, bảng biến thiên và nhóm hình VML. Đã kiểm tra nhãn của 5 hình EMF, tỉ lệ trục, vị trí các nhãn hình bóng rổ và sân vận động. Năm kích thước trên ảnh ô tô được đặt lại bằng chữ vector.",
+    "layout_review": "Đề 9 trang, đề cách 15 trang, đáp án 19 trang. Ba trang lý thuyết chung. Đề cách có một câu mỗi trang sau phần lý thuyết. Đã rà các trang PDF, biên chữ, thứ tự câu hỏi và lời giải, đầu trang, chân trang, số trang và font nhúng. Không có cảnh báo khoảng trắng từ 25 mm. Trang 10 của đề cách có phần đề câu 2 tự luyện căn đều hai lề, hình công viên căn giữa bên dưới và 14 dòng viết lời giải."
+  }
+}

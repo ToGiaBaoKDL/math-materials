@@ -178,6 +178,7 @@ def render(n):
             0xEF01: "",
             0xEF02: "",
             0xEF04: "",
+            0xEF08: "",
             0xEF0A: "",
             0xEC07: "|",
             0xEC08: "|",
@@ -211,6 +212,9 @@ def render(n):
         if s == 9 and v == 18 and len(cs) == 3 and cs[1:] == ["[", ")"]:
             # Mixed bracket fence: explicit delimiter slots encode [a; b).
             return "lr([ " + cs[0] + " ))"
+        if s == 9 and v == 48 and len(cs) == 3 and cs[1:] == ["(", "]"]:
+            # Mixed bracket fence: explicit delimiter slots encode (a; b].
+            return "lr(( " + cs[0] + " ])"
         if 0 <= s <= 9:
             if s == 4:
                 return "abs(" + cs[0] + ")"
@@ -218,6 +222,10 @@ def render(n):
                 inn = c[0]
                 rows = inn["children"] if inn["type"] in ("pile", "matrix") else [inn]
                 return "cases(" + ", ".join("display(" + render(x) + ")" for x in rows) + ")"
+            if s == 2 and v == 2:
+                inn = c[0]
+                rows = inn["children"] if inn["type"] in ("pile", "matrix") else [inn]
+                return "cases(reverse: #true, " + ", ".join("display(" + render(x) + ")" for x in rows) + ")"
             if s == 3 and v == 1:
                 return "lr(bracket.l " + cs[0] + " )"
             if v != 3:
@@ -314,7 +322,7 @@ def normalize(v):
     v = re.sub(r"(?<![a-z])m i n(?![a-z])", "min", v)
     v = re.sub(r"(?<![a-z])m a x(?![a-z])", "max", v)
     v = v.replace("c o n s t", '"const"').replace("C o s", "cos")
-    for fn in ["cos", "sin", "tan", "min", "max"]:
+    for fn in ["arctan", "cos", "sin", "tan", "min", "max"]:
         v = v.replace(" ".join(fn), fn)
         v = re.sub(r'"' + fn + r'(\d+)"', fn + r" \1", v)
     v = re.sub(r'(\d+)\s+","\s+(\d+)', r'"\1,\2"', v)
