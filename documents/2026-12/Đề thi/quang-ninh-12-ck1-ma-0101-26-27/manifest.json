@@ -423,16 +423,16 @@
   "qa": {
     "compile": "passed",
     "review_status": "reviewed",
-    "content_review": "Đối chiếu bốn trang đề và riêng dòng 0101 trên cả ba bảng đáp án. Kiểm tra văn bản PDF theo thứ tự 12 phương án, 16 ý đúng sai và 6 đáp số. Mỗi đáp án cùng trang với câu hỏi.",
+    "content_review": "Đã đối chiếu 22 câu với 4 ảnh đề gốc. Trang 6 khớp hàng mã 0101 của cả ba bảng đáp án gốc, gồm 12 lựa chọn, 16 ý đúng sai và 6 đáp số.",
     "figure_review": "Đã rà sáu hình vector, gồm hai đồ thị hàm số, phòng học, đồ thị mực nước, tứ diện và đường bay của drone. Ba bảng số liệu được dàn lại từ nguồn.",
-    "layout_review": "Đã xem đủ 6 trang A4, kiểm tra font nhúng, biên chữ, mã đề và số trang. Không có cảnh báo khoảng trắng từ 25 mm."
+    "layout_review": "Đã kiểm tra 6 trang A4, mã đề 0101 và số trang. Cả 22 câu đều nằm trọn trên từng trang. Cuối trang 3 chừa 30,7 mm trước chân trang để câu 4 phần II và bảng số liệu cùng nằm trên trang 4. Trang 6 có ba bảng đáp án, phần II trình bày mỗi câu một hàng theo bốn cột a–d."
   },
   "outputs": {
     "de-dap-an": {
       "pdf": "assets/targets/2026-12/Đề thi/quang-ninh-12-ck1-ma-0101-26-27/de-dap-an.pdf",
       "pages": 6,
-      "bytes": 303117,
-      "sha256": "7dd464218099b5ba985d3b80e885898c24055ddefbe06ce1e42db76c9b88c01d"
+      "bytes": 314131,
+      "sha256": "b45f6b2eddb14bf8eed2f46dd6bb364d3b37ef8ff477838bc8be1018609bf97c"
     }
   }
 }

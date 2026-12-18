@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "id": "ha-noi-12-ck1-ma-1217-26-27",
+  "kind": "exam",
+  "received_date": "2026-12-18",
+  "status": "implemented",
+  "metadata": {
+    "title": "KIỂM TRA ĐỊNH KỲ CUỐI HỌC KỲ I – SỞ GD&ĐT HÀ NỘI – MÃ 1217",
+    "department": "Sở Giáo dục và Đào tạo Hà Nội",
+    "exam_code": "1217",
+    "exam_date": "2026-12-18",
+    "subject": "Toán 12",
+    "school_year": "2026–2027",
+    "duration_minutes": 90
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-1.jpeg",
+      "original_name": "page_1.jpeg",
+      "bytes": 236627,
+      "sha256": "4aa642a5c085654bad20a5c2f9db700a162af7b614f781f0f8327a1a858d03a4",
+      "page": 1
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-2.jpeg",
+      "original_name": "page_2.jpeg",
+      "bytes": 302465,
+      "sha256": "a592c1a12d5b232725cca403d9a5d747aff99c3350abdc7de7d8fa43e77d51f0",
+      "page": 2
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-3.jpeg",
+      "original_name": "page_3.jpeg",
+      "bytes": 341994,
+      "sha256": "a4be1e1df96328ed9275685765880d9a12cd3b3c4b58dbb4fc343bb078e911b4",
+      "page": 3
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-4.jpeg",
+      "original_name": "page_4.jpeg",
+      "bytes": 325838,
+      "sha256": "a7b1a2ace4d4bd1d2b3cbd86c0d2ef697382b0fafadb7f705071f8055bbd804d",
+      "page": 4
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/source.pdf",
+      "original_name": "source.pdf",
+      "bytes": 1212733,
+      "sha256": "59313f280085da9782be9cb132cce43baf4a2a479c671ce7a194c0ad76c04a17",
+      "pages": 4,
+      "derivation": "Bốn ảnh gốc giữ nguyên theo số trang in trên đề."
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": false,
+    "questions": 22,
+    "question_pages": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "variants": {
+    "de": {
+      "filename": "de.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Đề thi",
+    "filenames": {
+      "de": "HA-NOI-12-CK1-MA-1217-26-27 - ĐỀ.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "I-1",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 1,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-1.jpeg",
+        "has_figure": true,
+        "figure": "cubic"
+      }
+    },
+    {
+      "id": "I-2",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 2,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-1.jpeg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-3",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 3,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-1.jpeg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-4",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 4,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-1.jpeg",
+        "has_figure": true,
+        "figure": "prism"
+      }
+    },
+    {
+      "id": "I-5",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 5,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-1.jpeg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-6",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 6,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-2.jpeg",
+        "has_figure": true,
+        "figure": "minimum"
+      }
+    },
+    {
+      "id": "I-7",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 7,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-2.jpeg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-8",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 8,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-2.jpeg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-9",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 9,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-2.jpeg",
+        "has_figure": false,
+        "table": true
+      }
+    },
+    {
+      "id": "I-10",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 10,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-2.jpeg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-11",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 11,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-2.jpeg",
+        "has_figure": true,
+        "figure": "variations"
+      }
+    },
+    {
+      "id": "I-12",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 12,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-2.jpeg",
+        "has_figure": true,
+        "figure": "hyperbola"
+      }
+    },
+    {
+      "id": "II-1",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 1,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-3.jpeg",
+        "has_figure": true,
+        "figure": "coordinates"
+      }
+    },
+    {
+      "id": "II-2",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 2,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-3.jpeg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "II-3",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 3,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-3.jpeg",
+        "has_figure": false,
+        "table": true
+      }
+    },
+    {
+      "id": "II-4",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 4,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-3.jpeg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-1",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 1,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-4.jpeg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-2",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 2,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-4.jpeg",
+        "has_figure": true,
+        "figure": "frustum"
+      }
+    },
+    {
+      "id": "III-3",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 3,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-4.jpeg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-4",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 4,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-4.jpeg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-5",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 5,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-4.jpeg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-6",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 6,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-4.jpeg",
+        "has_figure": true,
+        "figure": "oblique"
+      }
+    }
+  ],
+  "provenance": {
+    "selection": "Chỉ chép phần in. Các khoanh chọn, chữ viết tay và phép tính trên ảnh không phải đáp án chính thức.",
+    "source_notes": {
+      "I-6": "Góc phải ảnh bị gập sau cụm “giá trị nhỏ nh…”. Khôi phục phần cuối là “nhỏ nhất tại” dựa vào các phương án x.",
+      "II-1": "Góc trái bị gập một phần ở đầu mục và số câu. Dữ kiện AA′ = 3 còn thấy trên đề và hình.",
+      "II-4b": "Số 6 được in giữa tử số. Nét trừ viết tay lệch phía trên bên trái không đưa vào mệnh đề in."
+    }
+  },
+  "qa": {
+    "review_status": "reviewed",
+    "compile": "passed",
+    "typst": "0.15.1",
+    "content": "Đã đối chiếu 4 ảnh theo thứ tự trang in và kiểm tra văn bản PDF. Đủ 12 + 4 + 6 câu, 48 phương án và 16 mệnh đề. Các chỗ bị che hoặc có nét viết tay được ghi trong provenance.source_notes.",
+    "pagination": "Đã xem đủ 5 trang A4. Mã đề 1217 và số trang đúng trên từng trang. Không có câu bị tách trang hoặc cảnh báo khoảng trắng khi build.",
+    "figures": "Đã kiểm tra 4 đồ thị, 3 hình không gian, 1 bảng biến thiên và 2 bảng số liệu. Font được nhúng và bản đề không chứa ảnh bitmap.",
+    "upload_dry_run": "Nhận đúng de.pdf và source.pdf."
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/de.pdf",
+      "pages": 5,
+      "bytes": 301039,
+      "sha256": "58db5819f250957bcec19856a0f26642b5bc22a58e061ecf4a4b5ce238f4d8d7"
+    }
+  }
+}

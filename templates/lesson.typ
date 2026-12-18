@@ -12,6 +12,7 @@
   title-stretch: false,
   horizontal-inset: 5mm,
   title-size: 25pt,
+  title-gap: 1mm,
   course-size: 20.5pt,
   course-inset: (x: 7mm, y: 2mm),
   course-tracking: 0pt,
@@ -33,7 +34,7 @@
       block(fill: palette.course-green, radius: 2mm, inset: course-inset)[
         #text(font: fonts.course, size: course-size, tracking: course-tracking, weight: "bold", fill: white, course)
       ]
-      v(1mm)
+      v(title-gap)
     }
     #layout(size => {
       let lines = if type(title) == array { title } else { (title,) }
@@ -54,7 +55,7 @@
       }
     })
     #if subtitle != none {
-      v(1mm)
+      v(title-gap)
       text(font: fonts.subtitle, size: 11.5pt, fill: if plain { palette.heading } else { palette.ink }, subtitle)
     }
   ]
