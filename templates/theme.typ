@@ -42,6 +42,7 @@
   math: "New Computer Modern Math",
   ui: "Noto Sans",
   course: "Arial",
+  exam-running: ("Times New Roman", "Liberation Serif"),
   lesson-title: "#9Slide02 Tieu de dai",
   lesson-title-long: "#9Slide02 Tieu de rat dai 01",
   lesson-title-longer: "#9Slide02 Tieu de rat dai 02",
@@ -164,6 +165,15 @@
     header: [THẦY ĐỖ XUÂN THẮNG DXT - CHUYÊN LUYỆN THI 8+ 9+ THPT/HSA/TSA],
     footer: [DXT – HỌC THẤU HIỂU – THI BỨT PHÁ],
   ),
+)
+
+#let semester-branding(code) = lesson-style.branding + (
+  header: text(font: fonts.exam-running)[THẦY ĐỖ XUÂN THẮNG DXT - CHUYÊN LUYỆN THI 8+ 9+ MÔN TOÁN TỐT NGHIỆP THPT, HSA, TSA],
+  header-align: right, accent: palette.heading, solid-logo: true,
+  match-footer-diagonal: true, exam-code: code,
+  folio-font: fonts.exam-running, folio-width: 32mm, folio-offset: 0.27pt, footer-caption-gap: 0.5mm,
+  footer: text(font: fonts.exam-running)[ĐĂNG KÝ KHOÁ CHUYÊN SÂU & VỀ ĐÍCH 8+ 9+ THPT 2027 (TỔNG ÔN CẤP TỐC + 10 CÂU CUỐI + LUYỆN ĐỀ) IB ZOLA: 0833.281.128],
+  footer-rule: false, footer-x-offset: -2mm,
 )
 
 #let course-branding = lesson-style.branding + (

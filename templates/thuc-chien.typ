@@ -1,5 +1,5 @@
 #import "/templates/lesson.typ": lesson
-#import "/templates/theme.typ": fonts, palette, lesson-style, exam-palette
+#import "/templates/theme.typ": fonts, palette, lesson-style, exam-palette, semester-branding
 #import "/templates/components.typ": end-mark, choices
 #import "/templates/contacts.typ": contact-links
 #import "/templates/exam.typ": exam-question
@@ -10,7 +10,7 @@
 #let paper(code, questions) = [
   #let title = "ĐỀ THI THỬ THỰC CHIẾN - ĐỀ " + code
   #let variant = sys.inputs.at("variant", default: "de")
-  #let title-font = ("Times New Roman", "Liberation Serif")
+  #let title-font = fonts.exam-running
   #let heading = table(
     columns: (1fr,), align: center + horizon, stroke: 0.7pt + black,
     inset: (x: 3mm, y: 2mm),
@@ -28,14 +28,7 @@
   )
   #show: lesson.with(title, variant: variant, heading-content: pad(x: -4mm, top: -2mm, heading),
     margin: if variant == "de-cach" { (x: 12mm, top: 19mm, bottom: 17mm) } else { lesson-style.margin + (top: 21mm) },
-    branding: lesson-style.branding + (
-      header: text(font: title-font)[THẦY ĐỖ XUÂN THẮNG DXT - CHUYÊN LUYỆN THI 8+ 9+ MÔN TOÁN TỐT NGHIỆP THPT, HSA, TSA],
-      header-align: right, accent: palette.heading, solid-logo: true,
-      match-footer-diagonal: true, exam-code: code,
-      folio-font: title-font, folio-width: 32mm, folio-offset: 0.27pt, footer-caption-gap: 0.5mm,
-      footer: text(font: title-font)[ĐĂNG KÝ KHOÁ CHUYÊN SÂU & VỀ ĐÍCH 8+ 9+ THPT 2027 (TỔNG ÔN CẤP TỐC + 10 CÂU CUỐI + LUYỆN ĐỀ) IB ZOLA: 0833.281.128],
-      footer-rule: false, footer-x-offset: -2mm,
-    ),
+    branding: semester-branding(code),
   )
   #set text(size: 13pt)
   #set par(leading: if variant == "de-cach" { 0.72em } else { 0.8em }, spacing: 2.5mm)

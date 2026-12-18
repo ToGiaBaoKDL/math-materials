@@ -32,7 +32,8 @@
   #pagebreak(weak: true)
   #set par(leading: 0.85em)
   #q(6, [Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Trên đoạn $[-1;2]$, hàm số đã cho đạt giá trị nhỏ nhất tại],
-    figure: minimum, columns: 2,
+    figure: pad(top: -2.5mm, bottom: -5.5mm, minimum), figure-align: top,
+    columns: 2, answer-above: 5mm, answer-gap: 5mm,
     answers: ([$x=0$.], [$x=1$.], [$x=3$.], [$x=-1$.]))
 
   #q(7, [Trong không gian $O x y z$, cho hai vectơ $arrow(a)(2;3;1)$ và $arrow(b)(1;1;0)$. Tọa độ của vectơ $arrow(a)-arrow(b)$ là],

@@ -117,9 +117,12 @@
     trong đó $t$ là thời gian tính bằng giờ (đồ thị như hình bên). Đạo hàm $h'(t)$ biểu thị tốc độ dâng của mực nước tại thời điểm $t$ (tính bằng m/giờ). Trong khoảng thời gian trên, tốc độ dâng lớn nhất của mực nước là bao nhiêu cm/giờ?
   ], figure: scale(108%, reflow: true, tide))
   pagebreak(weak: true)
-  short(5, [Một khung kim loại có dạng tứ diện $A B C D$ với $A B=C D=40$~cm, $A C=B D=50$~cm và $A D=B C=60$~cm. Người ta chọn một điểm $M$ nằm bên trong khối tứ diện rồi hàn bốn thanh kim loại thẳng $M A,M B,M C,M D$ để gia cố khung (hình bên). Tổng độ dài nhỏ nhất của bốn thanh kim loại đó là bao nhiêu xentimét (kết quả làm tròn đến hàng đơn vị)?], figure: scale(150%, reflow: true, frame))
+  [
+    #set par(justify: false)
+    #short(5, [Một khung kim loại có dạng tứ diện $A B C D$ với $A B=C D=40$~cm, $A C=B D=50$~cm và $A D=B C=60$~cm. Người ta chọn một điểm $M$ nằm bên trong khối tứ diện rồi hàn bốn thanh kim loại thẳng $M A,M B,M C,M D$ để gia cố khung (hình bên). Tổng độ dài nhỏ nhất của bốn thanh kim loại đó là bao nhiêu xentimét (kết quả làm tròn đến hàng đơn vị)?], figure: scale(135%, reflow: true, frame))
+  ]
   short(6, [
     Trong không gian với hệ trục tọa độ $O x y z$ (đơn vị trên mỗi trục là mét), mặt phẳng $(O x y)$ là mặt nước biển, trục $O z$ hướng thẳng đứng lên trên. Một tuyến phao quan trắc môi trường là đường thẳng $Delta$ nằm trên mặt nước, đi qua gốc tọa độ $O$ và điểm $Q(60;80;0)$. Một thiết bị bay không người lái (drone) xuất phát từ trạm $A(78;4;25)$ trên một hòn đảo, bay thẳng xuống lấy mẫu nước biển tại một điểm $M$ trên tuyến phao $Delta$, rồi bay thẳng đến điểm $B(58;144;9)$ trên boong một tàu nghiên cứu đang neo đậu để giao mẫu (hình dưới). Coi drone và các vị trí trên như các điểm. Quãng đường bay $A M+M B$ ngắn nhất của drone là bao nhiêu mét (kết quả làm tròn đến hàng đơn vị)?
-    #block(width: 100%, above: 5mm, align(center, scale(124%, reflow: true, drone)))
+    #block(width: 100%, above: 5mm, align(center, scale(116%, reflow: true, drone)))
   ])
 }

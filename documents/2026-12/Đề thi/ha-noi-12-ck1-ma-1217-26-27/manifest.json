@@ -5,7 +5,7 @@
   "received_date": "2026-12-18",
   "status": "implemented",
   "metadata": {
-    "title": "KIỂM TRA ĐỊNH KỲ CUỐI HỌC KỲ I – SỞ GD&ĐT HÀ NỘI – MÃ 1217",
+    "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I – SỞ GD&ĐT HÀ NỘI – MÃ 1217",
     "department": "Sở Giáo dục và Đào tạo Hà Nội",
     "exam_code": "1217",
     "exam_date": "2026-12-18",
@@ -19,47 +19,63 @@
       "original_name": "page_1.jpeg",
       "bytes": 236627,
       "sha256": "4aa642a5c085654bad20a5c2f9db700a162af7b614f781f0f8327a1a858d03a4",
-      "page": 1
+      "page": 1,
+      "role": "question"
     },
     {
       "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-2.jpeg",
       "original_name": "page_2.jpeg",
       "bytes": 302465,
       "sha256": "a592c1a12d5b232725cca403d9a5d747aff99c3350abdc7de7d8fa43e77d51f0",
-      "page": 2
+      "page": 2,
+      "role": "question"
     },
     {
       "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-3.jpeg",
       "original_name": "page_3.jpeg",
       "bytes": 341994,
       "sha256": "a4be1e1df96328ed9275685765880d9a12cd3b3c4b58dbb4fc343bb078e911b4",
-      "page": 3
+      "page": 3,
+      "role": "question"
     },
     {
       "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-4.jpeg",
       "original_name": "page_4.jpeg",
       "bytes": 325838,
       "sha256": "a7b1a2ace4d4bd1d2b3cbd86c0d2ef697382b0fafadb7f705071f8055bbd804d",
-      "page": 4
+      "page": 4,
+      "role": "question"
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/dap-an.jpeg",
+      "original_name": "8f7767a7-4610-4165-b3c9-0fc03b36d7f2.jpeg",
+      "bytes": 367590,
+      "sha256": "a35adc8c37826ac9cabd20dc63ff9e2ca96e0d0933c1844a43624362d30cb6a8",
+      "page": 1,
+      "role": "solution"
     },
     {
       "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/source.pdf",
       "original_name": "source.pdf",
-      "bytes": 1212733,
-      "sha256": "59313f280085da9782be9cb132cce43baf4a2a479c671ce7a194c0ad76c04a17",
-      "pages": 4,
-      "derivation": "Bốn ảnh gốc giữ nguyên theo số trang in trên đề."
+      "bytes": 1581733,
+      "sha256": "a9e8fe400f09fdfe9121ec91b6392a88b23ad21913db786aba350b2e94d9672a",
+      "pages": 5,
+      "derivation": "Bốn ảnh đề theo thứ tự trang in. Trang 5 ghép tiêu đề, số câu và riêng cột mã 1217 từ ảnh đáp án xoay 90° theo chiều kim đồng hồ."
     }
   ],
   "scope": {
     "has_questions": true,
-    "has_solutions": false,
+    "has_solutions": true,
     "questions": 22,
     "question_pages": [
       1,
       2,
       3,
       4
+    ],
+    "answer_key_only": true,
+    "answer_codes": [
+      "1217"
     ]
   },
   "variants": {
@@ -68,12 +84,19 @@
       "inputs": {
         "variant": "de"
       }
+    },
+    "de-dap-an": {
+      "filename": "de-dap-an.pdf",
+      "inputs": {
+        "variant": "de-dap-an"
+      }
     }
   },
   "drive": {
     "folder": "Đề thi",
     "filenames": {
-      "de": "HA-NOI-12-CK1-MA-1217-26-27 - ĐỀ.pdf"
+      "de": "HA-NOI-12-CK1-MA-1217-26-27 - ĐỀ.pdf",
+      "de-dap-an": "HA-NOI-12-CK1-MA-1217-26-27 - ĐỀ + ĐÁP ÁN.pdf"
     }
   },
   "content_mapping": [
@@ -216,6 +239,17 @@
       }
     },
     {
+      "id": "I-dap-an",
+      "role": "solution",
+      "source": {
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/dap-an.jpeg",
+        "page": 1,
+        "section": "I",
+        "exam_code": "1217",
+        "column": 17
+      }
+    },
+    {
       "id": "II-1",
       "role": "question",
       "source": {
@@ -259,6 +293,17 @@
         "page": 3,
         "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/trang-3.jpeg",
         "has_figure": false
+      }
+    },
+    {
+      "id": "II-dap-an",
+      "role": "solution",
+      "source": {
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/dap-an.jpeg",
+        "page": 1,
+        "section": "II",
+        "exam_code": "1217",
+        "column": 17
       }
     },
     {
@@ -328,14 +373,55 @@
         "has_figure": true,
         "figure": "oblique"
       }
+    },
+    {
+      "id": "III-dap-an",
+      "role": "solution",
+      "source": {
+        "path": "assets/sources/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/dap-an.jpeg",
+        "page": 1,
+        "section": "III",
+        "exam_code": "1217",
+        "column": 17
+      }
     }
   ],
   "provenance": {
-    "selection": "Chỉ chép phần in. Các khoanh chọn, chữ viết tay và phép tính trên ảnh không phải đáp án chính thức.",
+    "selection": "Giữ nguyên phần in trên đề. Đáp án lấy riêng cột 1217 trong bảng 24 mã từ 1201 đến 1224. Ảnh chỉ có đáp án, không kèm thang điểm hoặc lời giải.",
     "source_notes": {
       "I-6": "Góc phải ảnh bị gập sau cụm “giá trị nhỏ nh…”. Khôi phục phần cuối là “nhỏ nhất tại” dựa vào các phương án x.",
       "II-1": "Góc trái bị gập một phần ở đầu mục và số câu. Dữ kiện AA′ = 3 còn thấy trên đề và hình.",
       "II-4b": "Số 6 được in giữa tử số. Nét trừ viết tay lệch phía trên bên trái không đưa vào mệnh đề in."
+    },
+    "answer_key": {
+      "I": [
+        "D",
+        "B",
+        "D",
+        "D",
+        "A",
+        "A",
+        "B",
+        "C",
+        "D",
+        "C",
+        "A",
+        "B"
+      ],
+      "II": [
+        "ĐSĐĐ",
+        "ĐĐĐS",
+        "ĐSĐS",
+        "ĐSSĐ"
+      ],
+      "III": [
+        "258",
+        "10",
+        "3",
+        "18",
+        "20",
+        "2"
+      ]
     }
   },
   "qa": {
@@ -343,16 +429,23 @@
     "compile": "passed",
     "typst": "0.15.1",
     "content": "Đã đối chiếu 4 ảnh theo thứ tự trang in và kiểm tra văn bản PDF. Đủ 12 + 4 + 6 câu, 48 phương án và 16 mệnh đề. Các chỗ bị che hoặc có nét viết tay được ghi trong provenance.source_notes.",
-    "pagination": "Đã xem đủ 5 trang A4. Mã đề 1217 và số trang đúng trên từng trang. Không có câu bị tách trang hoặc cảnh báo khoảng trắng khi build.",
+    "pagination": "Đã xem đủ 6 trang A4 của bản gộp. Năm trang đề giữ nguyên nội dung và bố cục bản riêng, chỉ thay tổng số trang ở chân trang. Cả 6 trang đều ghi mã 1217.",
     "figures": "Đã kiểm tra 4 đồ thị, 3 hình không gian, 1 bảng biến thiên và 2 bảng số liệu. Font được nhúng và bản đề không chứa ảnh bitmap.",
-    "upload_dry_run": "Nhận đúng de.pdf và source.pdf."
+    "upload_dry_run": "Nhận đúng de-dap-an.pdf và source.pdf.",
+    "answer_key": "Đã đối chiếu trang 6 với cột 1217 trong ảnh đáp án, đủ 12 lựa chọn, 16 ý đúng sai và 6 đáp số."
   },
   "outputs": {
     "de": {
       "pdf": "assets/targets/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/de.pdf",
       "pages": 5,
-      "bytes": 301039,
-      "sha256": "58db5819f250957bcec19856a0f26642b5bc22a58e061ecf4a4b5ce238f4d8d7"
+      "bytes": 287503,
+      "sha256": "b537cf70cbac9b87c38cd0824164e6e2c626876b4b261478379fbd1f2a9cc498"
+    },
+    "de-dap-an": {
+      "pdf": "assets/targets/2026-12/Đề thi/ha-noi-12-ck1-ma-1217-26-27/de-dap-an.pdf",
+      "pages": 6,
+      "bytes": 316811,
+      "sha256": "67f69efe11278e717a20e866cdf126b4863a4edb297c93615de1706b03baebf9"
     }
   }
 }
