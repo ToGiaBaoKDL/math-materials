@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "id": "b08-bai-toan-thanh-lap-so-lien-quan-den-lon-hon-nho-hon",
+  "kind": "tinh-hoa",
+  "received_date": "2026-12-21",
+  "status": "implemented",
+  "metadata": {
+    "title": "BUỔI 8: BÀI TOÁN THÀNH LẬP SỐ LIÊN QUAN ĐẾN LỚN HƠN - NHỎ HƠN",
+    "lesson": 8,
+    "topic": "TỔ HỢP – XÁC SUẤT",
+    "branch": "Xác suất"
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Chuyên đề/b08-bai-toan-thanh-lap-so-lien-quan-den-lon-hon-nho-hon/source.docx",
+      "original_name": "B08 - BÀI TOÁN THÀNH LẬP SỐ LIÊN QUAN ĐẾN LỚN HƠN - NHỎ HƠN (ĐA).docx",
+      "bytes": 861968,
+      "sha256": "f53cba459b3b52e463dc8632302b3b246fc257e134ca1d6e079f7a353bf159a5"
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true,
+    "questions": 21,
+    "worked_examples": 9,
+    "practice_questions": 12
+  },
+  "variants": {
+    "de": {
+      "filename": "B08 - BÀI TOÁN THÀNH LẬP SỐ LIÊN QUAN ĐẾN LỚN HƠN - NHỎ HƠN - ĐỀ.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "B08 - BÀI TOÁN THÀNH LẬP SỐ LIÊN QUAN ĐẾN LỚN HƠN - NHỎ HƠN - ĐỀ CÁCH.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    },
+    "dap-an": {
+      "filename": "B08 - BÀI TOÁN THÀNH LẬP SỐ LIÊN QUAN ĐẾN LỚN HƠN - NHỎ HƠN (ĐA).pdf",
+      "inputs": {
+        "variant": "dap-an"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Chuyên đề",
+    "filenames": {
+      "de": "B08 - BÀI TOÁN THÀNH LẬP SỐ LIÊN QUAN ĐẾN LỚN HƠN - NHỎ HƠN - ĐỀ.pdf",
+      "de-cach": "B08 - BÀI TOÁN THÀNH LẬP SỐ LIÊN QUAN ĐẾN LỚN HƠN - NHỎ HƠN - ĐỀ CÁCH.pdf",
+      "dap-an": "B08 - BÀI TOÁN THÀNH LẬP SỐ LIÊN QUAN ĐẾN LỚN HƠN - NHỎ HƠN (ĐA).pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "tieu-de",
+      "role": "source",
+      "source": {
+        "body_block": 0,
+        "end_block_exclusive": 1
+      }
+    },
+    {
+      "id": "bai-1",
+      "role": "question",
+      "source": {
+        "body_block": 2,
+        "end_block_exclusive": 5
+      }
+    },
+    {
+      "id": "bai-1-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 5,
+        "end_block_exclusive": 8
+      }
+    },
+    {
+      "id": "bai-2",
+      "role": "question",
+      "source": {
+        "body_block": 8,
+        "end_block_exclusive": 11
+      }
+    },
+    {
+      "id": "bai-2-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 11,
+        "end_block_exclusive": 13
+      }
+    },
+    {
+      "id": "bai-3",
+      "role": "question",
+      "source": {
+        "body_block": 13,
+        "end_block_exclusive": 16
+      }
+    },
+    {
+      "id": "bai-3-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 16,
+        "end_block_exclusive": 29
+      }
+    },
+    {
+      "id": "bai-4",
+      "role": "question",
+      "source": {
+        "body_block": 29,
+        "end_block_exclusive": 32
+      }
+    },
+    {
+      "id": "bai-4-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 32,
+        "end_block_exclusive": 41
+      }
+    },
+    {
+      "id": "bai-5",
+      "role": "question",
+      "source": {
+        "body_block": 41,
+        "end_block_exclusive": 45
+      }
+    },
+    {
+      "id": "bai-5-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 45,
+        "end_block_exclusive": 51
+      }
+    },
+    {
+      "id": "bai-6",
+      "role": "question",
+      "source": {
+        "body_block": 51,
+        "end_block_exclusive": 54
+      }
+    },
+    {
+      "id": "bai-6-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 54,
+        "end_block_exclusive": 69
+      }
+    },
+    {
+      "id": "bai-7",
+      "role": "question",
+      "source": {
+        "body_block": 69,
+        "end_block_exclusive": 75
+      }
+    },
+    {
+      "id": "bai-7-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 75,
+        "end_block_exclusive": 111
+      }
+    },
+    {
+      "id": "bai-8",
+      "role": "question",
+      "source": {
+        "body_block": 111,
+        "end_block_exclusive": 114
+      }
+    },
+    {
+      "id": "bai-8-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 114,
+        "end_block_exclusive": 122
+      }
+    },
+    {
+      "id": "bai-9",
+      "role": "question",
+      "source": {
+        "body_block": 122,
+        "end_block_exclusive": 124
+      }
+    },
+    {
+      "id": "bai-9-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 124,
+        "end_block_exclusive": 165
+      }
+    },
+    {
+      "id": "tu-luyen",
+      "role": "source",
+      "source": {
+        "body_block": 165,
+        "end_block_exclusive": 166
+      }
+    },
+    {
+      "id": "tu-luyen-1",
+      "role": "question",
+      "source": {
+        "body_block": 166,
+        "end_block_exclusive": 169
+      }
+    },
+    {
+      "id": "tu-luyen-1-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 169,
+        "end_block_exclusive": 172
+      }
+    },
+    {
+      "id": "tu-luyen-2",
+      "role": "question",
+      "source": {
+        "body_block": 172,
+        "end_block_exclusive": 175
+      }
+    },
+    {
+      "id": "tu-luyen-2-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 175,
+        "end_block_exclusive": 179
+      }
+    },
+    {
+      "id": "tu-luyen-3",
+      "role": "question",
+      "source": {
+        "body_block": 179,
+        "end_block_exclusive": 182
+      }
+    },
+    {
+      "id": "tu-luyen-3-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 182,
+        "end_block_exclusive": 191
+      }
+    },
+    {
+      "id": "tu-luyen-4",
+      "role": "question",
+      "source": {
+        "body_block": 191,
+        "end_block_exclusive": 196
+      }
+    },
+    {
+      "id": "tu-luyen-4-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 196,
+        "end_block_exclusive": 218
+      }
+    },
+    {
+      "id": "tu-luyen-5",
+      "role": "question",
+      "source": {
+        "body_block": 218,
+        "end_block_exclusive": 221
+      }
+    },
+    {
+      "id": "tu-luyen-5-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 221,
+        "end_block_exclusive": 226
+      }
+    },
+    {
+      "id": "tu-luyen-6",
+      "role": "question",
+      "source": {
+        "body_block": 226,
+        "end_block_exclusive": 229
+      }
+    },
+    {
+      "id": "tu-luyen-6-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 229,
+        "end_block_exclusive": 234
+      }
+    },
+    {
+      "id": "tu-luyen-7",
+      "role": "question",
+      "source": {
+        "body_block": 234,
+        "end_block_exclusive": 237
+      }
+    },
+    {
+      "id": "tu-luyen-7-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 237,
+        "end_block_exclusive": 253
+      }
+    },
+    {
+      "id": "tu-luyen-8",
+      "role": "question",
+      "source": {
+        "body_block": 253,
+        "end_block_exclusive": 259
+      }
+    },
+    {
+      "id": "tu-luyen-8-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 259,
+        "end_block_exclusive": 281
+      }
+    },
+    {
+      "id": "tu-luyen-9",
+      "role": "question",
+      "source": {
+        "body_block": 281,
+        "end_block_exclusive": 287
+      }
+    },
+    {
+      "id": "tu-luyen-9-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 287,
+        "end_block_exclusive": 297
+      }
+    },
+    {
+      "id": "tu-luyen-10",
+      "role": "question",
+      "source": {
+        "body_block": 297,
+        "end_block_exclusive": 299
+      }
+    },
+    {
+      "id": "tu-luyen-10-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 299,
+        "end_block_exclusive": 315
+      }
+    },
+    {
+      "id": "tu-luyen-11",
+      "role": "question",
+      "source": {
+        "body_block": 315,
+        "end_block_exclusive": 317
+      }
+    },
+    {
+      "id": "tu-luyen-11-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 317,
+        "end_block_exclusive": 331
+      }
+    },
+    {
+      "id": "tu-luyen-12",
+      "role": "question",
+      "source": {
+        "body_block": 331,
+        "end_block_exclusive": 334
+      }
+    },
+    {
+      "id": "tu-luyen-12-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 334,
+        "end_block_exclusive": 350
+      }
+    },
+    {
+      "id": "het",
+      "role": "source",
+      "source": {
+        "body_block": 350,
+        "end_block_exclusive": 351
+      }
+    }
+  ],
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/b08-bai-toan-thanh-lap-so-lien-quan-den-lon-hon-nho-hon/B08 - BÀI TOÁN THÀNH LẬP SỐ LIÊN QUAN ĐẾN LỚN HƠN - NHỎ HƠN - ĐỀ.pdf",
+      "pages": 3,
+      "bytes": 150023,
+      "sha256": "bd548ecbea2d7370e27a8afc99d188c57a9131fbe0ff8eebf6f25f8dca387fef"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/b08-bai-toan-thanh-lap-so-lien-quan-den-lon-hon-nho-hon/B08 - BÀI TOÁN THÀNH LẬP SỐ LIÊN QUAN ĐẾN LỚN HƠN - NHỎ HƠN - ĐỀ CÁCH.pdf",
+      "pages": 8,
+      "bytes": 169738,
+      "sha256": "916bd4b9b2dd7311acefcf99172570df20a86360ffbe192fe0430971c7308373"
+    },
+    "dap-an": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/b08-bai-toan-thanh-lap-so-lien-quan-den-lon-hon-nho-hon/B08 - BÀI TOÁN THÀNH LẬP SỐ LIÊN QUAN ĐẾN LỚN HƠN - NHỎ HƠN (ĐA).pdf",
+      "pages": 12,
+      "bytes": 369018,
+      "sha256": "8143727fc4a02a48d9a88d9c13aacc31132fc63613d1f3c70e3c1eb9115fb32e"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "reviewed",
+    "checks": [
+      "Đã đối chiếu tiêu đề với DOCX, kiểm tra 562 cặp MathType và WMF cùng 11 công thức WMF riêng. Các điểm cần lưu ý về nội dung nằm trong ghi chú nguồn.",
+      "Đã kiểm tra thứ tự 9 câu trên lớp và 12 câu tự luyện, tần suất từ và chữ số trên từng bản PDF. Bản đáp án có 21 phần lời giải.",
+      "Đã xem bố cục 23 trang, kiểm tra nhãn khóa học một dòng, hệ phương trình, phân số, nhãn (1), (2), các ý đúng sai và phần kết.",
+      "Đã kiểm tra tự động giới hạn vùng chữ, phông nhúng, đầu chân trang, số trang, tên và mã kiểm tra của các tệp. Ba PDF không có ảnh bitmap hay cảnh báo khoảng trắng.",
+      "Đã đối chiếu văn bản Đề cách với bản 9 trang và đếm dòng kẻ của cả 21 câu trên 8 trang. Trang đầu gồm câu 1, 2, 3 với 5 dòng mỗi câu. Các câu có từ 5 đến 16 dòng, trang có hai câu dành ít nhất 10 dòng mỗi câu.",
+      "Đã kiểm tra tên và thư mục bằng chế độ mô phỏng upload."
+    ]
+  },
+  "provenance": {
+    "mathtype_objects": 562,
+    "mathtype_preview_pairs": 562,
+    "matching_preview_pairs": 562,
+    "standalone_wmf": 11,
+    "word_math": 0,
+    "source_notes": [
+      "Câu 3 trên lớp thiếu số lượng sau “có thể lập được” ở khối 18. Giữ như nguồn.",
+      "Câu 5 trên lớp dùng tiêu đề Lời giải chung cho phần Bài làm. Giữ cách viết trong các lời giải và các bộ số của câu 8 trên lớp.",
+      "Câu 4 tự luyện có ba ý nhưng lời giải trong Word chỉ có ý b và c. Giữ nguyên đánh số tự động của Word và các mốc 600, 601.",
+      "Giữ “1, 2, 3,., 9” ở câu 5, chỉ số a₂ lặp ở câu 6 và hai chiều so sánh tổng khác nhau giữa hai cách giải câu 7 tự luyện.",
+      "Giữ 932/1347 ≈ 0,67 ở câu 10, tên Nga ở khối 320 câu 11 và dấu nhân trước dấu bằng ở khối 342 câu 12 tự luyện theo nguồn."
+    ]
+  }
+}
