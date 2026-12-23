@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "id": "tp-ho-chi-minh-12-ck1-ma-2602-26-27",
+  "kind": "exam",
+  "received_date": "2026-12-22",
+  "status": "implemented",
+  "metadata": {
+    "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I – SỞ GD&ĐT TP. HỒ CHÍ MINH – MÃ 2602",
+    "department": "Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh",
+    "exam_code": "2602",
+    "subject": "Toán 12",
+    "exam_date": "2026-12-22",
+    "school_year": "2026–2027",
+    "duration_minutes": 90
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-1.jpg",
+      "original_name": "page_1.jpeg",
+      "page": 1,
+      "role": "question",
+      "bytes": 340620,
+      "sha256": "2b0491d71af353be5755c26a43d9bba128adab34285233537657f36301818b2f"
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+      "original_name": "page_2.jpeg",
+      "page": 2,
+      "role": "question",
+      "bytes": 333429,
+      "sha256": "9ba4baecf7877c3e6ea6510d1049b95c52acf5f634c9b254e9266bbe80e13bc8"
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-3.jpg",
+      "original_name": "page_3.jpeg",
+      "page": 3,
+      "role": "question",
+      "bytes": 433266,
+      "sha256": "d73b7fcd8cb75cf50d65e51b03997fc2a56cb9f3453ca4fac3b80720e65e41d9"
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
+      "original_name": "page_4.jpeg",
+      "page": 4,
+      "role": "question",
+      "bytes": 397728,
+      "sha256": "c0003873f7db16893ad42822dd79ac04eda60b9c29ff651cb92d6d67eafa5b14"
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
+      "original_name": "source.pdf",
+      "pages": 4,
+      "derivation": "Ghép nguyên bốn ảnh đề gốc theo thứ tự trang 1 đến 4, không nén lại.",
+      "bytes": 1510452,
+      "sha256": "e361edfacbbd421f07084f2a51a55c20df2d725ea6cc70642c5ca3518197e82c"
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": false,
+    "questions": 22,
+    "question_pages": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "publication": {
+    "include_writing": true
+  },
+  "variants": {
+    "de": {
+      "filename": "de.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "de-cach.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Đề thi",
+    "filenames": {
+      "de": "TP-HO-CHI-MINH-12-CK1-MA-2602-26-27 - ĐỀ.pdf",
+      "de-cach": "TP-HO-CHI-MINH-12-CK1-MA-2602-26-27 - ĐỀ CÁCH.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "I-1",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 1,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-1.jpg",
+        "has_figure": true,
+        "figure": "first-variation"
+      }
+    },
+    {
+      "id": "I-2",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 2,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-1.jpg",
+        "has_figure": true,
+        "figure": "second-variation"
+      }
+    },
+    {
+      "id": "I-3",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 3,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-1.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-4",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 4,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-1.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-5",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 5,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-1.jpg",
+        "has_figure": true,
+        "figure": "extrema"
+      }
+    },
+    {
+      "id": "I-6",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 6,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-7",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 7,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "has_figure": true,
+        "figure": "cubic"
+      }
+    },
+    {
+      "id": "I-8",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 8,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "has_figure": true,
+        "figure": "parallelepiped"
+      }
+    },
+    {
+      "id": "I-9",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 9,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-10",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 10,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-11",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 11,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-12",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 12,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "II-1",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 1,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-3.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "II-2",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 2,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-3.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "II-3",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 3,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-3.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "II-4",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 4,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-3.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-1",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 1,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-2",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 2,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-3",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 3,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-4",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 4,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-5",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 5,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-6",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 6,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
+        "has_figure": false
+      }
+    }
+  ],
+  "provenance": {
+    "original_heading": "KIỂM TRA ĐỊNH KỲ CUỐI HỌC KỲ 1",
+    "original_status": "ĐỀ CHÍNH THỨC (Đề thi gồm 04 trang)",
+    "notes": [
+      "Chỉ chép nội dung in. Không đưa thông tin cá nhân, nét khoanh hoặc lời giải viết tay vào hai bản dựng.",
+      "Giữ nguyên thành phần thứ ba là 4 trong mệnh đề a câu 3 phần II."
+    ]
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de.pdf",
+      "pages": 4,
+      "bytes": 268330,
+      "sha256": "b1bf93d89b8d6ef0290875c74d64c22fbd81aa0ec1cbb1200ff59c19e1f652c3"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-cach.pdf",
+      "pages": 9,
+      "bytes": 293439,
+      "sha256": "e33f4c24199b8c6e14fc47561dc47b13f2e1cae303b9f477a7d1bcf419625df1"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "reviewed",
+    "content_review": "Đối chiếu 22 câu với 4 ảnh mã 2602, gồm 12 câu nhiều lựa chọn, 16 ý đúng sai và 6 câu trả lời ngắn. Nguồn không có bảng đáp án chính thức.",
+    "figure_review": "Đã kiểm tra hai bảng biến thiên, hai đồ thị, hình hộp và ba bảng số liệu. Hai bản in đều dùng hình vector.",
+    "layout_review": "Đã xem 4 trang Đề và 9 trang Đề cách. Các câu đều trọn trang. Số dòng viết theo câu ở từng trang lần lượt là 7/7, 5/5/5, 5/5/5, 5/5/5/5, 7/7, 7/7, 9/9, 10/10, 8/8.",
+    "pdf_review": "Đã kiểm tra khổ A4, phông nhúng, biên chữ, mã đề, số trang và thứ tự câu. Ảnh trích từ PDF nguồn khớp SHA-256 của bốn tệp gốc."
+  }
+}

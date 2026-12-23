@@ -35,10 +35,11 @@
 #let semester-exam(meta, body) = exam(meta.title, meta.exam_code, body,
   branding: semester-branding(meta.exam_code))
 
-#let semester-heading(meta, answers: false) = lesson-heading(
+#let semester-heading(meta, answers: false, title-size: 25pt, title-stretch: false) = lesson-heading(
   if answers { [ĐÁP ÁN KIỂM TRA CUỐI HỌC KỲ I] } else { [ĐỀ KIỂM TRA CUỐI HỌC KỲ I] },
   upper(meta.department),
-  course-size: 19pt, title-size: 25pt, title-gap: 3mm, author: none, palette: palette,
+  course-size: 19pt, title-size: title-size, title-stretch: title-stretch,
+  title-gap: 3mm, author: none, palette: palette,
   subtitle: if "exam_date" in meta and not answers {
     let date = meta.exam_date.split("-").rev().join("/")
     [Năm học #meta.school_year · #upper(meta.subject) · #meta.duration_minutes phút · Mã đề: #meta.exam_code · Ngày kiểm tra: #date]

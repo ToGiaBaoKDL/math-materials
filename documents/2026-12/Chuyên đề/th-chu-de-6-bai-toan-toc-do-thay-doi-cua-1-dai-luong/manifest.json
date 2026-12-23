@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "id": "th-chu-de-6-bai-toan-toc-do-thay-doi-cua-1-dai-luong",
+  "kind": "tinh-hoa",
+  "received_date": "2026-12-22",
+  "status": "implemented",
+  "metadata": {
+    "title": "CHỦ ĐỀ 6: TỐC ĐỘ THAY ĐỔI TỨC THỜI CỦA 1 ĐẠI LƯỢNG",
+    "lesson": 6,
+    "topic": "TOÁN THỰC TẾ HÀM SỐ",
+    "homework": true
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Chuyên đề/th-chu-de-6-bai-toan-toc-do-thay-doi-cua-1-dai-luong/source.docx",
+      "original_name": "CHỦ ĐỀ 6 - BÀI TOÁN TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG.docx",
+      "bytes": 1051209,
+      "sha256": "929f86ff588a08f6ab52e45d58040cb97fd75f087d9834226363bd49ca4b9176",
+      "word_reported_pages": 6
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true,
+    "questions": 9,
+    "worked_examples": 4,
+    "practice_questions": 5
+  },
+  "variants": {
+    "de": {
+      "filename": "CHỦ ĐỀ 6 - BÀI TOÁN TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG - ĐỀ.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "CHỦ ĐỀ 6 - BÀI TOÁN TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG - ĐỀ CÁCH.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    },
+    "dap-an": {
+      "filename": "CHỦ ĐỀ 6 - BÀI TOÁN TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG - ĐÁP ÁN.pdf",
+      "inputs": {
+        "variant": "dap-an"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Chuyên đề",
+    "filenames": {
+      "de": "CHỦ ĐỀ 6 - BÀI TOÁN TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG - ĐỀ.pdf",
+      "de-cach": "CHỦ ĐỀ 6 - BÀI TOÁN TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG - ĐỀ CÁCH.pdf",
+      "dap-an": "CHỦ ĐỀ 6 - BÀI TOÁN TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG - ĐÁP ÁN.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "tieu-de",
+      "role": "source",
+      "source": {
+        "body_block": 0,
+        "end_block_exclusive": 1
+      }
+    },
+    {
+      "id": "bai-hoc-1",
+      "role": "question",
+      "source": {
+        "body_block": 1,
+        "end_block_exclusive": 6,
+        "figures": [
+          "image1.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-1-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 6,
+        "end_block_exclusive": 12
+      }
+    },
+    {
+      "id": "bai-hoc-2",
+      "role": "question",
+      "source": {
+        "body_block": 12,
+        "end_block_exclusive": 15,
+        "figures": [
+          "image17.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-2-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 15,
+        "end_block_exclusive": 20
+      }
+    },
+    {
+      "id": "bai-hoc-3",
+      "role": "question",
+      "source": {
+        "body_block": 20,
+        "end_block_exclusive": 23,
+        "figures": [
+          "image43.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-3-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 23,
+        "end_block_exclusive": 35
+      }
+    },
+    {
+      "id": "bai-hoc-4",
+      "role": "question",
+      "source": {
+        "body_block": 35,
+        "end_block_exclusive": 38,
+        "figures": [
+          "image59.png",
+          "image60.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-4-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 38,
+        "end_block_exclusive": 49
+      }
+    },
+    {
+      "id": "tu-luyen",
+      "role": "source",
+      "source": {
+        "body_block": 49,
+        "end_block_exclusive": 50
+      }
+    },
+    {
+      "id": "tu-luyen-1",
+      "role": "question",
+      "source": {
+        "body_block": 50,
+        "end_block_exclusive": 51,
+        "figures": [
+          "image81.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-1-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 51,
+        "end_block_exclusive": 58
+      }
+    },
+    {
+      "id": "tu-luyen-2",
+      "role": "question",
+      "source": {
+        "body_block": 58,
+        "end_block_exclusive": 59,
+        "figures": [
+          "image82.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-2-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 59,
+        "end_block_exclusive": 67
+      }
+    },
+    {
+      "id": "tu-luyen-3",
+      "role": "question",
+      "source": {
+        "body_block": 67,
+        "end_block_exclusive": 68,
+        "figures": [
+          "image83.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-3-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 68,
+        "end_block_exclusive": 77
+      }
+    },
+    {
+      "id": "tu-luyen-4",
+      "role": "question",
+      "source": {
+        "body_block": 77,
+        "end_block_exclusive": 78,
+        "figures": [
+          "image84.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-4-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 78,
+        "end_block_exclusive": 85
+      }
+    },
+    {
+      "id": "tu-luyen-5",
+      "role": "question",
+      "source": {
+        "body_block": 85,
+        "end_block_exclusive": 87,
+        "figures": [
+          "image85.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-5-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 87,
+        "end_block_exclusive": 102,
+        "figures": [
+          "image87.emf"
+        ]
+      }
+    }
+  ],
+  "provenance": {
+    "mathtype_objects": 101,
+    "mathtype_preview_pairs": 101,
+    "matching_preview_pairs": 101,
+    "word_math": 0,
+    "figures": {
+      "redrawn": 10,
+      "photos": 1,
+      "ladder_photo": {
+        "source": "image85.png",
+        "asset": "figures/thang.png",
+        "tool": "imagegen (built-in)",
+        "prompt": "Phục dựng ảnh gốc ở độ phân giải cao, khung vuông. Giữ nguyên góc chụp và bố cục chiếc thang gỗ tựa vào tường gạch trên nền bê tông. Làm rõ hai thanh dọc, đủ bảy bậc, hai chân và bóng đổ. Tăng sáng nhẹ, giữ màu tự nhiên, bỏ viền trắng và nhiễu. Không thêm chữ hay vật thể."
+      }
+    },
+    "source_discrepancies": {
+      "title": "Tiêu đề in và metadata theo dòng đầu của Word, có cụm “TỨC THỜI”. Tên các tệp PDF theo tên DOCX.",
+      "bai-hoc-1": "Đề và các lựa chọn dùng dấu chấm thập phân, lời giải dùng dấu phẩy như nguồn.",
+      "bai-hoc-2": "Đề cho tốc độ 1.2 m/s, các khối 16 và 18 ghi 1,15, phép thế ở khối 19 dùng 1,2. Giữ nguyên các số liệu.",
+      "bai-hoc-3": "Giữ dấu giá trị tuyệt đối khi tính tốc độ ở khối 33 của nguồn."
+    }
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-6-bai-toan-toc-do-thay-doi-cua-1-dai-luong/CHỦ ĐỀ 6 - BÀI TOÁN TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG - ĐỀ.pdf",
+      "pages": 3,
+      "bytes": 4225173,
+      "sha256": "f96cb21decb168ee467f077ee749b5a525d47d13b23f5201ad961e223bfbf51c"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-6-bai-toan-toc-do-thay-doi-cua-1-dai-luong/CHỦ ĐỀ 6 - BÀI TOÁN TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG - ĐỀ CÁCH.pdf",
+      "pages": 5,
+      "bytes": 4241381,
+      "sha256": "1297e5deb7c8a110cd76a9aedebdc99e2b23906d3bb7fbf0a3add6020cc5640c"
+    },
+    "dap-an": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-6-bai-toan-toc-do-thay-doi-cua-1-dai-luong/CHỦ ĐỀ 6 - BÀI TOÁN TỐC ĐỘ THAY ĐỔI CỦA 1 ĐẠI LƯỢNG - ĐÁP ÁN.pdf",
+      "pages": 7,
+      "bytes": 4320429,
+      "sha256": "54f31a7790e28a4e6ab6a7a20b39ad80901273c69b5ab277571b0fd70ae9616d"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "reviewed",
+    "checks": [
+      "Đã đối chiếu tiêu đề, thứ tự 4 câu trên lớp, 5 câu tự luyện và 9 lời giải. Đã kiểm tra 101 cặp công thức MathType với bản WMF, tần suất từ và chữ số của từng bản PDF so với nguồn.",
+      "Đã kiểm tra 11 hình trong DOCX. Vẽ lại 10 sơ đồ bằng Typst, gồm hai hình máy bay ở câu 4 và tam giác ABC trong lời giải tự luyện 5. Ảnh thang đã được phục dựng từ image85.png và kiểm tra trên cả ba PDF ở độ phân giải 1254 × 1254 pixel.",
+      "Đã xem cả 15 trang của ba bản. Đã kiểm tra lề chữ, phông nhúng, nhãn khóa học, đầu trang, chân trang, số trang, tham chiếu (1), (2) và HẾT. Không có cảnh báo khoảng trắng khi biên dịch.",
+      "Đếm trực tiếp dòng kẻ trên 5 trang Đề cách. Số dòng lần lượt là 7, 7 cho câu 1–2 và 8, 7 cho câu 3–4 trên lớp. Phần tự luyện có 7, 7, 8, 7, 18 dòng.",
+      "Đã đối chiếu SHA-256 của nguồn và các bản xuất. Đã kiểm tra thư mục và tên tệp bằng chế độ mô phỏng upload.",
+      "Đã kiểm tra căn đều hai lề phần đề bài của cả 9 câu, kể cả các đoạn đặt cạnh hình. Giữ nguyên nội dung, cách căn lời giải và số dòng viết."
+    ]
+  }
+}
