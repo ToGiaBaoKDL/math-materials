@@ -1,11 +1,11 @@
-#import "/templates/lesson.typ": course-exercise, lesson-section
+#import "/templates/lesson.typ": livestream-exercise, lesson-section
 
 #let questions(variant) = {
   let writing = variant == "de-cach"
-  let item = course-exercise.with(
+  let item = livestream-exercise.with(
     variant: variant, writing-single-page: true, fill-writing-page: false,
-    writing-line-gap: 8mm, writing-heading-gap: 1mm, question-gap: 5mm,
-    answer-gap: 3mm, answer-row-gap: 3mm,
+    writing-line-gap: 9mm, writing-heading-gap: 1.5mm, question-gap: 7mm,
+    answer-gap: 3.5mm, answer-row-gap: 4mm,
   )
 
   lesson-section([BẤM MÁY TÍNH TÌM NGUYÊN HÀM], number: "1")
@@ -28,7 +28,7 @@
     source-id: "cau-2", writing-lines: 5)
 
   let item = if writing {
-    item.with(writing-line-gap: 6.25mm, answer-row-gap: 2.5mm, answer-gap: 2mm, question-gap: 4mm)
+    item.with(writing-line-gap: 6.5mm, answer-row-gap: 2.5mm, answer-gap: 2mm, question-gap: 4mm)
   } else { item }
   item(3, [Cho hàm số $f(x) = sin^2 2 x dot sin x$. Hàm số nào dưới đây là nguyên hàm của hàm số $f(x)$?],
     answers: (
@@ -57,7 +57,7 @@
     ), answer-columns: 2,
     source-id: "cau-5", writing-lines: 4)
 
-  let item = item.with(writing-line-gap: 7.5mm, answer-gap: 2.5mm, question-gap: 5mm)
+  let item = item.with(writing-line-gap: 8mm, answer-gap: 3mm, question-gap: if writing { 5mm } else { 7mm })
   lesson-section([BẤM MÁY TÍNH KẾT QUẢ TÍCH PHÂN CHỨA 2 BIẾN], number: "2")
   item(6, [Biết $integral_(0)^(π/2) frac(cos x, sin^2 x + 3 sin x + 2) thin d x = a ln 2 + b ln 3$, với $a, b$ là các số nguyên. Tính $P = 2 a + b$?],
     answers: ([$3$], [$7$], [$5$], [$1$]),
@@ -71,6 +71,7 @@
     answers: ([$0$.], [$1$.], [$4$.], [$3$.]),
     source-id: "cau-8", writing-lines: 4)
 
+  let item = item.with(writing-line-gap: 8.5mm)
   item(9, [Cho hình phẳng giới hạn bởi các đường $y = x ln x, y = 0, x = e$ quay quanh trục $O x$ tạo thành khối tròn xoay có thể tích bằng $frac(π, a) (b e^3 - 2)$ với $a, b$ là các số nguyên. Tính $a + b$?],
     answers: ([$30$], [$33$], [$32$], [$29$]),
     source-id: "cau-9", writing-lines: 4)
@@ -79,7 +80,6 @@
     answers: ([$11$.], [$12$.], [$14$.], [$13$.]),
     source-id: "cau-10", writing-lines: 5)
 
-  let item = item.with(answer-gap: 2mm, question-gap: if writing { 5mm } else { 4mm })
   item(11, [Cho $integral_(0)^(π/4) frac(sqrt(2 + 3 tan x), 1 + cos 2 x) thin d x = a sqrt(5) + b sqrt(2); (a, b ∈ ℚ)$. Tính $a + b$],
     answers: ([$frac(1, 3)$], [$frac(7, 12)$], [$frac(2, 3)$], [$frac(4, 3)$]),
     source-id: "cau-11", writing-lines: 4)
@@ -89,8 +89,7 @@
     source-id: "cau-12", writing-lines: 4)
 
   lesson-section([BẤM MÁY TÍNH KẾT QUẢ TÍCH PHÂN CHỨA 3 BIẾN], number: "3")
-  item(13, [#set text(size: 12.3pt)
-    Biết $integral_(1)^(2) frac(dif x, (x + 1) (2 x + 1)) = a ln 2 + b ln 3 + c ln 5$ với $a$, $b$, $c$ là các số nguyên. Khi đó giá~trị~$a + b + c$~bằng],
+  item(13, [Biết $integral_(1)^(2) frac(dif x, (x + 1) (2 x + 1)) = a ln 2 + b ln 3 + c ln 5$ với $a$, $b$, $c$ là các số nguyên. Khi~đó giá~trị~$a + b + c$~bằng],
     answers: ([$- 3$.], [$2$.], [$1$.], [$0$.]),
     source-id: "cau-13", writing-lines: 4)
 
@@ -105,7 +104,8 @@
     answers: ([$3$.], [$2$.], [$1$.], [$- 1$.]),
     source-id: "cau-15", writing-lines: 5)
 
-  item(16, [Biết rằng tồn tại duy nhất các bộ số nguyên $a, b, c$ sao cho $integral_(2)^(3) (4 x + 2) ln x dif x = a + b ln 2 + c ln 3$. Giá trị của $a + b + c$ bằng],
+  item(16, [Biết rằng tồn tại duy nhất các bộ số nguyên $a, b, c$ sao cho\
+    $integral_(2)^(3) (4 x + 2) ln x dif x = a + b ln 2 + c ln 3$. Giá trị của $a + b + c$ bằng],
     answers: ([$19$.], [$- 19$.], [$5$.], [$- 5$.]),
     source-id: "cau-16", writing-lines: 5)
 

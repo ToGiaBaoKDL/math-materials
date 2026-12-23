@@ -218,14 +218,14 @@
     "de": {
       "pdf": "assets/targets/2026-12/Livestream/th-bam-may-tinh-tich-phan-chua-2-an-3-an/de.pdf",
       "pages": 3,
-      "bytes": 193895,
-      "sha256": "d7fdf31a2d901c769bf36209a3f766e51004e5ad9b15bc367d0bb2cfd72921fe"
+      "bytes": 190909,
+      "sha256": "ee59973b9121d1d530925848629b3ae2a83bf4beee7acdacd907db04bb9fec3a"
     },
     "de-cach": {
       "pdf": "assets/targets/2026-12/Livestream/th-bam-may-tinh-tich-phan-chua-2-an-3-an/de-cach.pdf",
       "pages": 6,
-      "bytes": 214961,
-      "sha256": "f9e5b99786be9852997d1fafb7f35e91116467a2474765e01e2ddd4885ec9359"
+      "bytes": 212906,
+      "sha256": "9fdc93483c2ab7fc9a3d6036e5f7cf53b16af13e94d86bb145c8acece4fb635e"
     }
   },
   "qa": {
@@ -234,6 +234,7 @@
     "content_review": "Đối chiếu 16 câu, 64 phương án của 3 dạng bài với DOCX. Đã giải mã đầy đủ 104 công thức MathType và kiểm tra khớp 104 cặp OLE/WMF.",
     "layout_review": "Đã xem 3 trang Đề và 6 trang Đề cách. Câu hỏi, phương án và vùng viết nằm cùng trang. Số dòng viết từng trang lần lượt là 5/5, 4/4/4, 4/5/4, 4/5/4, 4/4/4 và 5/5.",
     "pdf_review": "Đã kiểm tra khổ A4, phông nhúng, biên chữ, thứ tự và nhãn câu, công thức vector và số trang trên hai bản.",
-    "running_branding": "Đã đối chiếu mép phải đầu trang và mép trái chân trang với Livestream Thực chiến 04 trên cả 9 trang. Giữ số trang riêng cho từng bản Casio."
+    "running_branding": "Đã đối chiếu mép phải đầu trang và mép trái chân trang với Livestream Thực chiến 04 trên cả 9 trang. Giữ số trang riêng cho từng bản Casio.",
+    "question_headings": "Cả hai bản có 16 nhãn “Câu X: [DXT]” màu đỏ, đề bài tiếp ngay trên cùng dòng, không kèm tên khóa học."
   }
 }
