@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "id": "th-bam-may-tinh-tich-phan-chua-2-an-3-an",
+  "kind": "livestream",
+  "received_date": "2026-12-23",
+  "status": "implemented",
+  "metadata": {
+    "title": "BẤM MÁY TÍNH NGUYÊN HÀM - TÍCH PHÂN",
+    "topic": "NGUYÊN HÀM - TÍCH PHÂN",
+    "course": "LIVESTREAM CASIO | THẦY DXT"
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Livestream/th-bam-may-tinh-tich-phan-chua-2-an-3-an/source.docx",
+      "original_name": "LIVE BẤM MÁY TÍNH TÍCH PHÂN CHỨA 2 ẨN - 3 ẨN.docx",
+      "bytes": 178037,
+      "sha256": "051cf543b6af134579238d2b4614735b142a83bcf426fec3f678e7549b9c70e5"
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": false,
+    "questions": 16
+  },
+  "variants": {
+    "de": {
+      "filename": "de.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "de-cach.pdf",
+      "inputs": {
+        "variant": "de-cach",
+        "min-writing-lines": "4"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Livestream",
+    "filenames": {
+      "de": "BẤM MÁY TÍNH NGUYÊN HÀM - TÍCH PHÂN - ĐỀ.pdf",
+      "de-cach": "BẤM MÁY TÍNH NGUYÊN HÀM - TÍCH PHÂN - ĐỀ CÁCH.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "cau-1",
+      "role": "question",
+      "source": {
+        "body_block": 2,
+        "end_block_exclusive": 5,
+        "section": 1,
+        "number": "1"
+      }
+    },
+    {
+      "id": "cau-2",
+      "role": "question",
+      "source": {
+        "body_block": 5,
+        "end_block_exclusive": 8,
+        "section": 1,
+        "number": "2"
+      }
+    },
+    {
+      "id": "cau-3",
+      "role": "question",
+      "source": {
+        "body_block": 8,
+        "end_block_exclusive": 11,
+        "section": 1,
+        "number": "3"
+      }
+    },
+    {
+      "id": "cau-4",
+      "role": "question",
+      "source": {
+        "body_block": 11,
+        "end_block_exclusive": 13,
+        "section": 1,
+        "number": "4"
+      }
+    },
+    {
+      "id": "cau-5",
+      "role": "question",
+      "source": {
+        "body_block": 13,
+        "end_block_exclusive": 16,
+        "section": 1,
+        "number": "5"
+      }
+    },
+    {
+      "id": "cau-6",
+      "role": "question",
+      "source": {
+        "body_block": 18,
+        "end_block_exclusive": 20,
+        "section": 2,
+        "number": "6"
+      }
+    },
+    {
+      "id": "cau-7",
+      "role": "question",
+      "source": {
+        "body_block": 20,
+        "end_block_exclusive": 22,
+        "section": 2,
+        "number": "7"
+      }
+    },
+    {
+      "id": "cau-8",
+      "role": "question",
+      "source": {
+        "body_block": 22,
+        "end_block_exclusive": 24,
+        "section": 2,
+        "number": "8"
+      }
+    },
+    {
+      "id": "cau-9",
+      "role": "question",
+      "source": {
+        "body_block": 24,
+        "end_block_exclusive": 26,
+        "section": 2,
+        "number": "9"
+      }
+    },
+    {
+      "id": "cau-10",
+      "role": "question",
+      "source": {
+        "body_block": 26,
+        "end_block_exclusive": 28,
+        "section": 2,
+        "number": "01"
+      }
+    },
+    {
+      "id": "cau-11",
+      "role": "question",
+      "source": {
+        "body_block": 28,
+        "end_block_exclusive": 30,
+        "section": 2,
+        "number": "11"
+      }
+    },
+    {
+      "id": "cau-12",
+      "role": "question",
+      "source": {
+        "body_block": 30,
+        "end_block_exclusive": 32,
+        "section": 2,
+        "number": "12"
+      }
+    },
+    {
+      "id": "cau-13",
+      "role": "question",
+      "source": {
+        "body_block": 35,
+        "end_block_exclusive": 37,
+        "section": 3,
+        "number": "13"
+      }
+    },
+    {
+      "id": "cau-14",
+      "role": "question",
+      "source": {
+        "body_block": 37,
+        "end_block_exclusive": 39,
+        "section": 3,
+        "number": "14"
+      }
+    },
+    {
+      "id": "cau-15",
+      "role": "question",
+      "source": {
+        "body_block": 39,
+        "end_block_exclusive": 41,
+        "section": 3,
+        "number": "15"
+      }
+    },
+    {
+      "id": "cau-16",
+      "role": "question",
+      "source": {
+        "body_block": 41,
+        "end_block_exclusive": 43,
+        "section": 3,
+        "number": "16"
+      }
+    }
+  ],
+  "provenance": {
+    "mathtype_preview_pairs": 104,
+    "source_notes": [
+      "Dùng tiêu đề in trong tài liệu Word. Tên tệp chỉ nhắc tới tích phân chứa 2 ẩn và 3 ẩn.",
+      "Giữ nhãn “Câu 01” ở giữa Câu 9 và Câu 11 như trong nguồn.",
+      "Ảnh image4.png nằm trong mã trường QUOTE của lựa chọn C câu 1, không phải nội dung hiển thị. Công thức hiển thị lấy từ MathType."
+    ]
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Livestream/th-bam-may-tinh-tich-phan-chua-2-an-3-an/de.pdf",
+      "pages": 3,
+      "bytes": 193895,
+      "sha256": "d7fdf31a2d901c769bf36209a3f766e51004e5ad9b15bc367d0bb2cfd72921fe"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Livestream/th-bam-may-tinh-tich-phan-chua-2-an-3-an/de-cach.pdf",
+      "pages": 6,
+      "bytes": 214961,
+      "sha256": "f9e5b99786be9852997d1fafb7f35e91116467a2474765e01e2ddd4885ec9359"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "reviewed",
+    "content_review": "Đối chiếu 16 câu, 64 phương án của 3 dạng bài với DOCX. Đã giải mã đầy đủ 104 công thức MathType và kiểm tra khớp 104 cặp OLE/WMF.",
+    "layout_review": "Đã xem 3 trang Đề và 6 trang Đề cách. Câu hỏi, phương án và vùng viết nằm cùng trang. Số dòng viết từng trang lần lượt là 5/5, 4/4/4, 4/5/4, 4/5/4, 4/4/4 và 5/5.",
+    "pdf_review": "Đã kiểm tra khổ A4, phông nhúng, biên chữ, thứ tự và nhãn câu, công thức vector và số trang trên hai bản.",
+    "running_branding": "Đã đối chiếu mép phải đầu trang và mép trái chân trang với Livestream Thực chiến 04 trên cả 9 trang. Giữ số trang riêng cho từng bản Casio."
+  }
+}

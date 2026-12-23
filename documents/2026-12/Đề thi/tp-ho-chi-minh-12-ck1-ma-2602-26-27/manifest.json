@@ -15,55 +15,38 @@
   },
   "sources": [
     {
-      "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-1.jpg",
-      "original_name": "page_1.jpeg",
-      "page": 1,
-      "role": "question",
-      "bytes": 340620,
-      "sha256": "2b0491d71af353be5755c26a43d9bba128adab34285233537657f36301818b2f"
-    },
-    {
-      "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
-      "original_name": "page_2.jpeg",
-      "page": 2,
-      "role": "question",
-      "bytes": 333429,
-      "sha256": "9ba4baecf7877c3e6ea6510d1049b95c52acf5f634c9b254e9266bbe80e13bc8"
-    },
-    {
-      "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-3.jpg",
-      "original_name": "page_3.jpeg",
-      "page": 3,
-      "role": "question",
-      "bytes": 433266,
-      "sha256": "d73b7fcd8cb75cf50d65e51b03997fc2a56cb9f3453ca4fac3b80720e65e41d9"
-    },
-    {
-      "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
-      "original_name": "page_4.jpeg",
-      "page": 4,
-      "role": "question",
-      "bytes": 397728,
-      "sha256": "c0003873f7db16893ad42822dd79ac04eda60b9c29ff651cb92d6d67eafa5b14"
+      "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/dap-an.jpeg",
+      "original_name": "page_5.jpeg",
+      "bytes": 119970,
+      "sha256": "fe9d0287d6d0e271de5f79098ef89951c1abcfc7b0afe583351e777f581e4fac",
+      "role": "solution",
+      "page": 1
     },
     {
       "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
       "original_name": "source.pdf",
-      "pages": 4,
-      "derivation": "Ghép nguyên bốn ảnh đề gốc theo thứ tự trang 1 đến 4, không nén lại.",
-      "bytes": 1510452,
-      "sha256": "e361edfacbbd421f07084f2a51a55c20df2d725ea6cc70642c5ca3518197e82c"
+      "bytes": 1631185,
+      "sha256": "a4f93f8d08019794c302fec13befae501b5fd9c6bbcaaca6ee757f553d6155ae",
+      "pages": 5,
+      "derivation": "Bốn ảnh đề gốc mã 2602 và toàn bộ ảnh đáp án bốn mã đề ở trang 5, không nén lại."
     }
   ],
   "scope": {
     "has_questions": true,
-    "has_solutions": false,
+    "has_solutions": true,
     "questions": 22,
     "question_pages": [
       1,
       2,
       3,
       4
+    ],
+    "answer_key_only": true,
+    "answer_codes": [
+      "2601",
+      "2602",
+      "2603",
+      "2604"
     ]
   },
   "publication": {
@@ -81,13 +64,20 @@
       "inputs": {
         "variant": "de-cach"
       }
+    },
+    "de-dap-an": {
+      "filename": "de-dap-an.pdf",
+      "inputs": {
+        "variant": "de-dap-an"
+      }
     }
   },
   "drive": {
     "folder": "Đề thi",
     "filenames": {
       "de": "TP-HO-CHI-MINH-12-CK1-MA-2602-26-27 - ĐỀ.pdf",
-      "de-cach": "TP-HO-CHI-MINH-12-CK1-MA-2602-26-27 - ĐỀ CÁCH.pdf"
+      "de-cach": "TP-HO-CHI-MINH-12-CK1-MA-2602-26-27 - ĐỀ CÁCH.pdf",
+      "de-dap-an": "TP-HO-CHI-MINH-12-CK1-MA-2602-26-27 - ĐỀ + ĐÁP ÁN.pdf"
     }
   },
   "content_mapping": [
@@ -98,7 +88,7 @@
         "section": "I",
         "number": 1,
         "page": 1,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-1.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": true,
         "figure": "first-variation"
       }
@@ -110,7 +100,7 @@
         "section": "I",
         "number": 2,
         "page": 1,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-1.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": true,
         "figure": "second-variation"
       }
@@ -122,7 +112,7 @@
         "section": "I",
         "number": 3,
         "page": 1,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-1.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -133,7 +123,7 @@
         "section": "I",
         "number": 4,
         "page": 1,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-1.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -144,7 +134,7 @@
         "section": "I",
         "number": 5,
         "page": 1,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-1.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": true,
         "figure": "extrema"
       }
@@ -156,7 +146,7 @@
         "section": "I",
         "number": 6,
         "page": 2,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -167,7 +157,7 @@
         "section": "I",
         "number": 7,
         "page": 2,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": true,
         "figure": "cubic"
       }
@@ -179,7 +169,7 @@
         "section": "I",
         "number": 8,
         "page": 2,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": true,
         "figure": "parallelepiped"
       }
@@ -191,7 +181,7 @@
         "section": "I",
         "number": 9,
         "page": 2,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -202,7 +192,7 @@
         "section": "I",
         "number": 10,
         "page": 2,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -213,7 +203,7 @@
         "section": "I",
         "number": 11,
         "page": 2,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -224,7 +214,7 @@
         "section": "I",
         "number": 12,
         "page": 2,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-2.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -235,7 +225,7 @@
         "section": "II",
         "number": 1,
         "page": 3,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-3.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -246,7 +236,7 @@
         "section": "II",
         "number": 2,
         "page": 3,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-3.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -257,7 +247,7 @@
         "section": "II",
         "number": 3,
         "page": 3,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-3.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -268,7 +258,7 @@
         "section": "II",
         "number": 4,
         "page": 3,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-3.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -279,7 +269,7 @@
         "section": "III",
         "number": 1,
         "page": 4,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -290,7 +280,7 @@
         "section": "III",
         "number": 2,
         "page": 4,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -301,7 +291,7 @@
         "section": "III",
         "number": 3,
         "page": 4,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -312,7 +302,7 @@
         "section": "III",
         "number": 4,
         "page": 4,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -323,7 +313,7 @@
         "section": "III",
         "number": 5,
         "page": 4,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
       }
     },
@@ -334,8 +324,53 @@
         "section": "III",
         "number": 6,
         "page": 4,
-        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-4.jpg",
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/source.pdf",
         "has_figure": false
+      }
+    },
+    {
+      "id": "dap-an-I",
+      "role": "solution",
+      "source": {
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/dap-an.jpeg",
+        "page": 1,
+        "section": "I",
+        "exam_codes": [
+          "2601",
+          "2602",
+          "2603",
+          "2604"
+        ]
+      }
+    },
+    {
+      "id": "dap-an-II",
+      "role": "solution",
+      "source": {
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/dap-an.jpeg",
+        "page": 1,
+        "section": "II",
+        "exam_codes": [
+          "2601",
+          "2602",
+          "2603",
+          "2604"
+        ]
+      }
+    },
+    {
+      "id": "dap-an-III",
+      "role": "solution",
+      "source": {
+        "path": "assets/sources/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/dap-an.jpeg",
+        "page": 1,
+        "section": "III",
+        "exam_codes": [
+          "2601",
+          "2602",
+          "2603",
+          "2604"
+        ]
       }
     }
   ],
@@ -345,7 +380,173 @@
     "notes": [
       "Chỉ chép nội dung in. Không đưa thông tin cá nhân, nét khoanh hoặc lời giải viết tay vào hai bản dựng.",
       "Giữ nguyên thành phần thứ ba là 4 trong mệnh đề a câu 3 phần II."
-    ]
+    ],
+    "question_images": [
+      {
+        "original_name": "page_1.jpeg",
+        "page": 1,
+        "bytes": 340620,
+        "sha256": "2b0491d71af353be5755c26a43d9bba128adab34285233537657f36301818b2f"
+      },
+      {
+        "original_name": "page_2.jpeg",
+        "page": 2,
+        "bytes": 333429,
+        "sha256": "9ba4baecf7877c3e6ea6510d1049b95c52acf5f634c9b254e9266bbe80e13bc8"
+      },
+      {
+        "original_name": "page_3.jpeg",
+        "page": 3,
+        "bytes": 433266,
+        "sha256": "d73b7fcd8cb75cf50d65e51b03997fc2a56cb9f3453ca4fac3b80720e65e41d9"
+      },
+      {
+        "original_name": "page_4.jpeg",
+        "page": 4,
+        "bytes": 397728,
+        "sha256": "c0003873f7db16893ad42822dd79ac04eda60b9c29ff651cb92d6d67eafa5b14"
+      }
+    ],
+    "answer_key": {
+      "I": [
+        [
+          "B",
+          "D",
+          "A",
+          "C"
+        ],
+        [
+          "C",
+          "C",
+          "C",
+          "D"
+        ],
+        [
+          "C",
+          "A",
+          "A",
+          "A"
+        ],
+        [
+          "B",
+          "B",
+          "B",
+          "D"
+        ],
+        [
+          "A",
+          "D",
+          "D",
+          "B"
+        ],
+        [
+          "A",
+          "C",
+          "B",
+          "C"
+        ],
+        [
+          "D",
+          "D",
+          "C",
+          "B"
+        ],
+        [
+          "A",
+          "A",
+          "A",
+          "D"
+        ],
+        [
+          "D",
+          "B",
+          "D",
+          "A"
+        ],
+        [
+          "A",
+          "A",
+          "C",
+          "C"
+        ],
+        [
+          "D",
+          "A",
+          "D",
+          "A"
+        ],
+        [
+          "A",
+          "D",
+          "B",
+          "D"
+        ]
+      ],
+      "II": [
+        [
+          "ĐĐĐS",
+          "SĐSĐ",
+          "ĐSĐS",
+          "ĐĐSS"
+        ],
+        [
+          "ĐĐSĐ",
+          "ĐSSĐ",
+          "ĐĐSS",
+          "ĐĐSĐ"
+        ],
+        [
+          "ĐSĐĐ",
+          "SĐSĐ",
+          "ĐĐĐS",
+          "ĐĐSĐ"
+        ],
+        [
+          "ĐSĐS",
+          "ĐSSĐ",
+          "SĐSĐ",
+          "ĐĐSĐ"
+        ]
+      ],
+      "III": [
+        [
+          "2",
+          "-2",
+          "-5",
+          "-2"
+        ],
+        [
+          "3",
+          "2",
+          "4",
+          "3"
+        ],
+        [
+          "3",
+          "5",
+          "4,5",
+          "3,5"
+        ],
+        [
+          "30",
+          "12",
+          "16",
+          "36"
+        ],
+        [
+          "5",
+          "4",
+          "4",
+          "1"
+        ],
+        [
+          "7,54",
+          "7,00",
+          "6,71",
+          "7,31"
+        ]
+      ]
+    }
   },
   "outputs": {
     "de": {
@@ -359,14 +560,20 @@
       "pages": 9,
       "bytes": 293439,
       "sha256": "e33f4c24199b8c6e14fc47561dc47b13f2e1cae303b9f477a7d1bcf419625df1"
+    },
+    "de-dap-an": {
+      "pdf": "assets/targets/2026-12/Đề thi/tp-ho-chi-minh-12-ck1-ma-2602-26-27/de-dap-an.pdf",
+      "pages": 5,
+      "bytes": 308928,
+      "sha256": "08c9745518277bac3a5845c5ad3796a675ce2cdac6d5854656c62f79084727e8"
     }
   },
   "qa": {
     "compile": "passed",
     "review_status": "reviewed",
-    "content_review": "Đối chiếu 22 câu với 4 ảnh mã 2602, gồm 12 câu nhiều lựa chọn, 16 ý đúng sai và 6 câu trả lời ngắn. Nguồn không có bảng đáp án chính thức.",
+    "content_review": "Đã đối chiếu 22 câu với bốn trang đề mã 2602 và 88 ô đáp án với ảnh của cả bốn mã 2601–2604. Bốn trang đề trong bản gộp chỉ thay đổi tổng số trang ở chân trang.",
     "figure_review": "Đã kiểm tra hai bảng biến thiên, hai đồ thị, hình hộp và ba bảng số liệu. Hai bản in đều dùng hình vector.",
-    "layout_review": "Đã xem 4 trang Đề và 9 trang Đề cách. Các câu đều trọn trang. Số dòng viết theo câu ở từng trang lần lượt là 7/7, 5/5/5, 5/5/5, 5/5/5/5, 7/7, 7/7, 9/9, 10/10, 8/8.",
-    "pdf_review": "Đã kiểm tra khổ A4, phông nhúng, biên chữ, mã đề, số trang và thứ tự câu. Ảnh trích từ PDF nguồn khớp SHA-256 của bốn tệp gốc."
+    "layout_review": "Đã xem 5 trang Đề + Đáp án và 9 trang Đề cách. Các câu đều trọn trang. Số dòng viết theo câu ở từng trang lần lượt là 7/7, 5/5/5, 5/5/5, 5/5/5/5, 7/7, 7/7, 9/9, 10/10, 8/8. Bảng đáp án nằm trọn trang 5. Bản Đề cách giữ nguyên SHA-256.",
+    "pdf_review": "Đã kiểm tra khổ A4, phông nhúng, biên chữ, mã đề, số trang và thứ tự câu. Ảnh trích từ PDF nguồn khớp SHA-256 của năm tệp gốc."
   }
 }
