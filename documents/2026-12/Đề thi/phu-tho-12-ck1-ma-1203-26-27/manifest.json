@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "id": "phu-tho-12-ck1-ma-1203-26-27",
+  "kind": "exam",
+  "received_date": "2026-12-24",
+  "status": "implemented",
+  "metadata": {
+    "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I – SỞ GD&ĐT TỈNH PHÚ THỌ – MÃ 1203",
+    "department": "Sở Giáo dục và Đào tạo tỉnh Phú Thọ",
+    "exam_code": "1203",
+    "subject": "Toán 12",
+    "school_year": "2026–2027",
+    "duration_minutes": 60
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+      "original_name": "de-cuoi-hoc-ky-1-toan-12-nam-2026-2027-so-gddt-phu-tho.pdf",
+      "bytes": 627124,
+      "sha256": "e3483fa82f08a1f324012787095278e2b5dcf26fca0fe530f1a614b14fda22ae",
+      "pages": 14
+    },
+    {
+      "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/dap-an.jpeg",
+      "original_name": "page_1.jpeg",
+      "bytes": 73420,
+      "sha256": "71aeed2ca06f6ad31521a4532f8b98dd3f2f54bb1b78c991b9b73489e89bc833",
+      "role": "solution",
+      "page": 1
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true,
+    "questions": 24,
+    "question_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "answer_key_only": true,
+    "answer_pages": [
+      7
+    ],
+    "answer_codes": [
+      "1203"
+    ]
+  },
+  "publication": {
+    "include_writing": true
+  },
+  "variants": {
+    "de": {
+      "filename": "de.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "de-cach.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    },
+    "de-dap-an": {
+      "filename": "de-dap-an.pdf",
+      "inputs": {
+        "variant": "de-dap-an"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Đề thi",
+    "filenames": {
+      "de": "PHU-THO-12-CK1-MA-1203-26-27 - ĐỀ.pdf",
+      "de-cach": "PHU-THO-12-CK1-MA-1203-26-27 - ĐỀ CÁCH.pdf",
+      "de-dap-an": "PHU-THO-12-CK1-MA-1203-26-27 - ĐỀ + ĐÁP ÁN.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "I-1",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 1,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-2",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 2,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": true,
+        "figure": "parallelepiped"
+      }
+    },
+    {
+      "id": "I-3",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 3,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-4",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 4,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": true,
+        "figure": "height-table"
+      }
+    },
+    {
+      "id": "I-5",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 5,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-6",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 6,
+        "page": 1,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "end_page": 2,
+        "has_figure": true,
+        "figure": "increasing-cubic"
+      }
+    },
+    {
+      "id": "I-7",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 7,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-8",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 8,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": true,
+        "figure": "oblique-asymptote"
+      }
+    },
+    {
+      "id": "I-9",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 9,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-10",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 10,
+        "page": 2,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "end_page": 3,
+        "has_figure": true,
+        "figure": "horizontal-asymptote"
+      }
+    },
+    {
+      "id": "I-11",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 11,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-12",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 12,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": true,
+        "figure": "variation-table"
+      }
+    },
+    {
+      "id": "I-13",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 13,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-14",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 14,
+        "page": 3,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "end_page": 4,
+        "has_figure": true,
+        "figure": "cube"
+      }
+    },
+    {
+      "id": "I-15",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 15,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-16",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 16,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-17",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 17,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-18",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 18,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "I-19",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 19,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": true,
+        "figure": "extrema"
+      }
+    },
+    {
+      "id": "I-20",
+      "role": "question",
+      "source": {
+        "section": "I",
+        "number": 20,
+        "page": 4,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "end_page": 5,
+        "has_figure": true,
+        "figure": "decreasing-cubic"
+      }
+    },
+    {
+      "id": "II-1",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 1,
+        "page": 5,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": true,
+        "figure": "house"
+      }
+    },
+    {
+      "id": "II-2",
+      "role": "question",
+      "source": {
+        "section": "II",
+        "number": 2,
+        "page": 5,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "end_page": 6,
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-1",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 1,
+        "page": 6,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": false
+      }
+    },
+    {
+      "id": "III-2",
+      "role": "question",
+      "source": {
+        "section": "III",
+        "number": 2,
+        "page": 6,
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "has_figure": true,
+        "figure": "river"
+      }
+    },
+    {
+      "id": "dap-an-I",
+      "role": "solution",
+      "source": {
+        "section": "I",
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "page": 7,
+        "exam_codes": [
+          "1203"
+        ]
+      }
+    },
+    {
+      "id": "dap-an-II",
+      "role": "solution",
+      "source": {
+        "section": "II",
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "page": 7,
+        "exam_codes": [
+          "1203"
+        ]
+      }
+    },
+    {
+      "id": "dap-an-III",
+      "role": "solution",
+      "source": {
+        "section": "III",
+        "path": "assets/sources/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/source.pdf",
+        "page": 7,
+        "exam_codes": [
+          "1203"
+        ]
+      }
+    }
+  ],
+  "provenance": {
+    "notes": [
+      "Đề ở trang 1–6, chỉ lấy bảng đáp án ở trang 7. Không đưa lời giải chi tiết ở trang 8–14 vào bản xuất."
+    ],
+    "original_heading": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I NĂM HỌC 2026 – 2027",
+    "original_status": "ĐỀ CHÍNH THỨC (Đề kiểm tra có 04 trang)",
+    "answer_key": {
+      "I": [
+        "A",
+        "D",
+        "B",
+        "B",
+        "A",
+        "C",
+        "D",
+        "D",
+        "C",
+        "C",
+        "C",
+        "D",
+        "D",
+        "A",
+        "B",
+        "A",
+        "B",
+        "B",
+        "B",
+        "D"
+      ],
+      "II": [
+        [
+          "Đúng",
+          "Sai",
+          "Đúng",
+          "Sai"
+        ],
+        [
+          "Đúng",
+          "Đúng",
+          "Sai",
+          "Đúng"
+        ]
+      ],
+      "III": [
+        "4,1",
+        "889"
+      ]
+    },
+    "original_exam_code": "1203"
+  },
+  "outputs": {
+    "de-dap-an": {
+      "pdf": "assets/targets/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/de-dap-an.pdf",
+      "pages": 5,
+      "bytes": 328009,
+      "sha256": "5a695c4396e45939a36572762f590fcf4790f49042349546265a5f565cadac1c"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/de-cach.pdf",
+      "pages": 8,
+      "bytes": 316030,
+      "sha256": "2a4677ee162e9c6c8e8d0589d96e0fd456adb7e57e9091e215333630d204c923"
+    },
+    "de": {
+      "pdf": "assets/targets/2026-12/Đề thi/phu-tho-12-ck1-ma-1203-26-27/de.pdf",
+      "pages": 4,
+      "bytes": 296459,
+      "sha256": "548147cd92670673cfdb406269e8c08c292cb5b912a342befccc1ce347c5b940"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "reviewed",
+    "content_review": "Đã đối chiếu 20 câu và 80 lựa chọn, 8 ý đúng sai và 2 câu trả lời ngắn với phần đề trong PDF. Cả 30 ô đáp án khớp trang 7. Không có lời giải chi tiết.",
+    "figure_review": "Đã kiểm tra 5 đồ thị, 4 hình minh họa, bảng chiều cao câu 4 và bảng biến thiên câu 12. Các hình vector nằm trong thư mục figures của mã 1203.",
+    "layout_review": "Đề 4 trang, bảng đáp án riêng trang 5. Đề cách 8 trang, số dòng theo từng câu lần lượt là 7/7, 4/3/3/4, 6/8/6, 4/7/4, 4/4/3/5, 3/4/3/3, 7/7 và 9/9.",
+    "pdf_review": "Đã kiểm tra mã đề 1203, khổ A4, phông nhúng, biên chữ, số trang và SHA-256. Bốn trang đề trong bản gộp khớp bản đề riêng."
+  }
+}

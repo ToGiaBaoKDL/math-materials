@@ -1,8 +1,11 @@
 #import "/templates/exam-lesson.typ": semester-exam, semester-heading
 #import "/templates/exam.typ": exam-end
 #import "content/questions.typ": questions
+#import "content/answers.typ": answer-sheet
 
-#let meta = json("manifest.json").metadata
+#let doc = json("manifest.json")
+#let meta = doc.metadata
+#let variant = sys.inputs.at("variant", default: "de-dap-an")
 #show: semester-exam.with(meta)
 #semester-heading(meta, title-size: 41pt)
 #align(center, text(size: 11pt, style: "italic")[(Không kể thời gian giao đề)])
@@ -16,5 +19,10 @@
     [*Lưu ý:*], [– Học sinh được sử dụng máy tính cầm tay!\
     – Học sinh không sử dụng tài liệu. Giáo viên coi kiểm tra không giải thích gì thêm!])
 ]
-#questions()
+#questions(variant)
 #exam-end()
+
+#if variant == "de-dap-an" {
+  pagebreak()
+  answer-sheet(meta, doc.provenance.answer_key)
+}
