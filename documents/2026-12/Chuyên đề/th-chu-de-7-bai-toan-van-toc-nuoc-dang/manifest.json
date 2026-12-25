@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "id": "th-chu-de-7-bai-toan-van-toc-nuoc-dang",
+  "kind": "tinh-hoa",
+  "received_date": "2026-12-25",
+  "status": "implemented",
+  "metadata": {
+    "title": "CHỦ ĐỀ 7: BÀI TOÁN VẬN TỐC NƯỚC DÂNG",
+    "lesson": 7,
+    "topic": "TOÁN THỰC TẾ HÀM SỐ",
+    "homework": true
+  },
+  "sources": [
+    {
+      "path": "assets/sources/2026-12/Chuyên đề/th-chu-de-7-bai-toan-van-toc-nuoc-dang/source.docx",
+      "original_name": "CHỦ ĐỀ 7 - BÀI TOÁN VẬN TỐC NƯỚC DÂNG.docx",
+      "bytes": 1776978,
+      "sha256": "d3e83290c40732541190927801fe19f619ec1a4cb74edfb31fb61063aa1db1fb",
+      "word_reported_pages": 11
+    }
+  ],
+  "scope": {
+    "has_questions": true,
+    "has_solutions": true,
+    "questions": 11,
+    "worked_examples": 4,
+    "practice_questions": 7
+  },
+  "variants": {
+    "de": {
+      "filename": "CHỦ ĐỀ 7 - BÀI TOÁN VẬN TỐC NƯỚC DÂNG - ĐỀ.pdf",
+      "inputs": {
+        "variant": "de"
+      }
+    },
+    "de-cach": {
+      "filename": "CHỦ ĐỀ 7 - BÀI TOÁN VẬN TỐC NƯỚC DÂNG - ĐỀ CÁCH.pdf",
+      "inputs": {
+        "variant": "de-cach"
+      }
+    },
+    "dap-an": {
+      "filename": "CHỦ ĐỀ 7 - BÀI TOÁN VẬN TỐC NƯỚC DÂNG - ĐÁP ÁN.pdf",
+      "inputs": {
+        "variant": "dap-an"
+      }
+    }
+  },
+  "drive": {
+    "folder": "Chuyên đề",
+    "filenames": {
+      "de": "CHỦ ĐỀ 7 - BÀI TOÁN VẬN TỐC NƯỚC DÂNG - ĐỀ.pdf",
+      "de-cach": "CHỦ ĐỀ 7 - BÀI TOÁN VẬN TỐC NƯỚC DÂNG - ĐỀ CÁCH.pdf",
+      "dap-an": "CHỦ ĐỀ 7 - BÀI TOÁN VẬN TỐC NƯỚC DÂNG - ĐÁP ÁN.pdf"
+    }
+  },
+  "content_mapping": [
+    {
+      "id": "tieu-de",
+      "role": "source",
+      "source": {
+        "body_block": 0,
+        "end_block_exclusive": 1
+      }
+    },
+    {
+      "id": "cong-thuc",
+      "role": "source",
+      "source": {
+        "body_block": 1,
+        "end_block_exclusive": 7
+      }
+    },
+    {
+      "id": "bai-hoc-1",
+      "role": "question",
+      "source": {
+        "body_block": 7,
+        "end_block_exclusive": 9,
+        "figures": [
+          "image6.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-1-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 9,
+        "end_block_exclusive": 17,
+        "figures": [
+          "image7.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-2",
+      "role": "question",
+      "source": {
+        "body_block": 17,
+        "end_block_exclusive": 18,
+        "figures": [
+          "image16.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-2-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 18,
+        "end_block_exclusive": 27
+      }
+    },
+    {
+      "id": "bai-hoc-3",
+      "role": "question",
+      "source": {
+        "body_block": 27,
+        "end_block_exclusive": 29,
+        "figures": [
+          "image35.jpeg"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-3-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 29,
+        "end_block_exclusive": 39,
+        "figures": [
+          "image36.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-4",
+      "role": "question",
+      "source": {
+        "body_block": 39,
+        "end_block_exclusive": 41,
+        "figures": [
+          "image54.png",
+          "image55.png"
+        ]
+      }
+    },
+    {
+      "id": "bai-hoc-4-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 41,
+        "end_block_exclusive": 48
+      }
+    },
+    {
+      "id": "tu-luyen",
+      "role": "source",
+      "source": {
+        "body_block": 49,
+        "end_block_exclusive": 50
+      }
+    },
+    {
+      "id": "tu-luyen-1",
+      "role": "question",
+      "source": {
+        "body_block": 50,
+        "end_block_exclusive": 52,
+        "figures": [
+          "image68.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-1-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 52,
+        "end_block_exclusive": 63
+      }
+    },
+    {
+      "id": "tu-luyen-2",
+      "role": "question",
+      "source": {
+        "body_block": 63,
+        "end_block_exclusive": 65,
+        "figures": [
+          "image70.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-2-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 65,
+        "end_block_exclusive": 76
+      }
+    },
+    {
+      "id": "tu-luyen-3",
+      "role": "question",
+      "source": {
+        "body_block": 76,
+        "end_block_exclusive": 78,
+        "figures": [
+          "image71.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-3-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 78,
+        "end_block_exclusive": 88
+      }
+    },
+    {
+      "id": "tu-luyen-4",
+      "role": "question",
+      "source": {
+        "body_block": 88,
+        "end_block_exclusive": 90,
+        "figures": [
+          "image72.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-4-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 90,
+        "end_block_exclusive": 103
+      }
+    },
+    {
+      "id": "tu-luyen-5",
+      "role": "question",
+      "source": {
+        "body_block": 103,
+        "end_block_exclusive": 109,
+        "figures": [
+          "image77.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-5-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 109,
+        "end_block_exclusive": 136
+      }
+    },
+    {
+      "id": "tu-luyen-6",
+      "role": "question",
+      "source": {
+        "body_block": 136,
+        "end_block_exclusive": 139,
+        "figures": [
+          "image118.png"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-6-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 139,
+        "end_block_exclusive": 149
+      }
+    },
+    {
+      "id": "tu-luyen-7",
+      "role": "question",
+      "source": {
+        "body_block": 149,
+        "end_block_exclusive": 151,
+        "figures": [
+          "image146.jpeg"
+        ]
+      }
+    },
+    {
+      "id": "tu-luyen-7-loi-giai",
+      "role": "solution",
+      "source": {
+        "body_block": 151,
+        "end_block_exclusive": 170,
+        "figures": [
+          "image147.emf"
+        ]
+      }
+    },
+    {
+      "id": "het",
+      "role": "source",
+      "source": {
+        "body_block": 170,
+        "end_block_exclusive": 171
+      }
+    }
+  ],
+  "provenance": {
+    "mathtype_objects": 174,
+    "mathtype_preview_pairs": 174,
+    "matching_preview_pairs": 174,
+    "word_math": 0,
+    "figures": {
+      "redrawn": 15
+    },
+    "source_discrepancies": {
+      "bai-hoc-3": "Giữ cách viết “bề bơi” ở khối 27. Hình nguồn image36.png ghi C′ ở hai điểm, trong khi lời giải dùng BC. Bản vẽ giữ nhãn của hình gốc.",
+      "bai-hoc-4": "Giữ nguyên mẫu số của đạo hàm ở khối 46 có −6 ngoài căn theo MathType. Kết quả 0,15 của nguồn tương ứng với công thức bỏ −6.",
+      "tu-luyen-5": "Giữ chữ “băng” trong mệnh đề c theo nguồn.",
+      "tu-luyen-6": "Không đưa chuỗi ẩn PJ5| (w:vanish) ở khối 141 vào bản in. Giữ “chiều có” ở khối 146 và đối số của đạo hàm ở khối 148 như nguồn."
+    }
+  },
+  "outputs": {
+    "de": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-7-bai-toan-van-toc-nuoc-dang/CHỦ ĐỀ 7 - BÀI TOÁN VẬN TỐC NƯỚC DÂNG - ĐỀ.pdf",
+      "pages": 4,
+      "bytes": 184364,
+      "sha256": "c2c548d4e92525c8c682ae5dcb156983038f5ab5eb0da093ac8b413bee5e8710"
+    },
+    "de-cach": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-7-bai-toan-van-toc-nuoc-dang/CHỦ ĐỀ 7 - BÀI TOÁN VẬN TỐC NƯỚC DÂNG - ĐỀ CÁCH.pdf",
+      "pages": 8,
+      "bytes": 212881,
+      "sha256": "9978332d37242735ae3315759d073c24324ded4d37667122945e80f0cc163141"
+    },
+    "dap-an": {
+      "pdf": "assets/targets/2026-12/Chuyên đề/th-chu-de-7-bai-toan-van-toc-nuoc-dang/CHỦ ĐỀ 7 - BÀI TOÁN VẬN TỐC NƯỚC DÂNG - ĐÁP ÁN.pdf",
+      "pages": 12,
+      "bytes": 342557,
+      "sha256": "26cd165d84c99c70f6c3441ae08faab7da60c9ba2bdfe6d1c017ce47438cdfa6"
+    }
+  },
+  "qa": {
+    "compile": "passed",
+    "review_status": "reviewed",
+    "checks": [
+      "Đã đối chiếu 174 đối tượng MathType với 174 bản WMF. Không có công thức rỗng hoặc dữ liệu MTEF chưa đọc. Giữ nguyên SHA-256 của DOCX.",
+      "Đã đối chiếu tiêu đề, công thức trọng tâm, 4 câu trên lớp, 7 bài tự luyện và 11 lời giải. Đã kiểm tra tần suất chữ số trên từng PDF, kể cả các số đo và chỉ số trong hình.",
+      "Đã kiểm tra riêng 15 hình vẽ vector, trong đó có 3 hình dành cho lời giải. Đối chiếu nhãn của image147.emf theo tọa độ văn bản trong EMF.",
+      "Đã kiểm tra bằng Poppler trên 24 trang về lề chữ, nhãn câu trên một dòng, đầu trang, chân trang, số trang và phông nhúng. Không có cảnh báo khoảng trắng khi build bằng Typst 0.15.1. Chưa duyệt trực quan toàn trang bằng trình đọc PDF.",
+      "Đề cách có số dòng viết theo trang lần lượt là 13, 7+13, 22, 7+9, 7+14, 22, 25, 27. Đã đếm dòng trên bản xuất.",
+      "Đã đối chiếu SHA-256 bản xuất và kiểm tra tên, đường dẫn bằng make upload DRY_RUN=1."
+    ]
+  }
+}
